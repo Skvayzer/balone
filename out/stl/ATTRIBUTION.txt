@@ -1,0 +1,4 @@
+buoy_home_mk3_robot.stl contains shells derived from the Overwatch Snowball
+Desk Toy by BlackhartFilms (thingiverse.com/thing:3470540), licensed
+CC BY-NC-SA.  Derivatives inherit that licence: attribution, non-commercial,
+share-alike.  Snowball is Blizzard Entertainment's character.

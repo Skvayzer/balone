@@ -1,0 +1,23 @@
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+
+# Regenerable mesh exports (eng/blender/export_fine.py and eng/sim/export_meshes.py rebuild these)
+eng/blender/meshes/
+eng/blender/meshes_v5/
+eng/blender/meshes_v5x/
+eng/blender/meshes_v5_sim/
+
+# Rendered frame sequences (the .mp4 files built from them are committed)
+out/blender/turntable/
+out/blender/*_turntable/
+
+# Blender autosave backups
+*.blend1
+
+# Third-party assets with restrictive licences are downloaded, not committed (see CONTEXT.md)
+eng/blender/assets/*.glb
+eng/blender/assets/hbm/
+eng/blender/assets/sponza/
+eng/blender/assets/classroom/

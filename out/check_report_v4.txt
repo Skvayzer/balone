@@ -1,0 +1,91 @@
+==============================================================================
+BUOY HOME Mk4 (flyable) - model check
+==============================================================================
+
+WHERE EVERY GRAM COMES FROM
+------------------------------------------------------------------------------
+  [D] datasheet  [L] retail listing  [C] computed from dimensions x density  [E] estimate
+
+  Envelope film     40.04 g  [E/C]  1.83 m2 x 19.0 g/m2 x 1.15 seams (mpet_12um_hs)
+  Visor backing      6.87 g  [C  ]  1041 cm2 of 2 mm Depron
+  Visor film         7.28 g  [C  ]  1041 cm2 of 50 um smoked PET
+  Face LEDs          1.01 g  [C  ]  112 x WS2812B-2020 at 9 mg
+  Face harness       4.40 g  [C/E]  34 AWG grid + connectors
+  Fins (2)           8.12 g  [C  ]  25 um film over a 1 mm carbon spar
+  Fin servos (2)     3.40 g  [D  ]  AGF C017CLS, 1.7 g each
+  Waist ring         2.89 g  [C  ]  1.31 m of 1 mm carbon + collar
+  Gondola tray       4.95 g  [C  ]  192 x 130 x 62, 3 mm XPS + film
+  Motors (4)        11.16 g  [D  ]  BetaFPV 1102, 2.79 g each
+  Props (4)          5.54 g  [C  ]  printed baseline 90 mm x3 + 100 mm vertical, CAD volume x PLA
+  ESCs (4)           2.40 g  [L  ]  AGFRC Mini 4A BLHeli_S, 0.6 g each
+  Arms + guards      3.78 g  [C  ]  1 mm carbon rod at 1.22 g/m
+  Board              6.00 g  [L  ]  XIAO ESP32-S3 Sense + camera
+  Battery           40.00 g  [L  ]  EEMB LP103454 1S 2000 mAh
+  Charger            1.60 g  [L  ]  TP4056 Type-C 1 A
+  IMU + ToF          1.60 g  [L/D]  ICM-42688 breakout + Pololu VL53L1X
+  Amp + speaker      4.20 g  [D/L]  Adafruit MAX98357A + 30 mm driver
+  Wiring             4.50 g  [C  ]  32 / 26 AWG silicone loom
+  Dock plate         2.20 g  [C  ]  XPS disc, copper tape, steel shim
+  Misc               4.00 g  [E  ]  glue, tape, reinforcement patches
+  Reserve            8.00 g  [E  ]  design reserve for unresolved electrical/attachment details
+------------------------------------------------------------------------------
+  Flying mass      173.93 g   (model total 173.93 g)
+  With ballast     187.93 g
+  Of which still estimated [E]: 56.4 g
+  Mk3 was 161.3 g flying at 904 mm wide; Mk4 is 174 g at 780 mm
+
+  Envelope film options (same geometry):
+    mpet_12um_hs        19.0 g/m2 -> envelope  40.0 g, flying  173.9 g, net at 0.90/0.95 g/L: +13.8 / +24.3 g
+    mpet_pe_laminate    36.0 g/m2 -> envelope  75.9 g, flying  209.8 g, net at 0.90/0.95 g/L: -22.0 / -11.6 g
+
+BUOYANCY
+------------------------------------------------------------------------------
+  Envelope volume            208.6 L   (a sphere of this volume would be 0.74 m)
+  Of which the torso lobe     84.4 L   - gas instead of a printed fairing
+  Gross lift                 187.8 - 198.2 g  (He 0.90-0.95 g/L)
+  Net before ballast          13.8 - 24.3 g
+  Ballast modelled            14.0 g
+  Net buoyancy                -0.2 - 10.3 g   [target +3 g]
+  Ballast window for +3 g  10.8 g (poor He) to 21.3 g (pure He)
+
+TRIM AND STABILITY
+------------------------------------------------------------------------------
+  Centre of mass           x=  +0.00  y=  -0.15  z=-210.22 mm
+  Centre of buoyancy       z= +35.13 mm (envelope volume centroid)
+  Righting lever (CB-CoM)    245.4 mm   - the battery sits on the gondola floor to keep it long
+  Hang attitude               0.00 deg nose down
+  PASS: CoM on the vertical axis through the centre of buoyancy
+
+PROPULSION (three 90 mm props, tilted 0 deg below horizontal)
+------------------------------------------------------------------------------
+  envelope frontal area 0.438 m2; Cd=0.55 [E], appendages excluded
+  cruise 0.3 m/s   drag  1.33 gf   worst motor  0.89 gf   static induced vel 0.75 m/s
+  cruise 0.5 m/s   drag  3.70 gf   worst motor  2.46 gf   static induced vel 1.26 m/s
+  tip speed at 3000 rpm      14.1 m/s
+  Mk1 46 mm at 30000 rpm   72.3 m/s; tip speeds alone do not predict dBA
+  stopping all four props removes propulsion noise but also position/height hold
+
+CLEARANCES
+------------------------------------------------------------------------------
+  prop_0     -> envelope skin   45.5 mm   ok
+  prop_1     -> envelope skin   45.5 mm   ok
+  prop_2     -> envelope skin   45.5 mm   ok
+  prop_3     -> envelope skin   83.6 mm   ok
+  prop tip to guard ring     8.0 mm
+  PASS: propeller clearances
+  Skin-distance check only; guard sweep, motor mounts and flexible skin need build checks
+
+RUNTIME (assumed loads; 1S 2000 mAh = 7.4 Wh, 85 percent usable)
+------------------------------------------------------------------------------
+  quiet hover, face idle               172 min at 2.2 W
+  talking, face animating              135 min at 2.8 W
+  all four props working                94 min at 4.0 W
+
+OVERALL
+------------------------------------------------------------------------------
+  bounding box  X  -390.7 ..   390.7
+                Y  -478.2 ..   478.2
+                Z  -489.1 ..   393.6
+  head lobe 780 wide, envelope 817 tall, 196 bodies
+  pixel face 16 x 7 at 25 mm = 400 x 175 mm
+

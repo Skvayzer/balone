@@ -1,0 +1,69 @@
+==========================================================================
+BUOY HOME Mk3 (upgraded, styled) - model check
+==========================================================================
+
+MASS BUDGET
+--------------------------------------------------------------------------
+  Envelope         37.70 g
+  Head cap          2.50 g
+  Face             25.00 g
+  Flaps             8.80 g
+  Gondola          12.08 g
+  Propulsion       21.00 g
+  Electronics      54.20 g
+  Ballast          40.00 g
+--------------------------------------------------------------------------
+  Flying mass     161.28 g   (Mk1 62.9 g, Mk2 73.8 g)
+  With ballast    201.28 g
+
+BUOYANCY
+--------------------------------------------------------------------------
+  Envelope volume                222.41 L   (1.96 m2 of film; a sphere of this volume would be 0.75 m across)
+  Gross lift (He 0.90-0.95 g/L)    200.17 - 211.29 g
+  Net lift before ballast         38.89 - 50.01 g
+  Ballast modelled                40.00 g
+  Net buoyancy                    -1.11 - 10.01 g   [target +3 g]
+  Ballast window for +3 g       35.9 g (poor He) to 47.0 g (pure He)
+
+CENTRE OF MASS
+--------------------------------------------------------------------------
+  CoM                           x=  +0.00  y=  +0.37  z= -12.47 mm
+  Offset from the vertical axis     0.37 mm
+  Centre of buoyancy             z=+144.07 mm (envelope volume centroid)
+  Righting lever (CB - CoM)       156.54 mm
+  Hang attitude                     0.00 deg nose down
+  Without the trim ballast      x= +37.65 mm  -> 13.5 deg
+  PASS: CoM on the vertical axis
+
+RUNTIME
+--------------------------------------------------------------------------
+  quiet hover, face idle               151 min at 2.5 W
+  talking, face animating              126 min at 3.0 W
+  all three thrusters working           84 min at 4.5 W
+  (1S 2000 mAh = 7.4 Wh, 85 percent usable)
+
+PROPULSION (three 90 mm props, tilted 20 deg below horizontal)
+--------------------------------------------------------------------------
+  cruise 0.3 m/s   drag  0.88 gf   thrust/prop  0.31 gf   induced vel 0.45 m/s
+  cruise 0.5 m/s   drag  2.45 gf   thrust/prop  0.87 gf   induced vel 0.75 m/s
+  tip speed at 3000 rpm         14.1 m/s
+  Mk1's 46 mm at 30000 rpm    72.3 m/s   -> 14 dB more by the v^6 noise law
+  props stop while the robot listens, so fan noise never masks speech
+
+CLEARANCES
+--------------------------------------------------------------------------
+  prop_0     -> envelope skin  105.3 mm   ok
+  prop_1     -> envelope skin  105.4 mm   ok
+  prop_2     -> envelope skin  105.4 mm   ok
+  prop tip to guard ring       9.0 mm   (wire ring, not a duct)
+  prop diameter               90.0 mm   (Mk1/Mk2 46 mm: bigger and slower is quieter)
+  PASS: propeller clearances
+
+OVERALL ENVELOPE
+--------------------------------------------------------------------------
+  bounding box  X  -452.0 ..   452.0   ( 904.0 mm)
+                Y  -558.0 ..   558.0   (1115.9 mm)
+                Z  -252.4 ..   453.0   ( 705.4 mm)
+  head 904 wide x 452 tall (2.00:1 hemisphere), 183 bodies
+  pixel face  16 x 7 at 32.0 mm = 512 x 224 mm, 112 pixels
+
