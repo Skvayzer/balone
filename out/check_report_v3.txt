@@ -1,5 +1,5 @@
 ==========================================================================
-BUOY HOME Mk3 (upgraded, styled) - model check
+FLOATY Mk3 (upgraded, styled) - model check
 ==========================================================================
 
 MASS BUDGET

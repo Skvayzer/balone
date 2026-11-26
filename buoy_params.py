@@ -1,4 +1,4 @@
-"""Buoy Home - all key dimensions in one place.
+"""Floaty - all key dimensions in one place.
 
 Units: mm, grams, degrees.
 Coordinate system (from the spec):

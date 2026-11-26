@@ -47,7 +47,7 @@ def report():
     w = lines.append
 
     w("=" * 74)
-    w("BUOY HOME - model check")
+    w("FLOATY - model check")
     w("=" * 74)
 
     # ---- mass budget -----------------------------------------------------

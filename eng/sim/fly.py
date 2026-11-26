@@ -300,7 +300,7 @@ def report(L):
         for a in ax:
             a.axvline(t_ev, color="gray", lw=0.6, alpha=0.6)
         ax[0].text(t_ev + 0.3, ax[0].get_ylim()[1] * 0.92, name, fontsize=7, rotation=90, va="top")
-    fig.suptitle(f"Buoy {CFG['name']} in MuJoCo: hover, climb, translate, yaw, gust, ceiling drift")
+    fig.suptitle(f"Floaty {CFG['name']} in MuJoCo: hover, climb, translate, yaw, gust, ceiling drift")
     fig.tight_layout(); fig.savefig(os.path.join(OUT, f"03_flight{SUF}.png"), dpi=120)
     print("wrote 03_flight.png")
 

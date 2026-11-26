@@ -32,7 +32,7 @@ def tool_line(b):
     return f"- `{name}`: {str(desc).strip().splitlines()[0][:160] if desc else ''}"
 
 
-md, req = ["# Buoy: full working session with Claude Code\n",
+md, req = ["# Floaty: full working session with Claude Code\n",
            "Exported from the Claude Code session log. Tool calls are listed one per line; their outputs are omitted "
            "(see `session_stripped.jsonl.gz` for them). Assistant reasoning is not included.\n"], ["# User requests, in order\n"]
 n_user = 0

@@ -1,4 +1,4 @@
-# Buoy Home: research brief for a plausible indoor floating companion robot
+# Floaty: research brief for a plausible indoor floating companion robot
 
 Status as of 2026-10-20. Repo: ~/robotics/buoy (CadQuery models, MuJoCo sim, Blender renders, reports).
 

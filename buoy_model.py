@@ -1,4 +1,4 @@
-"""Buoy Home - parametric 3D model (CadQuery).
+"""Floaty - parametric 3D model (CadQuery).
 
 Every row of the spec's Geometry table is built as its own named body.
 Run `python buoy_model.py` for a quick build check.

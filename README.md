@@ -1,6 +1,6 @@
-> **New here, or an LLM agent?** Start with [`CONTEXT.md`](CONTEXT.md): what Buoy is now, the current Mk5 design, where every file lives, how to regenerate it all, and the full working conversation in `context/conversation/`.
+> **New here, or an LLM agent?** Start with [`CONTEXT.md`](CONTEXT.md): what Floaty is now, the current Mk5 design, where every file lives, how to regenerate it all, and the full working conversation in `context/conversation/`.
 
-# Buoy Home - 3D models
+# Floaty - 3D models
 
 Parametric models of the indoor helium balloon robot, built with CadQuery and
 rendered with a small software renderer in this repo. Every dimension is a named

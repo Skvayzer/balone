@@ -88,7 +88,7 @@ def write_pdf(s, half, half_seam, r, z, path):
     ax[1].set_title("envelope profile"); ax[1].set_xlabel("mm"); ax[1].grid(alpha=.3)
     for k in range(0, len(s), 15):
         ax[1].plot([r[k]], [z[k]], "k.", ms=3); ax[1].text(r[k] + 8, z[k], f"s={s[k]:.0f}", fontsize=6)
-    fig.suptitle("Buoy Home Mk4 - envelope gore (1 : scale bar)", y=0.98)
+    fig.suptitle("Floaty Mk4 - envelope gore (1 : scale bar)", y=0.98)
     fig.tight_layout(); fig.savefig(path)
     plt.close(fig)
 

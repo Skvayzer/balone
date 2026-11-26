@@ -27,7 +27,7 @@ sections = [
   "`buoy_v5_check.py`, `buoy_v5_export.py`, `eng/sim/make_mk5_xml.py`.\n\n```\n" + check5 + "```\n"),
  ("15. Mk5 flight test in MuJoCo", rd("03_flight_log_mk5.md").split("\n", 2)[2]),
 ]
-md = ["# Buoy Home Mk4 - engineering report\n",
+md = ["# Floaty Mk4 - engineering report\n",
       "_Assembled by `eng/report.py` from the generated sections; re-run after any parameter change. "
       "Drawings: `eng/drawings/` (GA, parts, gore DXF/PDF, wiring). Renders: `out/renders/v4_*`. "
       "Video: `eng/out/03_flight_test.mp4`._\n", "## Contents\n"]

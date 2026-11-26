@@ -1,4 +1,4 @@
-# Buoy: project context for people and LLM agents
+# Floaty: project context for people and LLM agents
 
 Read this file first. It explains what the project is, where it stands, why the design looks the way it
 does, where every file lives, how to regenerate everything, and how the owner likes work done.
@@ -8,18 +8,23 @@ Status as of 2026-11-26. Team Futurist (MBZUAI): Konstantin Smirnov (lead), Mala
 
 ---
 
-## 1. What Buoy is
+## 1. What Floaty is
 
-Buoy is a floating guide robot entered in the **Stanford Center on Longevity Design Challenge 2026–27,
+**Floaty: a floating companion that guides the way.** The project was called "Buoy" (and "Buoy Home") until
+2026-11-26; older files, the conversation log and the original sources still use that name. The Python modules
+(`buoy_v5.py` etc.), the conda env `buoy` and the `BUOY_*` environment variables keep the old prefix on purpose
+so nothing breaks.
+
+Floaty is a floating guide robot entered in the **Stanford Center on Longevity Design Challenge 2026–27,
 "Human-Centered Robotics for Longevity"**, category **Mobility and Physical Safety** ("helping someone
 navigate an unfamiliar environment independently").
 
 - **Form**: a soft, sealed helium film envelope about 0.9 m across (Snowball-like look: hemisphere head,
   dark visor with a 16x7 LED pixel face, two ear flaps), with a small hexagonal bay underneath holding the
   battery, electronics and four small guarded, ducted propellers.
-- **Behaviour**: someone (family, carer, staff, friend) chooses a destination; Buoy floats 1–2 m ahead of the
+- **Behaviour**: someone (family, carer, staff, friend) chooses a destination; Floaty floats 1–2 m ahead of the
   walker at eye level, turns at junctions, slows or waits, gives short spoken prompts. "Its position is the
-  instruction: follow Buoy." Nothing in the walker's hands, no screen, no route to remember.
+  instruction: follow Floaty." Nothing in the walker's hands, no screen, no route to remember.
 - **Lift**: helium carries the robot with motors off; propellers only steer (a few gram-force). Quiet, soft,
   hours of float. Parks in a ceiling dock to recharge.
 - **Where**: hospitals, clinics, malls, care homes, homes, and calm-weather walks outside.
@@ -32,14 +37,14 @@ navigate an unfamiliar environment independently").
   treasure hunt with grandchildren.
 
 The concept evolved: it started as an indoor companion balloon (original spec), then an outdoor
-phone-steered balloon walking guide ("Buoy - Design proposal.pptx"), and settled on the floating guide above.
+phone-steered balloon walking guide ("Floaty - Design proposal.pptx"), and settled on the floating guide above.
 
 ## 2. Where things stand
 
 | Deliverable | State | File |
 |---|---|---|
-| Phase I slide deck (problem framing, 6 slides) | done, owner-approved layout | `context/submission/Buoy_Phase1_deck.pptx` (built by `eng/slides/make_deck.py`) |
-| Submission form answers (13 fields, within char limits) | drafted | `context/submission/Buoy_Submission_Form_2026-2027.odt` (built by `eng/form/fill_form.py`) |
+| Phase I slide deck (problem framing, 6 slides) | done, owner-approved layout | `context/submission/Floaty_Phase1_deck.pptx` (built by `eng/slides/make_deck.py`) |
+| Submission form answers (13 fields, within char limits) | drafted | `context/submission/Floaty_Submission_Form_2026-2027.odt` (built by `eng/form/fill_form.py`) |
 | Storyboard (form requires 6–10 slides: moment of need, 2–3 frames of use, human connection, before/after) | **not done** | — |
 | Form fields only the team can answer: roles, "how did you hear", funding, other competitions | **open** | — |
 | Mk5 CAD, renders, STL/STEP, parts catalogue, physics check, MuJoCo flight test + video | done | see section 4 |
@@ -130,7 +135,7 @@ BUOY_SIM=mk5 mamba run -n buoy python eng/sim/record.py     # flight test + vide
 BUOY_SIM=mk5 mamba run -n buoy python eng/sim/dump_traj.py  # trajectory for flight_path.py
 blender -b --python eng/blender/flight_path.py
 
-mamba run -n buoy python eng/slides/make_deck.py    # -> eng/out/Buoy_Phase1_deck.pptx
+mamba run -n buoy python eng/slides/make_deck.py    # -> eng/out/Floaty_Phase1_deck.pptx
 python3 eng/form/fill_form.py                       # reads the blank form from ~/Downloads (copy in context/submission)
 mamba run -n buoy python eng/report.py              # reassemble eng/out/00_engineering_report.md
 ```

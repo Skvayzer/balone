@@ -1,4 +1,4 @@
-<!-- Buoy Home Mk4 in MuJoCo.
+<!-- Floaty Mk4 in MuJoCo.
      Physics: approximate overlapping head sphere + torso ellipsoid for drag
      and contacts; invisible (group 3). This dry-mass demo omits enclosed gas
      inertia and acceleration added mass. fluidcoef cannot tune added mass.

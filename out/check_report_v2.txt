@@ -1,5 +1,5 @@
 ==========================================================================
-BUOY HOME Mk2 (styled variant) - model check
+FLOATY Mk2 (styled variant) - model check
 ==========================================================================
 
 MASS BUDGET

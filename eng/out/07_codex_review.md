@@ -1,4 +1,4 @@
-# Buoy Home Mk4 — engineering review
+# Floaty Mk4 — engineering review
 
 Reviewed 6 October 2026 against `eng/ref/CODEX_BRIEF.md`. Read the assembled report, all requested Mk4/physics/propeller/simulation sources, original specification, both reference images, and the existing Mk4 side render. Also inspected the gore and wiring generators and build/BOM sections. No renderer or `record.py` was run. File/line references below identify the reviewed implementation; corrected files use their post-review locations. Existing exported meshes, drawings and assembled report remain pre-review artifacts until regenerated.
 
@@ -140,14 +140,14 @@ At 0.75R, CAD chord is approximately **8 mm**, thickness **0.8 mm (~10% chord)**
 
 **What toroidal evidence supports:**
 
-| Source | Actual evidence | Limit for Buoy |
+| Source | Actual evidence | Limit for Floaty |
 |---|---|---|
 | MIT Lincoln Laboratory, 2022 technology highlight, Sebastian/Strem invention | Commercial-drone prototypes, acoustic spectra and comparable thrust at similar power | A two-page technology summary, not a documented 90 mm / 3–6 gf polar/acoustic dataset. It does not substantiate a universal “10 dB at equal thrust” credit. [MIT primary PDF](https://www.ll.mit.edu/sites/default/files/other/doc/2023-02/TVO_Technology_Highlight_41_Toroidal_Propeller.pdf) |
 | Sharrow manufacturer trials | Boat fuel economy, speed/slip and noise benefits for specified installations | Water, large propellers, different Reynolds/loading/cavitation regimes; cannot transfer fuel/slip improvements to static micro-air propulsion. Slip-based advance is not shaft efficiency `TV/P`. [Sharrow on-water comparison](https://www.sharrowmarine.com/on-water-experiences/2022/11/2/efav9gwj4vyfieolazvkx131nkl37z) |
-| Vijay et al., 2025 preprint | Six-inch printed props, 6k/12k rpm; at 6k rpm 0.63 N conventional versus 0.73 N toroidal; spectral comparisons | About **64–74 gf**, already >10× Buoy thrust, compared at common rpm rather than equal thrust. Preliminary evidence, not a 90 mm noise guarantee. [Paper and test details](https://arxiv.org/html/2504.12554v1) |
+| Vijay et al., 2025 preprint | Six-inch printed props, 6k/12k rpm; at 6k rpm 0.63 N conventional versus 0.73 N toroidal; spectral comparisons | About **64–74 gf**, already >10× Floaty thrust, compared at common rpm rather than equal thrust. Preliminary evidence, not a 90 mm noise guarantee. [Paper and test details](https://arxiv.org/html/2504.12554v1) |
 | 2025 Journal of Aerospace Engineering study | A **254 mm** toroidal, reported FM around 0.45 | Larger scale; does not settle Re 6–12k, 3–6 gf performance. Abstract-level evidence only in this review. [Study abstract](https://ascelibrary.org/doi/abs/10.1061/JAEEEZ.ASENG-6423) |
 
-I found no source in this review that validates this CAD loop at Buoy's equal-thrust operating point. That is a limit of the reviewed evidence, not a claim that no small-scale work exists anywhere.
+I found no source in this review that validates this CAD loop at Floaty's equal-thrust operating point. That is a limit of the reviewed evidence, not a claim that no small-scale work exists anywhere.
 
 **Specific geometry problem:** `section_wire` projects the nominal helical chord perpendicular to the loop path tangent. Consequently the final chord does not retain `atan(pitch/(2πr))`. With the current 90 mm loop, at path s=0.4 the nominal **7.87°** becomes about **37.75°**; at s=0.5, nominal **7.61°** becomes **81.82°**. The section's camber-up z component reverses sign on the returning branch. Moreover, `z_sep=7` is an endpoint drop: the paired-branch separation is `7|1−2s|`, **3.5 mm at s=.25/.75**, **1.4 mm at .4/.6**, and zero at the connecting tip. It is not two well-separated 7 mm elements with independent clean inflow. The loop also extends beyond the nominal 45 mm centerline radius through its chord.
 

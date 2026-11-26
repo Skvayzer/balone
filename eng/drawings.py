@@ -162,7 +162,7 @@ def ga():
     for a, fn in zip(axs, (side_view, front_view, top_view)):
         fn(a); a.set_aspect("equal"); a.grid(alpha=0.15); a.tick_params(labelsize=6)
         a.set_xlabel("mm", fontsize=7)
-    fig.suptitle(f"BUOY HOME Mk4 - GENERAL ARRANGEMENT   head radius R = {R:.0f} mm   "
+    fig.suptitle(f"FLOATY Mk4 - GENERAL ARRANGEMENT   head radius R = {R:.0f} mm   "
                  f"envelope {V4.volume_l():.0f} L   flying mass 144 g   dims in mm", fontsize=11)
     fig.text(0.01, 0.01, "Layout L5: three tangential 90 mm props on the waist ring at 120 deg + one "
              "vertical 100 mm prop under the gondola; all bidirectional. Centre of buoyancy 33 mm above "
@@ -260,7 +260,7 @@ def parts():
     ax.set_title("side fin (flat pattern)", fontsize=9)
     for a in axs.ravel():
         a.set_aspect("equal"); a.tick_params(labelsize=6); a.grid(alpha=0.12)
-    fig.suptitle("BUOY HOME Mk4 - PARTS   dims in mm", fontsize=11)
+    fig.suptitle("FLOATY Mk4 - PARTS   dims in mm", fontsize=11)
     fig.tight_layout(rect=(0, 0, 1, 0.97))
     fig.savefig(os.path.join(DRW, "mk4_parts.pdf")); fig.savefig(os.path.join(DRW, "mk4_parts.png"), dpi=110)
 

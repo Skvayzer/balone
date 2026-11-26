@@ -38,7 +38,7 @@ from buoy_v4 import Q        # noqa: E402
 bodies = V.build_v5("happy")
 L = []
 w = L.append
-w("=" * 78 + "\nBUOY HOME Mk5 (parts assembly) - model check\n" + "=" * 78)
+w("=" * 78 + "\nFLOATY Mk5 (parts assembly) - model check\n" + "=" * 78)
 tot = sum(b.mass for b in bodies)
 ball = sum(b.mass for b in bodies if b.name == "ballast")
 dry = tot - ball

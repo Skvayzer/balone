@@ -1,4 +1,4 @@
-"""Buoy Home Mk2 - the styled variant.
+"""Floaty Mk2 - the styled variant.
 
 Same robot, same bill of materials, restyled to the hard-surface reference:
 a flat mushroom cap, a wraparound notched visor, swept ears, a mechanical

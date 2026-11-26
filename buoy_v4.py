@@ -1,4 +1,4 @@
-"""Buoy Home Mk4 - parametric model of the flyable version.
+"""Floaty Mk4 - parametric model of the flyable version.
 
 Same silhouette as Mk3, but the torso is part of the gas envelope instead of a
 printed shell, the flap linkage is gone, and every structural mass is derived

@@ -1,4 +1,4 @@
-# Buoy Home Mk4 - engineering pass
+# Floaty Mk4 - engineering pass
 
 Everything here is generated from the Mk4 parametric model (`../buoy_v4*.py`)
 and from first principles; re-run the scripts after any parameter change.

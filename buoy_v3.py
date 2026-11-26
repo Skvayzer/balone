@@ -1,4 +1,4 @@
-"""Buoy Home Mk3 - the upgraded robot, proportioned on the reference model.
+"""Floaty Mk3 - the upgraded robot, proportioned on the reference model.
 
 Shape is taken from the Snowball desk-toy STLs (see buoy_v3_params.py for the
 measured ratios): hemispherical head, oval top cap, a torso that starts at the

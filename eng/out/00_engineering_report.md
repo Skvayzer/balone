@@ -1,4 +1,4 @@
-# Buoy Home Mk4 - engineering report
+# Floaty Mk4 - engineering report
 
 _Assembled by `eng/report.py` from the generated sections; re-run after any parameter change. Drawings: `eng/drawings/` (GA, parts, gore DXF/PDF, wiring). Renders: `out/renders/v4_*`. Video: `eng/out/03_flight_test.mp4`._
 
@@ -29,7 +29,7 @@ The mass table, every line tagged with where the number comes from, and the buoy
 
 ```
 ==============================================================================
-BUOY HOME Mk4 (flyable) - model check
+FLOATY Mk4 (flyable) - model check
 ==============================================================================
 
 WHERE EVERY GRAM COMES FROM
@@ -900,7 +900,7 @@ Mk5 keeps the Mk4 physics, electronics and thruster layout and rebuilds the robo
 
 ```
 ==============================================================================
-BUOY HOME Mk5 (parts assembly) - model check
+FLOATY Mk5 (parts assembly) - model check
 ==============================================================================
 
 MASS AND BUOYANCY

@@ -150,7 +150,7 @@ def chrome(slide, title, section, page, source=None):
     text(slide, 79, 50, 1762, 80, title, size=31, color=NAVY, bold=True, anchor=MSO_ANCHOR.MIDDLE)
     rect(slide, 79, 140, 1762, 3, ORANGE)
     rect(slide, 0, 1041, 1920, 39, NAVY)
-    text(slide, 79, 1046, 1600, 28, f"{section}  ·  Buoy – Design proposal – Stanford Center on Longevity Design Challenge 2026–27",
+    text(slide, 79, 1046, 1600, 28, f"{section}  ·  Floaty – Design proposal – Stanford Center on Longevity Design Challenge 2026–27",
          size=9, color=WHITE, anchor=MSO_ANCHOR.MIDDLE)
     text(slide, 1762, 1045, 79, 30, str(page), size=10, color=WHITE, align=PP_ALIGN.RIGHT, anchor=MSO_ANCHOR.MIDDLE)
     if source:
@@ -201,11 +201,11 @@ def table(slide, x, y, w, col_fracs, rows, size=12.5, header_fill=NAVY, row_h=46
 # 1. cover: the CAT title slide, re-texted, with our render in place of its picture
 s = prs.slides[0]
 by_name = {sh.name: sh for sh in s.shapes}
-set_text(by_name["TextBox 3"], ["Buoy: a floating guide", "for the places people stop going to"])
+set_text(by_name["TextBox 3"], ["Floaty: a floating companion", "that guides the way"])
 set_text(by_name["TextBox 5"], ["DESIGN PROPOSAL  ·  PHASE I"])
 set_text(by_name["TextBox 7"], ["Human-centered robotics for navigating unfamiliar places, at any age"])
 set_text(by_name["TextBox 8"], ["Team Futurist  •  MBZUAI  •  Category: Mobility and Physical Safety"])
-set_text(by_name["TextBox 10"], ["TITLE  ·  Buoy – Design proposal  ·  Stanford Center on Longevity Design Challenge 2026–27  ·  Human-Centered Robotics for Longevity"])
+set_text(by_name["TextBox 10"], ["TITLE  ·  Floaty – Design proposal  ·  Stanford Center on Longevity Design Challenge 2026–27  ·  Human-Centered Robotics for Longevity"])
 set_text(by_name["TextBox 11"], ["1"])
 set_text(by_name["TextBox 13"], ["Concept render from our CAD model, not a photograph. Lighting: Poly Haven (CC0)."])
 # tidy the band: each line in its own clear strip (title 43-225, rule 245, subtitle 258-316, team 330-368)
@@ -338,6 +338,6 @@ text(s, 1240, 862, 601, 100, "Fig. 3. Simulated flight test (MuJoCo), drawn from
      "2 forward 2 m; 3 sideways 1 m, turn, hold in a 0.4 m/s draft; 4 motors off, rising into the ceiling dock.",
      size=10, color=GREY, line_spacing=1.2)
 
-path = os.path.join(OUT, "Buoy_Phase1_deck.pptx")
+path = os.path.join(OUT, "Floaty_Phase1_deck.pptx")
 prs.save(path)
 print("wrote", path)

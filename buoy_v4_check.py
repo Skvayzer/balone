@@ -26,7 +26,7 @@ def report():
     L = []
     w = L.append
     w("=" * 78)
-    w("BUOY HOME Mk4 (flyable) - model check")
+    w("FLOATY Mk4 (flyable) - model check")
     w("=" * 78)
 
     # ---- where every gram comes from ------------------------------------

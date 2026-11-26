@@ -4,7 +4,7 @@ You are a senior hard-surface / product-viz artist with a Python toolchain. The 
 your job is presentation quality, not engineering changes.
 
 ## Context
-- Project: "Buoy Home", an indoor helium balloon companion robot (780 mm, 209 L two-lobe film
+- Project: "Floaty", an indoor helium balloon companion robot (780 mm, 209 L two-lobe film
   envelope, 16x7 LED face behind a smoked visor, two film fins, waist ring with three tangential
   90 mm props + one vertical 100 mm prop under a small gondola, ceiling dock). Look reference:
   `eng/ref/buoy_reference.jpg` and `eng/ref/preview.webp` (Snowball from Overwatch: soft, friendly,

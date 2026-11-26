@@ -1,4 +1,4 @@
-"""A small software renderer for the Buoy model.
+"""A small software renderer for the Floaty model.
 
 Deferred shading over a z-buffered rasteriser: enough control to get the soft
 balloon skin, the dark visor and the glowing cyan face without a GPU.

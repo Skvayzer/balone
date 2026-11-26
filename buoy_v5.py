@@ -1,4 +1,4 @@
-"""Buoy Home Mk5: the Mk4 design rebuilt as an assembly of real parts.
+"""Floaty Mk5: the Mk4 design rebuilt as an assembly of real parts.
 
 Envelope, fins, internals, masses and physics come from buoy_v4 unchanged.  What is
 new: the Mk3-like silhouette (hemisphere head + shallow dish, bay at the dish pole, pods on

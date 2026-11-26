@@ -1,4 +1,4 @@
-"""Buoy Home Mk4 - the version built to actually fly.
+"""Floaty Mk4 - the version built to actually fly.
 
 Mk3 got the look right by reusing the reference model's shells, but those are
 desk-toy parts: a printed torso, a piston-and-wheel flap linkage, solid

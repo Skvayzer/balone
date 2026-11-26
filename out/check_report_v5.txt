@@ -1,5 +1,5 @@
 ==============================================================================
-BUOY HOME Mk5 (parts assembly) - model check
+FLOATY Mk5 (parts assembly) - model check
 ==============================================================================
 
 MASS AND BUOYANCY

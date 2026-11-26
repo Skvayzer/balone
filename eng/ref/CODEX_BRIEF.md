@@ -1,6 +1,6 @@
 # Review brief for Codex
 
-You are reviewing an indoor helium balloon robot ("Buoy Home") as a senior aerospace /
+You are reviewing an indoor helium balloon robot ("Floaty") as a senior aerospace /
 mechatronics engineer. Be adversarial and specific; prefer numbers and citations to opinions.
 
 ## What is here
