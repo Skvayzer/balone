@@ -18,7 +18,7 @@ It is our entry to the **Stanford Center on Longevity Design Challenge 2026–27
 
 ## How it works
 
-<img src="docs/sources/balone_concept_sketch.jpeg" alt="Whiteboard sketch of the Balone concept" width="260" align="right">
+![Balone concept diagram: cross-section showing the top opening, the drone, the pressurised envelope and the steerable bottom vents](docs/brand/balone_concept_diagram.png)
 
 Balone is a soft envelope with a small drone mounted **inside the top**, under an opening, and
 **vents around the bottom**.
@@ -37,6 +37,9 @@ Balone is a soft envelope with a small drone mounted **inside the top**, under a
 
 The current concept has not yet been sized, simulated or built. The first step is a bench prototype to
 measure envelope pressure, lift from the vents, sideways control from the vent motor, flight time and noise.
+The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) and
+[SVG](docs/brand/balone_concept_diagram.svg); the original whiteboard sketch is
+[`docs/sources/balone_concept_sketch.jpeg`](docs/sources/balone_concept_sketch.jpeg).
 
 ## Storyboard
 
@@ -47,7 +50,7 @@ great-grandchild. "Balone doesn't replace people. It brings them together."
 
 ## Team
 
-Team Futurist, MBZUAI:
+Team Balone, MBZUAI:
 
 - Konstantin Smirnov (lead)
 - Malak Mansour
@@ -55,16 +58,16 @@ Team Futurist, MBZUAI:
 - Noora Al Hajeri
 - Asma Alharthi
 
-## Earlier design: Floaty Mk5 (helium)
+## Earlier design: Balone Mk5 (helium)
 
-Most of this repository holds our earlier concept, **Floaty** (first called "Buoy"): a sealed helium envelope
+Most of this repository holds our earlier version, **Balone Mk5**: a sealed helium envelope
 that floated without power and used four small external propellers only to steer. We carried it through
 CAD, physics checks, a MuJoCo flight model and Blender renders. Its lift margin was very thin (228–240 g
 of helium lift for 213 g of dry mass) and it would need helium refills; Balone replaces the helium with an
 enclosed drone and a pressurised envelope. The Mk5 work stays here as reference, and its CAD, simulation
 and render pipeline will be reused for Balone.
 
-| Floaty Mk5 (previous) | |
+| Balone Mk5 (previous) | |
 |---|---|
 | Envelope | 253 L helium, 12 µm metallized PET, 902 mm wide |
 | Mass / lift | 213 g dry, 228–240 g gross lift (0.90–0.95 g/L helium) |
@@ -76,7 +79,7 @@ and render pipeline will be reused for Balone.
 All Mk5 masses come from CAD bodies with sourced part weights; flight figures are from a MuJoCo model.
 Nothing here is measured on hardware yet.
 
-![Floaty Mk5 leading a walker along a corridor](outputs/blender/v5_usage_indoor.png)
+![Balone Mk5 leading a walker along a corridor](outputs/blender/v5_usage_indoor.png)
 
 ## Repository layout
 
@@ -93,14 +96,14 @@ Nothing here is measured on hardware yet.
 Key documents: [`CONTEXT.md`](CONTEXT.md) (project context and status),
 [`docs/reports/00_engineering_report.md`](docs/reports/00_engineering_report.md) (Mk5 engineering report),
 [`docs/reports/09_mk5_parts.md`](docs/reports/09_mk5_parts.md) (Mk5 parts catalogue),
-[`submission/Floaty_Phase1_deck.pptx`](submission/Floaty_Phase1_deck.pptx) (Phase I deck, helium version).
+[`submission/Balone_Phase1_deck.pptx`](submission/Balone_Phase1_deck.pptx) (Phase I deck, helium version).
 
 > **New to the project, or an LLM agent?** Read [`CONTEXT.md`](CONTEXT.md) first.
 
 ## Getting started
 
 ```bash
-conda env create -f environment.yml && conda activate floaty   # Python 3.11, CadQuery, MuJoCo, …
+conda env create -f environment.yml && conda activate balone   # Python 3.11, CadQuery, MuJoCo, …
 brew install --cask blender                                    # Blender 5.2 LTS, for renders only
 
 # run everything from the repository root
@@ -113,6 +116,6 @@ The full set of commands (renders, simulation, deck, form) is in [`CONTEXT.md`](
 
 ## Licence and third-party assets
 
-Code and design files are © Team Futurist (MBZUAI), all rights reserved until a licence is chosen.
+Code and design files are © Team Balone (MBZUAI), all rights reserved until a licence is chosen.
 Lighting HDRIs in `render/assets/` are CC0 (Poly Haven). Third-party models used for reference or fun
 renders are not redistributed; see [`CONTEXT.md`](CONTEXT.md#7-assets-and-licences).

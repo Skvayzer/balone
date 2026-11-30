@@ -26,7 +26,7 @@ G = 9.81
 gf = lambda n: n * 1000 / G
 
 import json
-SIM = os.environ.get("BUOY_SIM", "mk4")
+SIM = os.environ.get("BALONE_SIM", "mk4")
 CFG = (json.load(open(os.path.join(HERE, "mk5.json"))) if SIM == "mk5"
        else dict(name="Mk4", xml="mk4.xml", V_ENV=0.2086, com_depth=0.210, head_r=0.390))
 SUF = "" if SIM == "mk4" else f"_{SIM}"
@@ -47,7 +47,7 @@ RHO_AIR, V_ENV = 1.204, CFG["V_ENV"]
 vmass = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_BODY, "vmass")
 M_VIRT = float(model.body_mass[vmass])
 MASS = float(model.body_subtreemass[hull]) - M_VIRT
-BUOY = RHO_AIR * V_ENV * G
+BALONE = RHO_AIR * V_ENV * G
 
 # layout matrix in the body frame (force x,y,z and yaw torque), same as Phase 1
 def layout_B():
@@ -84,7 +84,7 @@ KP_XY, KD_XY, KI_XY = 0.14, 0.36, 0.035
 KP_Z, KD_Z, KI_Z = 0.40, 0.65, 0.06
 KP_YAW, KD_YAW = 0.012, 0.010      # N m per rad, per rad/s
 F_H_MAX, F_Z_MAX, M_MAX = 0.059, 0.06, 0.012   # 6 gf horizontal peak = motor rating
-FF_Z = -(BUOY - MASS * G)          # cancel the net buoyancy bias (+3 g by design)
+FF_Z = -(BALONE - MASS * G)          # cancel the net buoyancy bias (+3 g by design)
 _int = np.zeros(3)
 _Fw_f = np.zeros(3)                # first-order command filter; not a slew-rate bound
 _ref_f = None                      # ramped position reference
@@ -107,7 +107,7 @@ def tilt_of(q):
 def apply_buoyancy():
     cb = data.site_xpos[cb_site]
     com = data.xipos[hull]
-    F = np.array([0, 0, BUOY])
+    F = np.array([0, 0, BALONE])
     data.xfrc_applied[hull, :3] = F
     data.xfrc_applied[hull, 3:] = np.cross(cb - com, F)
     data.xfrc_applied[vmass, :3] = np.array([0, 0, M_VIRT * G])   # cancel the virtual mass's weight
@@ -300,7 +300,7 @@ def report(L):
         for a in ax:
             a.axvline(t_ev, color="gray", lw=0.6, alpha=0.6)
         ax[0].text(t_ev + 0.3, ax[0].get_ylim()[1] * 0.92, name, fontsize=7, rotation=90, va="top")
-    fig.suptitle(f"Floaty {CFG['name']} in MuJoCo: hover, climb, translate, yaw, gust, ceiling drift")
+    fig.suptitle(f"Balone {CFG['name']} in MuJoCo: hover, climb, translate, yaw, gust, ceiling drift")
     fig.tight_layout(); fig.savefig(os.path.join(OUT, f"03_flight{SUF}.png"), dpi=120)
     print("wrote 03_flight.png")
 

@@ -1,10 +1,10 @@
-# Buoy Indoor Balloon Robot - Prototyping Spec
+# Balone Indoor Balloon Robot - Prototyping Spec
 
 Oct 3, 2026 · @Constantine
 
 ## Overview
 
-Buoy Home is a helium-filled indoor balloon robot, about 640 mm wide, that floats around a home, talks with people, and shows emotions on a glowing LED face. At rest it floats up against a ceiling dock and charges; when called, it uses three tiny propellers to move around the room.
+Balone is a helium-filled indoor balloon robot, about 640 mm wide, that floats around a home, talks with people, and shows emotions on a glowing LED face. At rest it floats up against a ceiling dock and charges; when called, it uses three tiny propellers to move around the room.
 
 Design goals:
 
@@ -166,7 +166,7 @@ Build in five steps, each one flight-testable before the next adds mass.
 
 ## Brief for the 3D-modelling session
 
-Build a 3D model of Buoy Home from the Geometry and dimensions table, using its coordinate system and sizes exactly.
+Build a 3D model of Balone from the Geometry and dimensions table, using its coordinate system and sizes exactly.
 
 1. **Tool:** a parametric CAD script (for example CadQuery or OpenSCAD) so dimensions can be changed later. Put all key dimensions as named parameters at the top.
 2. **Bodies:** model each row of the Geometry table as a separate, named body: bell, crown cap, visor, ears and hinges, servos, gondola, camera window, speaker grille, boom, horizontal thrusters with guards, tail rod and vertical thruster with guard, tentacles.

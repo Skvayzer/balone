@@ -1,4 +1,4 @@
-"""Floaty - all key dimensions in one place.
+"""Balone - all key dimensions in one place.
 
 Units: mm, grams, degrees.
 Coordinate system (from the spec):

@@ -1,4 +1,4 @@
-# Buoy: full working session with Claude Code
+# Balone: full working session with Claude Code
 
 Exported from the Claude Code session log. Tool calls are listed one per line; their outputs are omitted (see `session_stripped.jsonl.gz` for them). Assistant reasoning is not included.
 
@@ -7,7 +7,7 @@ Exported from the Claude Code session log. Tool calls are listed one per line; t
 
 ## User (1)
 
-Read Downloads/Buoy Indoor Balloon Robot - Prototyping Spec.md  I want you to 3d model the prototype of the robot. I want it to look something like this with this cute LED face. (look at downloads/preview.webp )
+Read Downloads/Balone Indoor Balloon Robot - Prototyping Spec.md  I want you to 3d model the prototype of the robot. I want it to look something like this with this cute LED face. (look at downloads/preview.webp )
 
 
 **Claude:**
@@ -17,7 +17,7 @@ I'll start by reading the spec and looking at the reference image.
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/Downloads/Buoy Indoor Balloon Robot - Prototyping Spec.md
+- `Read`: /Users/konstantinsmirnov/Downloads/Balone Indoor Balloon Robot - Prototyping Spec.md
 
 
 **Claude:**
@@ -187,7 +187,7 @@ Model, checks and exports are solid. Now the renderer — a small deferred-shadi
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/test_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/test_threequarter.png
 
 
 **Claude:**
@@ -202,7 +202,7 @@ Good first pass. Refining the look — finer tessellation, subtler seams, moodie
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/test_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/test_threequarter.png
 
 
 **Claude:**
@@ -212,7 +212,7 @@ Good first pass. Refining the look — finer tessellation, subtler seams, moodie
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/test_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/test_face.png
 
 
 **Claude:**
@@ -222,7 +222,7 @@ Good first pass. Refining the look — finer tessellation, subtler seams, moodie
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/dbg_face_nofilm.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/dbg_face_nofilm.png
 
 
 **Claude:**
@@ -232,7 +232,7 @@ Good first pass. Refining the look — finer tessellation, subtler seams, moodie
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/dbg_face_noleds.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/dbg_face_noleds.png
 
 
 **Claude:**
@@ -242,7 +242,7 @@ Good first pass. Refining the look — finer tessellation, subtler seams, moodie
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/test_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/test_face.png
 
 
 **Claude:**
@@ -252,7 +252,7 @@ Good first pass. Refining the look — finer tessellation, subtler seams, moodie
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/test_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/test_face.png
 
 
 **Claude:**
@@ -272,7 +272,7 @@ Now the final view set:
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/Downloads/buoy_reference.jpg
+- `Read`: /Users/konstantinsmirnov/Downloads/balone_reference.jpg
 
 
 **Claude:**
@@ -282,7 +282,7 @@ Got it — the full reference is a much harder-surface, flatter "mushroom" robot
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/04_underside.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/04_underside.png
 
 
 **Claude:**
@@ -347,12 +347,12 @@ The reference is a hard-surface "mushroom" robot — flatter dome, wraparound no
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_test34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_test34.png
 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_testface.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_testface.png
 
 
 **Claude:**
@@ -392,17 +392,12 @@ Reworking v2: mushroom-cap profile (no "chin"), broader mirrored ears, repositio
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_test34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_test34.png
 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_testface.png
-
-
-**Claude:**
-
-- `Bash`: 
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_testface.png
 
 
 **Claude:**
@@ -412,7 +407,12 @@ Reworking v2: mushroom-cap profile (no "chin"), broader mirrored ears, repositio
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_test34.png
+- `Bash`: 
+
+
+**Claude:**
+
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_test34.png
 
 
 **Claude:**
@@ -422,7 +422,7 @@ Reworking v2: mushroom-cap profile (no "chin"), broader mirrored ears, repositio
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_testface.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_testface.png
 
 
 **Claude:**
@@ -432,7 +432,7 @@ Reworking v2: mushroom-cap profile (no "chin"), broader mirrored ears, repositio
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_test34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_test34.png
 
 
 **Claude:**
@@ -479,12 +479,12 @@ continue
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_03_threequarter.png
 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_04_underside.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_04_underside.png
 
 
 **Claude:**
@@ -494,7 +494,7 @@ continue
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v2_05_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v2_05_face.png
 
 
 **Claude:**
@@ -564,7 +564,7 @@ Now the third prototype — upgraded payload (2000 mAh, 16×10 pixel face, quiet
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_03_threequarter.png
 
 
 **Claude:**
@@ -574,7 +574,7 @@ Now the third prototype — upgraded payload (2000 mAh, 16×10 pixel face, quiet
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_07_expressions.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_07_expressions.png
 
 
 ---
@@ -606,18 +606,18 @@ The expression sheet works. Final step — v3 exports and the project README:
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_05_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_05_face.png
 
 
 **Claude:**
 
-Done. Everything is in `/Users/konstantinsmirnov/robotics/buoy/` — three parametric CadQuery models, each with its own mass/buoyancy/clearance report, STEP+STL+GLB exports, and a render set.
+Done. Everything is in `/Users/konstantinsmirnov/robotics/balone/` — three parametric CadQuery models, each with its own mass/buoyancy/clearance report, STEP+STL+GLB exports, and a render set.
 
-**Mk1** (`buoy_model.py`) is the literal spec build — 580 mm pearl bell, tentacles, tail boom. It reproduces the spec's numbers exactly (45.3 g payload, 62.9 g flying, 84.5 L) and that's what makes it look like a balloon with a sticker on it. Kept because it's the document of record.
+**Mk1** (`balone_model.py`) is the literal spec build — 580 mm pearl bell, tentacles, tail boom. It reproduces the spec's numbers exactly (45.3 g payload, 62.9 g flying, 84.5 L) and that's what makes it look like a balloon with a sticker on it. Kept because it's the document of record.
 
-**Mk2** (`buoy_v2.py`) is the reference redesign: 740 × 330 mushroom cap, wraparound smoked visor with the chin notch (camera lives in it), four glowing bar-eyes, swept blade ears on visible hinges, gunmetal equipment bay with orange accents, gold ring, central ducted nozzle and two olive thruster pods.
+**Mk2** (`balone_v2.py`) is the reference redesign: 740 × 330 mushroom cap, wraparound smoked visor with the chin notch (camera lives in it), four glowing bar-eyes, swept blade ears on visible hinges, gunmetal equipment bay with orange accents, gold ring, central ducted nozzle and two olive thruster pods.
 
-**Mk3** (`buoy_v3.py`) is Mk2 plus the upgrade brief: 2000 mAh battery, a real **16 × 10 / 160-pixel animated face** (expressions are 10-line bitmaps in the source — `v3_07_expressions.png` renders idle, happy, listening, speaking, love, sleepy), and three **90 mm brushless props in ducts** instead of 46 mm screamers. 960 × 435 cap, 217 L, 171.5 g flying, 2.5 h hovering / 1.4 h working.
+**Mk3** (`balone_v3.py`) is Mk2 plus the upgrade brief: 2000 mAh battery, a real **16 × 10 / 160-pixel animated face** (expressions are 10-line bitmaps in the source — `v3_07_expressions.png` renders idle, happy, listening, speaking, love, sleepy), and three **90 mm brushless props in ducts** instead of 46 mm screamers. 960 × 435 cap, 217 L, 171.5 g flying, 2.5 h hovering / 1.4 h working.
 
 Three things the checks turned up that you'll want to know:
 
@@ -652,7 +652,7 @@ You're right — I kept the overall silhouette ratio but the *upper* dome was a 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -677,7 +677,7 @@ Overshot into an egg. Dialing to a domed head with a rounded underside, and solv
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -692,7 +692,7 @@ The hemisphere + deep convex bottom is inherently egg-shaped. A heat-sealed foil
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -707,7 +707,7 @@ Dome and body now read correctly. Three fixes: the rim seam is too heavy, the ea
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -737,7 +737,7 @@ The floating hoop was a leftover band placed at elevation −18, which `surf()` 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -868,7 +868,7 @@ Rebuilding Mk3 to those measured proportions — bigger torso, three tilted thru
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -878,7 +878,7 @@ Rebuilding Mk3 to those measured proportions — bigger torso, three tilted thru
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -968,7 +968,7 @@ The reference visor opening is small (12 mm = 0.27R tall), so our big pixel face
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -1018,7 +1018,7 @@ Ballast window moved with the lighter face; setting it and running the full Mk3 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_07_expressions.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_07_expressions.png
 
 
 ---
@@ -1030,7 +1030,7 @@ Ballast window moved with the lighter face; setting it and running the full Mk3 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_03_threequarter.png
 
 
 ---
@@ -1062,7 +1062,7 @@ Right — let me redesign the underside around actual flight physics: the envelo
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_t34.png
 
 
 **Claude:**
@@ -1072,7 +1072,7 @@ Right — let me redesign the underside around actual flight physics: the envelo
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_tunder.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_tunder.png
 
 
 **Claude:**
@@ -1114,7 +1114,7 @@ The physics check caught a real bug in the ballast placement plus an under-sized
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_02_side.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_02_side.png
 
 
 **Claude:**
@@ -1129,7 +1129,7 @@ The physics check caught a real bug in the ballast placement plus an under-sized
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v3_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v3_03_threequarter.png
 
 
 **Claude:**
@@ -1228,7 +1228,7 @@ The two-lobe idea pays off: making the "torso" part of the gas envelope turns de
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v4_t34.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v4_t34.png
 
 
 **Claude:**
@@ -1263,7 +1263,7 @@ Perfect trim and a 221 mm righting lever. Views and exports — and since Mk4 ha
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v4_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v4_03_threequarter.png
 
 
 **Claude:**
@@ -1278,7 +1278,7 @@ Now the README, with Mk4 as the build-it version:
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v4_07_expressions.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v4_07_expressions.png
 
 
 ---
@@ -1298,7 +1298,7 @@ Looking at the Mk3 render the way you did: the printed torso, the piston-and-whe
 
 1. **If it can be the balloon, it is the balloon.** The torso isn't a fairing hanging under the envelope — it's a second lobe of the *same* heat-sealed envelope, 69 L of the 170 L total. About 12 g of dead shell became lift. The white cap, blue head, grey torso and orange patches are printed gores of one film, so the colours weigh nothing.
 2. **Five rigid assemblies, total**: face panel, waist ring carrying the motor arms, gondola tray, three arms with guards, dock plate. Everything else is 12 µm film, 1 mm carbon rod, or air.
-3. **Every mass is derived.** `buoy_v4_check.py` prints each structural number as an area × areal density and each component as an off-the-shelf part — envelope 1.60 m² × 16.7 g/m² × 1.15 = 30.7 g, visor backing 777 cm² of 2 mm Depron = 5.1 g, 112 LEDs × 8 mg = 0.9 g, and so on. The model's own body-by-body total agrees with that table to the gram; printing both is what makes it checkable.
+3. **Every mass is derived.** `balone_v4_check.py` prints each structural number as an area × areal density and each component as an off-the-shelf part — envelope 1.60 m² × 16.7 g/m² × 1.15 = 30.7 g, visor backing 777 cm² of 2 mm Depron = 5.1 g, 112 LEDs × 8 mg = 0.9 g, and so on. The model's own body-by-body total agrees with that table to the gram; printing both is what makes it checkable.
 
 **Result: 728 mm wide, 143.7 g flying against 153–161 g of lift** — against Mk3's 904 mm and 161 g carried on a 222 L envelope.
 
@@ -1456,7 +1456,7 @@ Phase 1 done. Now three independent pieces at once: the BEMT propeller design co
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_flight.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_flight.png
 
 
 **Claude:**
@@ -1543,7 +1543,7 @@ Debugging the flight controller: the thrusters test correctly in isolation, so t
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_flight.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_flight.png
 
 
 **Claude:**
@@ -1730,7 +1730,7 @@ Continuing. Applying the controller fixes and checking the toroidal blade.
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v4_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v4_03_threequarter.png
 
 
 **Claude:**
@@ -1740,7 +1740,7 @@ The Mk4 render now shows the L5 layout correctly. Final items: check the GA draw
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/drawings/mk4_GA.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/drawings/mk4_GA.png
 
 
 **Claude:**
@@ -1765,7 +1765,7 @@ All six phases are done. Here's what came out, and what changed because of it.
 
 **Deliverables in `eng/`** (index in `eng/README.md`): physics memo, BEMT sweep, 5 prop STLs, bench procedure + analyser, MuJoCo model + controller + flight log, Chinese-sourced BOM with masses and prices (~$110–150 flight hardware, ~$70–100 structure/tools), 12-gore envelope cut pattern (DXF 1:1, 2.2 m² of film, 26 m of seam), dimensioned general-arrangement and parts drawings, wiring schematic with power budget, and a 22-step build-and-test plan with pass criteria and a firmware task table.
 
-**Still estimates until you measure them:** helium purity and loss rate, each prop's real dBA, the real added mass, motor current at 3 gf, part masses. Each has a slot in `buoy_v4_params.py` and a step in the plan.
+**Still estimates until you measure them:** helium purity and loss rate, each prop's real dBA, the real added mass, motor current at 3 gf, part masses. Each has a slot in `balone_v4_params.py` and a step in the plan.
 
 Sources used for the BOM: [BetaFPV 1102 motors](https://betafpv.com/products/1102-13500kv-brushless-motors), [RS1102 2.8 g](https://shop.makerfire.com/products/4pcs-1102-13500kv-brushless-motors-2s-ex1102-micro-drone-motor-for-micro-fpv-racing-drone), [1104 4500KV](https://www.amazon.com/ZCERA-Motor-1104-4500KV-Brushless/dp/B0DHGQPRV3), [MIT LL toroidal propeller](https://www.ll.mit.edu/partner-us/available-technologies/toroidal-propeller-0), [toroidal props on AliExpress](https://fr.aliexpress.com/w/wholesale-toroidal-propeller.html), [EEMB 2000 mAh 1S](https://www.amazon.com/EEMB-2000mAh-Battery-Rechargeable-Connector/dp/B08214DJLJ), [BetaFPV 1S 5A ESC/FC](https://betafpv.com/products/f4-1s-5a-aio-brushless-flight-controller-elrs-2-4g), [BLHeli_S bidirectional](https://betaflight.com/docs/wiki/getting-started/hardware/esc-firmware), [SimpleFOC Mini](https://docs.simplefoc.com/simplefocmini), [XIAO ESP32S3 Sense](https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html), [ICM-42688 1 g breakout](https://www.amazon.com/Sysrox-Accelerometer-Gyroscope-icm-42688-Precision/dp/B0CZF512CT), [Pololu VL53L1X 0.5 g](https://www.pololu.com/product/3415), [WS2812B-2020 at LCSC](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Worldsemi-WS2812B-2020_C965555.html), [1.7 g micro servo](https://microbirds.com/1-7g-micro-digital-servos-1mm-pitch/), [1 mm carbon rod](https://www.aliexpress.com/w/wholesale-carbon-fiber-rod.html), [12 µm metallized PET](https://www.alibaba.com/product-detail/6-Micron-Double-side-Aluminized-Metallized_1600848479687.html), [300 mm impulse sealer](https://www.vevor.com/commercial-bag-sealers-c_12273/vevor-impulse-sealer-12-inch-manual-heat-seal-machine-with-adjustable-heating-mode-abs-shrink-wrap-bag-sealers-for-plastic-mylar-pe-pp-bags-portable-poly-bag-sealing-machine-with-extra-replace-kit-p_010764096706), [foil balloon valves](https://support.bargainballoons.com/support/solutions/articles/27000057674-can-i-add-more-helium-to-a-foil-balloon-), [magnetic pogo connectors](https://www.aliexpress.com/w/wholesale-magnetic-pogo-pin.html), [3 mm XPS foam](https://hobbyking.com/en_us/aero-modelling-foam-board-3mm-x-500mm-x-1000mm-white.html), [15 × 5 mm countersunk magnet](https://www.couragemagnet.com/neodymium-countersunk-magnets/465.html).
 
@@ -1806,7 +1806,7 @@ Yes — the controller was tested closed-loop in MuJoCo (that's what `03_flight_
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_video_frames.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_video_frames.png
 
 
 **Claude:**
@@ -1826,7 +1826,7 @@ Video recorded (40 s, 960×540). It's too dark — the ceiling slab sits between
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_video_frames.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_video_frames.png
 
 
 **Claude:**
@@ -1871,7 +1871,7 @@ You're right, and that's on me: the MuJoCo file uses a crude physics proxy (a sp
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_video_frames.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_video_frames.png
 
 
 **Claude:**
@@ -2028,12 +2028,12 @@ in video you use regular propellers. but you offered to use bemp propellers or w
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_video_frames.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_video_frames.png
 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v4_08_prop_closeup.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v4_08_prop_closeup.png
 
 
 **Claude:**
@@ -2043,7 +2043,7 @@ in video you use regular propellers. but you offered to use bemp propellers or w
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/v4_10_prop_candidates.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/v4_10_prop_candidates.png
 
 
 ---
@@ -2063,7 +2063,7 @@ To be precise about the terms: **BEMT** (blade-element momentum theory) is the *
 4. **2-blade** — pushes the tone to 80 Hz, where the ear's A-weighting removes 23 dB.
 5. **100 mm vertical** — the fourth actuator, baseline family.
 
-The CAD now uses the real printable geometry, selected by `prop_style` in `buoy_v4_params.py` (set to **toroidal** for the drawings), and the video is re-recorded with it: `eng/out/03_flight_test.mp4`. Close-up of a toroidal prop in its guard ring on the waist arm: `out/renders/v4_08_prop_closeup.png`.
+The CAD now uses the real printable geometry, selected by `prop_style` in `balone_v4_params.py` (set to **toroidal** for the drawings), and the video is re-recorded with it: `eng/out/03_flight_test.mp4`. Close-up of a toroidal prop in its guard ring on the waist arm: `out/renders/v4_08_prop_closeup.png`.
 
 Cost of the choice: toroidal blades are heavier (1.85 g vs 1.22 g), so flying mass is **164.4 g** and net lift before ballast **+12.0 / +21.8 g** at 0.90 / 0.95 g/L — still inside the window at the 764 mm size.
 
@@ -2079,7 +2079,7 @@ where is the list of components and their weights and calculations of the physic
 
 **Claude:**
 
-All of it exists as separate generated files under `buoy/eng/out/`. Let me stitch them into one report you can read top to bottom, and sync the BOM's weight column with the sourced table first (it still had the earlier numbers).
+All of it exists as separate generated files under `balone/eng/out/`. Let me stitch them into one report you can read top to bottom, and sync the BOM's weight column with the sourced table first (it still had the earlier numbers).
 
 
 **Claude:**
@@ -2094,9 +2094,9 @@ All of it exists as separate generated files under `buoy/eng/out/`. Let me stitc
 
 **Claude:**
 
-Everything is now in one file: **`buoy/eng/out/00_engineering_report.md`** (735 lines), assembled from the generated sections so it stays current when you re-run the scripts. Reading order inside it:
+Everything is now in one file: **`balone/eng/out/00_engineering_report.md`** (735 lines), assembled from the generated sections so it stays current when you re-run the scripts. Reading order inside it:
 
-1. **Components and weights** — the 21-line mass table, each entry tagged [D] datasheet / [L] listing / [C] computed from dimensions × density / [E] estimate, then buoyancy, trim/righting lever, propulsion, clearances, runtime. (Source file: `buoy/out/check_report_v4.txt`, from `buoy_v4_check.py`.)
+1. **Components and weights** — the 21-line mass table, each entry tagged [D] datasheet / [L] listing / [C] computed from dimensions × density / [E] estimate, then buoyancy, trim/righting lever, propulsion, clearances, runtime. (Source file: `balone/out/check_report_v4.txt`, from `balone_v4_check.py`.)
 2. **Bill of materials** — part, exact spec to order, quantity, sourced weight, price, where (AliExpress/Taobao/LCSC), notes. (`eng/out/04_bom.md`, weights now synced with the table.)
 3. **Flight physics and control layout** — lift vs helium purity, temperature and permeation, drag/thrust/acceleration with added mass, pendulum, and the controllability table of six thruster layouts with the allocation math behind the "four motors, not three" decision. (`eng/out/01_physics_and_control.md`, from `eng/phys.py`.)
 4. **Propeller sizing (BEMT)** — the sweep tables and the design point. (`eng/bemt.py`)
@@ -2104,7 +2104,7 @@ Everything is now in one file: **`buoy/eng/out/00_engineering_report.md`** (735 
 7. **Closed-loop flight test** results from MuJoCo, including descent. (`eng/sim/fly.py`)
 8. Simulator comparison. 9. Gore pattern. 10. Wiring and power budget. 11. LED harness. 12. Build sequence, firmware task table, test plan with pass criteria.
 
-Drawings are separate PDFs in `buoy/eng/drawings/` (general arrangement, parts, gore pattern DXF, wiring), renders in `buoy/out/renders/v4_*`, the video at `buoy/eng/out/03_flight_test.mp4`.
+Drawings are separate PDFs in `balone/eng/drawings/` (general arrangement, parts, gore pattern DXF, wiring), renders in `balone/out/renders/v4_*`, the video at `balone/eng/out/03_flight_test.mp4`.
 
 If you'd rather read it as a formatted page than a Markdown file, I can publish it as a private artifact in one step.
 
@@ -2278,7 +2278,7 @@ Codex is powered by OpenAI models with their own knowledge cutoffs and limitatio
 
 **Claude:**
 
-- `Bash`: Run Codex gpt-6-astra xhigh review of the Buoy project in the background
+- `Bash`: Run Codex gpt-6-astra xhigh review of the Balone project in the background
 
 
 **Claude:**
@@ -2333,7 +2333,7 @@ Relaunched correctly (gpt-6-astra, xhigh, workspace-write — in this CLI versio
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/07_codex_review.md
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/07_codex_review.md
 
 
 **Claude:**
@@ -2428,7 +2428,7 @@ Wrapping up: the dock approach now lands on the axis (1 cm off, rises 35 cm into
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_video_frames.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_video_frames.png
 
 
 **Claude:**
@@ -2584,11 +2584,11 @@ This session is being continued from a previous conversation that ran out of con
 
 Summary:
 1. Primary Request and Intent:
-   The user is developing "Buoy Home", an indoor helium balloon companion robot (floats, talks, LED face, ceiling dock). Over the session they asked, in order: (a) read the spec `Downloads/Buoy Indoor Balloon Robot - Prototyping Spec.md` and 3D-model the prototype with a cute LED face like `Downloads/preview.webp`; (b) a second version closer to `Downloads/buoy_reference.jpg` (Snowball from Overwatch) — "modern cool robot"; (c) a third prototype per an upgrade brief (2000 mAh battery, proper animated LED display, helium, noiseless propellers, ~0.78 m); (d) fix the "pancake" head to a half-sphere; (e) use the real reference 3D model `Downloads/Overwatch Snowball Desk Toy - 3470540.zip`; (f) a cute face display filling the whole visor; (g) "it should be a balloon inside and noiseless propellers instead of thrusters at the bottom… redesign considering real physics"; (h) a new lightweight realistic version that can actually float (keep old versions); (i) an engineer-grade pass: blueprints, real buyable parts (Chinese sourcing, 3D printing available, more actuators possible), physics, control analysis ("can it fly up, down, sides?"), quiet propeller shapes (toroidal etc.), and whether to use Isaac Sim / MuJoCo / mjlab / drone sims to test control — "propose the plan first", then "Do the plan"; (j) record a video of the control test using the actual Mk4 model; (k) confirm descent capability; (l) "no weight assumptions, real weights of real components" — can it really be buoyant; (m) which propeller type was used/offered; (n) where to read the component list, weights, physics and control calculations; (o) have Codex (gpt-6-astra) review proposal/design/physics/sim/plausibility and fix it, especially propellers; (p) total price; (q) balloon material; (r) MOST RECENT: "Analyze this idea and if it's physically feasible. compare it to our robot design. /Users/konstantinsmirnov/Downloads/2026.10.11 Hot Air Aerial Robot.pdf".
+   The user is developing "Balone", an indoor helium balloon companion robot (floats, talks, LED face, ceiling dock). Over the session they asked, in order: (a) read the spec `Downloads/Balone Indoor Balloon Robot - Prototyping Spec.md` and 3D-model the prototype with a cute LED face like `Downloads/preview.webp`; (b) a second version closer to `Downloads/balone_reference.jpg` (Snowball from Overwatch) — "modern cool robot"; (c) a third prototype per an upgrade brief (2000 mAh battery, proper animated LED display, helium, noiseless propellers, ~0.78 m); (d) fix the "pancake" head to a half-sphere; (e) use the real reference 3D model `Downloads/Overwatch Snowball Desk Toy - 3470540.zip`; (f) a cute face display filling the whole visor; (g) "it should be a balloon inside and noiseless propellers instead of thrusters at the bottom… redesign considering real physics"; (h) a new lightweight realistic version that can actually float (keep old versions); (i) an engineer-grade pass: blueprints, real buyable parts (Chinese sourcing, 3D printing available, more actuators possible), physics, control analysis ("can it fly up, down, sides?"), quiet propeller shapes (toroidal etc.), and whether to use Isaac Sim / MuJoCo / mjlab / drone sims to test control — "propose the plan first", then "Do the plan"; (j) record a video of the control test using the actual Mk4 model; (k) confirm descent capability; (l) "no weight assumptions, real weights of real components" — can it really be buoyant; (m) which propeller type was used/offered; (n) where to read the component list, weights, physics and control calculations; (o) have Codex (gpt-6-astra) review proposal/design/physics/sim/plausibility and fix it, especially propellers; (p) total price; (q) balloon material; (r) MOST RECENT: "Analyze this idea and if it's physically feasible. compare it to our robot design. /Users/konstantinsmirnov/Downloads/2026.10.11 Hot Air Aerial Robot.pdf".
 
 2. Key Technical Concepts:
-   - CadQuery 2.8 parametric CAD; conda env `buoy` (run with `mamba run -n buoy python …`; set `MPLCONFIGDIR=/private/tmp/buoy-mpl` to avoid cache issues). Also mujoco 3.14, scipy, matplotlib, ezdxf, imageio+imageio-ffmpeg, pypdf.
-   - Custom software renderer `buoy_render.py` (z-buffer deferred shading, transparency pass with backface cull, emissive bloom, mesh smoothing with vertex welding; TriMesh duck-typing via `tessellate()`).
+   - CadQuery 2.8 parametric CAD; conda env `balone` (run with `mamba run -n balone python …`; set `MPLCONFIGDIR=/private/tmp/balone-mpl` to avoid cache issues). Also mujoco 3.14, scipy, matplotlib, ezdxf, imageio+imageio-ffmpeg, pypdf.
+   - Custom software renderer `balone_render.py` (z-buffer deferred shading, transparency pass with backface cull, emissive bloom, mesh smoothing with vertex welding; TriMesh duck-typing via `tessellate()`).
    - Envelope geometry: Mk4 two-lobe profile (hemisphere head R + tucked torso lobe, `PROFILE_LOWER` normalized), volume/area by revolution integration; conformal panels built by a star-shaped cutter intersected with offset ellipsoids; "printed gores" for colour (zero mass).
    - Physics: lift = V(ρ_air−ρ_gas), design 0.90–0.95 g/L; taut vs slack envelope thermal regimes; permeation; added mass (0.5ρV); drag Cd≈0.55; centre of buoyancy = envelope volume centroid, righting lever CB−CoM; ballast solved for CoM on axis; reverse-thrust derating 0.65; vertical prop efficient direction = down.
    - Control: 4-DOF (x,y,z,yaw) needs ≥4 actuators; layout L5 = 3 tangential horizontal props on waist ring at 120° + 1 vertical prop; pseudo-inverse allocation, PID with buoyancy feed-forward, conditional integration, reference ramping (0.30 m/s horiz, 0.20 m/s vert), slew filter.
@@ -2598,17 +2598,17 @@ Summary:
    - Codex CLI (skill-codex plugin; `codex exec --skip-git-repo-check -m gpt-6-astra --config model_reasoning_effort="xhigh" --sandbox workspace-write -C <dir> "<prompt>" </dev/null`; `--full-auto` is NOT valid in codex-cli 0.160.1).
    - Hot-air balloon thermodynamics (latest task): lift per L = ρ_air(1−T0/T), skin heat loss by natural convection + radiation, heat-up energy, cooling time constant.
 
-3. Files and Code Sections (all under /Users/konstantinsmirnov/robotics/buoy/):
-   - `buoy_params.py`, `buoy_model.py`, `buoy_checks.py`, `buoy_export.py`, `buoy_views.py` — Mk1 (spec-faithful, kept untouched). `buoy_model.py` also hosts shared `Body`, `Mat`, `MATS`, `place()` (gp_Trsf.SetValues + `shape.moved(cq.Location(t))`), `sphere()`.
-   - `buoy_v2_params.py`, `buoy_v2.py`, `buoy_v2_check.py/_views/_export` — Mk2 (kept). `buoy_v3_params.py`, `buoy_v3.py`, `buoy_ref.py` (STL loader/TriMesh, REF_DIR in scratchpad `…/scratchpad/snowball/stls/STLs`), `buoy_v3_check/views/export` — Mk3 using reference meshes (CC BY-NC-SA attribution in out/stl/ATTRIBUTION.txt).
-   - `buoy_v4_params.py` — Mk4 current design. Key values: `R = 390.0`; `dome_a = dome_c = R`; `dome_c_low = 0.15R`; `PROFILE_LOWER` list; film `AREAL` dict with `mpet_12um_hs = 19.0`, `ENVELOPE_FILM = "mpet_12um_hs"`; `PROP_MASS = dict(baseline=1.22, serrated=1.30, toroidal=1.85, twoblade=0.94, vertical=1.42)`; `prop_style = "baseline"`; propulsion L5: `thr_n=3, thr_tilt=0, thr_r=0.70R, thr_z=-0.64R, vert_x=-215.0, vert_z=-1.095R-30, prop_d=90, vert_prop_d=100, guard_gap=8, guard_wire=3, arm_d=6, motor_d=11, motor_l=13`; `ring_r=0.505R, ring_z=-0.415R`; gondola 192×130×62 at `gond_z=-1.095R`, `gond_x=-34`; `dock_magnet_gf=2.0`; `ballast_g=10.0`; `PARTS` with sourced masses (board 6.0 [L], battery 40.0 [L], charger 1.6, amp 1.2 [D], speaker 3.0, imu 1.0, tof 0.6, wiring 4.5 [C], motor 2.79 [D], prop 1.3, esc 0.6 [L], servo 1.7 [D], led 0.009, led_grid_wire 2.4, connectors 2.0 [E], dock_plate 2.2, carbon_rod_gm 1.22, misc 4.0 [E], reserve 8.0 [E]); `PROVENANCE` dict.
-   - `buoy_v4.py` — builders: build_envelope (envelope + gores), build_face (16×7 pixels, EXPRESSIONS imported from buoy_v3), build_fins, build_rig (waist ring, gondola, stays), `prop()` (loads eng/props.py generators per prop_style, cached), `prop_mass()`, `thruster_frame(i)` (ring tangential; i=3 vertical at `Vector(Q["vert_x"],0,Q["vert_z"])`, ez=(0,0,-1)), build_thrusters (arm from gondola rear corner for vertical), build_dock_plate, build_internals (incl. charger/imu/tof/reserve bodies), build_ballast (x solved, clamp ±0.45·gond_l around gond_x), build_v4(expression).
-   - `buoy_v4_check.py` — writes `out/check_report_v4.txt`: provenance mass table (incl. "Reserve" row, 4 motors/props/ESCs), film options comparison, buoyancy, trim (CB from envelope centroid), propulsion, clearances, runtime.
+3. Files and Code Sections (all under /Users/konstantinsmirnov/robotics/balone/):
+   - `balone_params.py`, `balone_model.py`, `balone_checks.py`, `balone_export.py`, `balone_views.py` — Mk1 (spec-faithful, kept untouched). `balone_model.py` also hosts shared `Body`, `Mat`, `MATS`, `place()` (gp_Trsf.SetValues + `shape.moved(cq.Location(t))`), `sphere()`.
+   - `balone_v2_params.py`, `balone_v2.py`, `balone_v2_check.py/_views/_export` — Mk2 (kept). `balone_v3_params.py`, `balone_v3.py`, `balone_ref.py` (STL loader/TriMesh, REF_DIR in scratchpad `…/scratchpad/snowball/stls/STLs`), `balone_v3_check/views/export` — Mk3 using reference meshes (CC BY-NC-SA attribution in out/stl/ATTRIBUTION.txt).
+   - `balone_v4_params.py` — Mk4 current design. Key values: `R = 390.0`; `dome_a = dome_c = R`; `dome_c_low = 0.15R`; `PROFILE_LOWER` list; film `AREAL` dict with `mpet_12um_hs = 19.0`, `ENVELOPE_FILM = "mpet_12um_hs"`; `PROP_MASS = dict(baseline=1.22, serrated=1.30, toroidal=1.85, twoblade=0.94, vertical=1.42)`; `prop_style = "baseline"`; propulsion L5: `thr_n=3, thr_tilt=0, thr_r=0.70R, thr_z=-0.64R, vert_x=-215.0, vert_z=-1.095R-30, prop_d=90, vert_prop_d=100, guard_gap=8, guard_wire=3, arm_d=6, motor_d=11, motor_l=13`; `ring_r=0.505R, ring_z=-0.415R`; gondola 192×130×62 at `gond_z=-1.095R`, `gond_x=-34`; `dock_magnet_gf=2.0`; `ballast_g=10.0`; `PARTS` with sourced masses (board 6.0 [L], battery 40.0 [L], charger 1.6, amp 1.2 [D], speaker 3.0, imu 1.0, tof 0.6, wiring 4.5 [C], motor 2.79 [D], prop 1.3, esc 0.6 [L], servo 1.7 [D], led 0.009, led_grid_wire 2.4, connectors 2.0 [E], dock_plate 2.2, carbon_rod_gm 1.22, misc 4.0 [E], reserve 8.0 [E]); `PROVENANCE` dict.
+   - `balone_v4.py` — builders: build_envelope (envelope + gores), build_face (16×7 pixels, EXPRESSIONS imported from balone_v3), build_fins, build_rig (waist ring, gondola, stays), `prop()` (loads eng/props.py generators per prop_style, cached), `prop_mass()`, `thruster_frame(i)` (ring tangential; i=3 vertical at `Vector(Q["vert_x"],0,Q["vert_z"])`, ez=(0,0,-1)), build_thrusters (arm from gondola rear corner for vertical), build_dock_plate, build_internals (incl. charger/imu/tof/reserve bodies), build_ballast (x solved, clamp ±0.45·gond_l around gond_x), build_v4(expression).
+   - `balone_v4_check.py` — writes `out/check_report_v4.txt`: provenance mass table (incl. "Reserve" row, 4 motors/props/ESCs), film options comparison, buoyancy, trim (CB from envelope centroid), propulsion, clearances, runtime.
    - `eng/size.py` — bisection solver for R (criterion net ≥ +13 g at 0.90 g/L, no ballast); rewrites `R = …` in params.
    - `eng/phys.py` → `eng/out/01_physics_and_control.md` (Codex-corrected; m_fly now read from model).
    - `eng/bemt.py`, `eng/props.py` (Codex re-rooted blades, ruled lofts), `eng/review_checks.py` (Codex regressions).
-   - `eng/sim/buoy_mk4.xml` — hull freejoint, `<inertial pos="0 0 -0.210" mass="0.2478" diaginertia="0.018 0.018 0.011"/>`, invisible fluid proxies (sphere 0.390, torso ellipsoid), Mk4 mesh geoms from `eng/sim/meshes/*.stl` (export_meshes.py), prop hinge bodies, `vmass` body (0.1256 kg at z 0.035), sites t0..t2 tangential at r 0.273 z −0.2496, t3 at (−0.215,0,−0.457) zaxis 0 0 −1, actuators ctrlrange ±0.06/±0.07, lights, ceiling at 2.70, dock disc at (2,0,2.67).
-   - `eng/sim/fly.py` — `RHO_AIR, V_ENV = 1.204, 0.2086`; `BUOY = RHO_AIR*V_ENV*G`; `apply_buoyancy()` also cancels vmass weight; gains `KP_XY,KD_XY,KI_XY = 0.14,0.36,0.035`, `KP_Z,KD_Z,KI_Z = 0.40,0.65,0.06`, `F_H_MAX,F_Z_MAX,M_MAX = 0.059,0.06,0.012`; `REV_EFF=0.65`; `_ref_f` ramping with `V_H_MAX,V_Z_MAX=0.30,0.20`; conditional integration; `Z0 = 1.30 - 0.210`; PHASES: hover(0–6), climb 1 m(6–20), descend 1.2 m(20–34), forward 2 m(34–56), sideways(56–72), yaw(72–84), gust(84–104, GUST=(86,98,[-0.4,0.15,0])), fly to dock approach point (104–126, target (2,0,1.70)), motors off (126–152); `run(frame_cb, frame_every)`, `report(L)`.
+   - `eng/sim/balone_mk4.xml` — hull freejoint, `<inertial pos="0 0 -0.210" mass="0.2478" diaginertia="0.018 0.018 0.011"/>`, invisible fluid proxies (sphere 0.390, torso ellipsoid), Mk4 mesh geoms from `eng/sim/meshes/*.stl` (export_meshes.py), prop hinge bodies, `vmass` body (0.1256 kg at z 0.035), sites t0..t2 tangential at r 0.273 z −0.2496, t3 at (−0.215,0,−0.457) zaxis 0 0 −1, actuators ctrlrange ±0.06/±0.07, lights, ceiling at 2.70, dock disc at (2,0,2.67).
+   - `eng/sim/fly.py` — `RHO_AIR, V_ENV = 1.204, 0.2086`; `BALONE = RHO_AIR*V_ENV*G`; `apply_buoyancy()` also cancels vmass weight; gains `KP_XY,KD_XY,KI_XY = 0.14,0.36,0.035`, `KP_Z,KD_Z,KI_Z = 0.40,0.65,0.06`, `F_H_MAX,F_Z_MAX,M_MAX = 0.059,0.06,0.012`; `REV_EFF=0.65`; `_ref_f` ramping with `V_H_MAX,V_Z_MAX=0.30,0.20`; conditional integration; `Z0 = 1.30 - 0.210`; PHASES: hover(0–6), climb 1 m(6–20), descend 1.2 m(20–34), forward 2 m(34–56), sideways(56–72), yaw(72–84), gust(84–104, GUST=(86,98,[-0.4,0.15,0])), fly to dock approach point (104–126, target (2,0,1.70)), motors off (126–152); `run(frame_cb, frame_every)`, `report(L)`.
    - `eng/sim/record.py` — chase-camera video with overlays, prop spinning via hinge qpos, STILL_AT dict, writes `eng/out/03_flight_test.mp4` (1520 frames, 51 s) and `03_video_frames.png`.
    - `eng/sim/export_meshes.py`, `eng/gores.py`, `eng/drawings.py`, `eng/wiring.py` (NODES/WIRES/PIN_TABLE: D0 GPIO1 LED, D1–D3 GPIO2–4 ring ESCs, D4/D5 I2C, D6 GPIO43 BCLK, D7 GPIO44 vertical ESC, D8/D9 I2S, D10 battery ADC; PCA9632 for servos; 500 mA TP4056, 1 A dock, dock state), `eng/report.py` (assembles `eng/out/00_engineering_report.md`, reads `out/check_report_v4.txt` from top-level out/).
    - `eng/out/`: 01…06 docs, `04_bom.md` (with "Cost totals" section: first robot ~$250–440), `07_codex_review.md`, `08_hot_air_comparison.md` (NEW, latest work), `03_flight_log.md`, renders in `out/renders/v4_*`.
@@ -2633,8 +2633,8 @@ Summary:
    Established that 3 fixed props cannot yaw → L5 layout; sized envelope from real weights (780 mm, 209 L, dry 173.9 g incl. 8 g reserve, net +13.8/+24.3 g at 0.90/0.95 g/L); descent requires vertical prop pushing down (efficient direction down, 0.24–0.31 m/s); dock approach now lands on axis and rises 35 cm into dish; gust hold 49 cm fails the 30 cm gate (open). Hot-air proposal analysis completed numerically (file written); final user-facing explanation pending.
 
 6. All user messages:
-   - "Read Downloads/Buoy Indoor Balloon Robot - Prototyping Spec.md I want you to 3d model the prototype of the robot. I want it to look something like this with this cute LED face. (look at downloads/preview.webp)"
-   - "haha YOU DESIGN LOOKS SO WEIRD. create a second version that looks more as Downloads/buoy_reference.jpg it should be modern cool robot, if you follow the reference as close as possible that'd be already great (considering our protorype design)"
+   - "Read Downloads/Balone Indoor Balloon Robot - Prototyping Spec.md I want you to 3d model the prototype of the robot. I want it to look something like this with this cute LED face. (look at downloads/preview.webp)"
+   - "haha YOU DESIGN LOOKS SO WEIRD. create a second version that looks more as Downloads/balone_reference.jpg it should be modern cool robot, if you follow the reference as close as possible that'd be already great (considering our protorype design)"
    - "Consider this 3-rd prototype and design it closely related to the reference design i gave you before:" + pasted upgrade brief (16x10 RGB matrix, 1000/2000 mAh, 0.78 m, quiet brushless 75–100 mm props, guards, mass budget ~82 g).
    - "the 3d design that you made is too wide. the reference i showed you has a head that's just a half of a sphere. but in your design it's a pancake or smth. fix pls"
    - "you designed it weirdly and wrongly again. here's 3d model of that reference robot. please use its 3d model as a reference: Downloads/Overwatch Snowball Desk Toy - 3470540.zip"
@@ -2861,7 +2861,7 @@ Meshes are exported. Now I'm writing the Blender scene script and testing a sing
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/blender/v4_blender_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/blender/v4_blender_03_threequarter.png
 
 
 **Claude:**
@@ -2886,12 +2886,12 @@ Meshes are exported. Now I'm writing the Blender scene script and testing a sing
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/blender/v4_blender_03_threequarter.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/blender/v4_blender_03_threequarter.png
 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/blender/v4_blender_05_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/blender/v4_blender_05_face.png
 
 
 **Claude:**
@@ -2916,7 +2916,7 @@ Bloom node in Blender 5.2 takes its type as an input socket, not a property. Pat
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/blender/v4_blender_05_face.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/blender/v4_blender_05_face.png
 
 
 **Claude:**
@@ -3013,7 +3013,7 @@ I'll do that. First let me look closely at the current model's face and propelle
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/ref/buoy_reference.jpg
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/ref/balone_reference.jpg
 
 
 **Claude:**
@@ -3214,7 +3214,7 @@ Renders look right: single face outline, pods with shrouds, grille and glowing n
 
 Mk5 is built, checked, rendered and exported. Here is what you have.
 
-**What changed from Mk4 to Mk5** (`buoy_v5.py`, Mk4 untouched)
+**What changed from Mk4 to Mk5** (`balone_v5.py`, Mk4 untouched)
 
 - **Face module is one part stack.** A matte black LED panel sits exactly under a single smoked lens, with a thin printed TPU frame around the edge. The second outline is gone because the old scaled backing plate was removed. Off pixels are flush dark diffusers, so only the lit expression reads.
 - **Thruster pods are real parts.** Each pod is a printed motor cup with three spokes and three posts carrying a 0.5 mm single-wall shroud ring in the blade plane, a 4 mm carbon arm clamped to the waist ring with a printed saddle, the 1102 motor, the BEMT propeller and the ESC. The vertical pod has a clear ring lit by one LED, which gives the glowing nozzle look of the reference.
@@ -3232,9 +3232,9 @@ Mk5 is built, checked, rendered and exported. Here is what you have.
 
 **Files**
 
-- `out/blender/v5_blender_01…09.png`: full render set plus `09_exploded` assembly view. `v5_buoy_home.glb` and `.blend` alongside.
-- `out/stl/v5/`: print-ready STLs for pod cup, shrouds, props, nozzle ring, visor frame, fin pod, grille, saddle. `out/step/buoy_home_mk5_assembly.step` is the whole assembly.
-- `eng/out/09_mk5_parts.md` and `out/check_report_v5.txt`: catalogue and mass, buoyancy and trim check. `buoy_v5_check.py --size` re-sizes the envelope if parts change again.
+- `out/blender/v5_blender_01…09.png`: full render set plus `09_exploded` assembly view. `v5_balone.glb` and `.blend` alongside.
+- `out/stl/v5/`: print-ready STLs for pod cup, shrouds, props, nozzle ring, visor frame, fin pod, grille, saddle. `out/step/balone_mk5_assembly.step` is the whole assembly.
+- `eng/out/09_mk5_parts.md` and `out/check_report_v5.txt`: catalogue and mass, buoyancy and trim check. `balone_v5_check.py --size` re-sizes the envelope if parts change again.
 
 **Known rough spots I left as is**: the key light still glares on the visor in front views, the orange gores still read as stickers, and the Mk4 engineering report still describes the 390 mm envelope. The Mk5 pass used roughly 100k tokens.
 
@@ -3290,7 +3290,7 @@ Noted, I'll render each part as an image sheet so you don't need to open STLs. F
 
 ## User (45)
 
-look at buoy_home_mk3_robot.stl I like how bottom part / propeller design look here. can you design it similarly?
+look at balone_mk3_robot.stl I like how bottom part / propeller design look here. can you design it similarly?
 
 
 **Claude:**
@@ -3421,7 +3421,7 @@ All eight views rendered, GLB and .blend saved. Here is the Mk5 state after this
 | righting lever | 244 mm, hangs level |
 | printed parts total | 31 g in 15 bodies |
 
-**Files**: renders `out/blender/v5_blender_01…09.png`, `v5_buoy_home.glb`, print STLs in `out/stl/v5/` (duct pods, both props, nozzle ring, visor frame, fin pod, saddle, bay rib), assembly STEP in `out/step/`, catalogue `eng/out/09_mk5_parts.md`, check `out/check_report_v5.txt`.
+**Files**: renders `out/blender/v5_blender_01…09.png`, `v5_balone.glb`, print STLs in `out/stl/v5/` (duct pods, both props, nozzle ring, visor frame, fin pod, saddle, bay rib), assembly STEP in `out/step/`, catalogue `eng/out/09_mk5_parts.md`, check `out/check_report_v5.txt`.
 
 **Caveats**: a 0.4 mm single-wall duct of 100 mm diameter is floppy in PLA and needs vase-mode printing or LW-PLA. The duct's thrust gain is not credited in the margin, which is conservative. The hover test in MuJoCo was not re-run with the 410 mm envelope; the added mass and inertia are small but it should be repeated before build. Per your note, I skipped the parts-kit image sheet since you can open the STLs directly.
 
@@ -3430,7 +3430,7 @@ All eight views rendered, GLB and .blend saved. Here is the Mk5 state after this
 
 ## User (46)
 
-your renders (v5 blender) don't look changed at all. they look same! i asked you to do design closer to buoy_home_mk3_robot.stl
+your renders (v5 blender) don't look changed at all. they look same! i asked you to do design closer to balone_mk3_robot.stl
 
 
 **Claude:**
@@ -3514,7 +3514,7 @@ Mk5 now has the Mk3 silhouette, and the renders show a genuinely different robot
 | righting lever | 175 mm, hangs level after trim |
 | all CAD bodies valid | yes, including the ones Mk4 left invalid |
 
-**Files**: renders `out/blender/v5_blender_01…09.png`, `v5_buoy_home.glb`, print STLs in `out/stl/v5/`, assembly STEP in `out/step/`, catalogue `eng/out/09_mk5_parts.md`, check `out/check_report_v5.txt`.
+**Files**: renders `out/blender/v5_blender_01…09.png`, `v5_balone.glb`, print STLs in `out/stl/v5/`, assembly STEP in `out/step/`, catalogue `eng/out/09_mk5_parts.md`, check `out/check_report_v5.txt`.
 
 **Caveats**: the righting lever dropped from 244 to 175 mm because the bay now sits closer to the centre of buoyancy, which is still ample but the gust-hold test in MuJoCo should be re-run with this hull. The equator seam carries the panel tension and needs the coupon test from the build plan. The bay is still small next to the dome; if you want the chunkier Mk3 proportion I can scale it up, at a mass cost of roughly 1 g per 10 % of size.
 
@@ -3593,7 +3593,7 @@ The recording is running again after a quoting fix. I'll check the flight log an
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_flight_mk5.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_flight_mk5.png
 
 
 **Claude:**
@@ -3613,7 +3613,7 @@ The re-run is in progress. Nothing else is pending until it finishes, then I'll 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/out/03_video_frames_mk5.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/out/03_video_frames_mk5.png
 
 
 **Claude:**
@@ -3653,7 +3653,7 @@ The label patch had a typo on the first try. The corrected recording is running 
 
 **Claude:**
 
-The video is at `eng/out/03_flight_test_mk5.mp4` (51 s at 3× speed, key frames in `03_video_frames_mk5.png`, traces in `03_flight_mk5.png`, log in `03_flight_log_mk5.md`). It uses a MuJoCo model generated from the Mk5 CAD: mass, centre of mass, inertia, centre of buoyancy, thruster positions and the actual meshes come from `buoy_v5.py` through `eng/sim/make_mk5_xml.py`.
+The video is at `eng/out/03_flight_test_mk5.mp4` (51 s at 3× speed, key frames in `03_video_frames_mk5.png`, traces in `03_flight_mk5.png`, log in `03_flight_log_mk5.md`). It uses a MuJoCo model generated from the Mk5 CAD: mass, centre of mass, inertia, centre of buoyancy, thruster positions and the actual meshes come from `balone_v5.py` through `eng/sim/make_mk5_xml.py`.
 
 **Verdict: physically plausible and controllable, with the same open items as Mk4 and two new ones.**
 
@@ -3708,17 +3708,17 @@ Not yet for Mk5. The export wrote per-part print STLs and a STEP assembly, but n
 
 Done. Two full-assembly STLs are now in `out/stl/`:
 
-- `buoy_home_mk5_robot.stl` is the complete robot, all 174 bodies including the LED pixels and the printed colour gores. 9.0 MB.
-- `buoy_home_mk5_robot_clean.stl` is the same assembly without the 112 pixel dots and the zero-mass gore shells, so it loads lighter and reads cleaner in a viewer. 5.6 MB.
+- `balone_mk5_robot.stl` is the complete robot, all 174 bodies including the LED pixels and the printed colour gores. 9.0 MB.
+- `balone_mk5_robot_clean.stl` is the same assembly without the 112 pixel dots and the zero-mass gore shells, so it loads lighter and reads cleaner in a viewer. 5.6 MB.
 
-Both are in millimetres with the robot in its flying orientation, head up. The STEP assembly `out/step/buoy_home_mk5_assembly.step` and the per-part print STLs in `out/stl/v5/` are unchanged. The export script now writes all three every run.
+Both are in millimetres with the robot in its flying orientation, head up. The STEP assembly `out/step/balone_mk5_assembly.step` and the per-part print STLs in `out/stl/v5/` are unchanged. The export script now writes all three every run.
 
 
 ---
 
 ## User (49)
 
-make bottom part (where propellers are attached and battery is stored) look more like in buoy_home_mk3_robot.stl   it should be a symmetric container. just look at buoy_home_mk3_robot.stl carefully. describe and analyze what you see. i want to change that bottom part only. since you have assembly design, you can just change and redesign one part.
+make bottom part (where propellers are attached and battery is stored) look more like in balone_mk3_robot.stl   it should be a symmetric container. just look at balone_mk3_robot.stl carefully. describe and analyze what you see. i want to change that bottom part only. since you have assembly design, you can just change and redesign one part.
 
 
 **Claude:**
@@ -3831,7 +3831,7 @@ Done. The bottom part is redesigned as one symmetric container, and the rest of 
 | gust hold 0.4 m/s | 31 cm error, 1 cm over the gate |
 | tilt | never above 3° |
 
-**Files**: `out/stl/buoy_home_mk5_robot.stl` and the clean variant, `out/step/buoy_home_mk5_assembly.step`, print STLs in `out/stl/v5/`, renders `out/blender/v5_blender_01…09.png`, video `eng/out/03_flight_test_mk5.mp4` with log `03_flight_log_mk5.md`, catalogue `eng/out/09_mk5_parts.md`, check `out/check_report_v5.txt`.
+**Files**: `out/stl/balone_mk5_robot.stl` and the clean variant, `out/step/balone_mk5_assembly.step`, print STLs in `out/stl/v5/`, renders `out/blender/v5_blender_01…09.png`, video `eng/out/03_flight_test_mk5.mp4` with log `03_flight_log_mk5.md`, catalogue `eng/out/09_mk5_parts.md`, check `out/check_report_v5.txt`.
 
 **Caveats.** The bay is hung 60 mm aft for trim, so it is symmetric in shape but not centred under the dome. Descent margin is only 1.5 gf after cancelling the +3 g trim, and trimming closer to +1.5 g would double it. The gust hold is marginal at 31 cm.
 
@@ -3982,9 +3982,9 @@ The brief is saved at `eng/ref/RESEARCH_BRIEF.md`. Here is the full text to forw
 
 ---
 
-# Buoy Home: research brief for a plausible indoor floating companion robot
+# Balone: research brief for a plausible indoor floating companion robot
 
-Status as of 2026-10-20. Repo: `~/robotics/buoy` (CadQuery models, MuJoCo sim, Blender renders, reports).
+Status as of 2026-10-20. Repo: `~/robotics/balone` (CadQuery models, MuJoCo sim, Blender renders, reports).
 
 ## 1. The task
 
@@ -4051,7 +4051,7 @@ Hard requirements that drive the design:
 ## 5. Where the details are
 
 - Assembled report: `eng/out/00_engineering_report.md`, 15 sections covering Mk4 and Mk5.
-- Mk5 parts catalogue with masses: `eng/out/09_mk5_parts.md`. Mass, buoyancy and trim check: `out/check_report_v5.txt`. Flight test: `eng/out/03_flight_log_mk5.md` and `03_flight_test_mk5.mp4`. Renders: `out/blender/v5_blender_*.png`. Full assembly STL: `out/stl/buoy_home_mk5_robot.stl`. Print STLs: `out/stl/v5/`. STEP: `out/step/`.
+- Mk5 parts catalogue with masses: `eng/out/09_mk5_parts.md`. Mass, buoyancy and trim check: `out/check_report_v5.txt`. Flight test: `eng/out/03_flight_log_mk5.md` and `03_flight_test_mk5.mp4`. Renders: `out/blender/v5_blender_*.png`. Full assembly STL: `out/stl/balone_mk5_robot.stl`. Print STLs: `out/stl/v5/`. STEP: `out/step/`.
 - Physics and control: `eng/out/01_physics_and_control.md`. Propellers: `eng/out/02a_propeller_design.md`, `02b_props.md`, `02c_bench_test.md`, `eng/bemt.py`, `eng/props_v2.py`. BOM and prices: `eng/out/04_bom.md`. Build and test plan: `eng/out/06_build_and_test_plan.md`. External review: `eng/out/07_codex_review.md`. Hot-air and hybrid analysis: `eng/out/08_hot_air_comparison.md`.
 
 
@@ -4197,7 +4197,7 @@ The deck is private until you share it from the page. A second session of this c
 
 ## User (55)
 
-There is also an old proposal before, you can use some problem statement from there Downloads/Buoy - Design proposal.pptx  ALso, please copy the slide style from Desktop/Research_meeting.pptx   it is more like research project. also, in some renders the happy face on the robot is distorted by something (something is behind the LED screen?). fix it
+There is also an old proposal before, you can use some problem statement from there Downloads/Balone - Design proposal.pptx  ALso, please copy the slide style from Desktop/Research_meeting.pptx   it is more like research project. also, in some renders the happy face on the robot is distorted by something (something is behind the LED screen?). fix it
 
 
 **Claude:**
@@ -4507,12 +4507,12 @@ Undone. Both images on that slide point back at the uncut 1600 by 1200 renders, 
 
 ## User (60)
 
-you corrupted the problem statement from initial buoy slides. I allow deviations but i don't like where you went with this. this is a robot that can help navigate people to places, accompny them. not to replace presence. get the idea more from buoy slides from Downloads i referenced to
+you corrupted the problem statement from initial balone slides. I allow deviations but i don't like where you went with this. this is a robot that can help navigate people to places, accompny them. not to replace presence. get the idea more from balone slides from Downloads i referenced to
 
 
 **Claude:**
 
-You're right, I drifted from the original concept. The Buoy idea is a robot that accompanies and guides people to places, with family planning the routes, not a presence substitute. I'll rework the deck around that, keeping the research-meeting style. Reading the current slide files first so I don't overwrite your edits.
+You're right, I drifted from the original concept. The Balone idea is a robot that accompanies and guides people to places, with family planning the routes, not a presence substitute. I'll rework the deck around that, keeping the research-meeting style. Reading the current slide files first so I don't overwrite your edits.
 
 
 **Claude:**
@@ -4572,11 +4572,11 @@ You're right, I drifted from the original concept. The Buoy idea is a robot that
 
 **Claude:**
 
-The deck is reworked around the original Buoy concept: a floating guide that accompanies people on walks, on routes their family plans, at any age. Same style, same link: https://claude.ai/artifact/5aTP9Fx3rUM76EKypUv1DL
+The deck is reworked around the original Balone concept: a floating guide that accompanies people on walks, on routes their family plans, at any age. Same style, same link: https://claude.ai/artifact/5aTP9Fx3rUM76EKypUv1DL
 
 **What changed, slide by slide**
 
-- **Cover.** Title is now "Buoy", category Mobility and Physical Safety with a Social Connection overlap, and the subtitle says it accompanies people at home and outside on routes the family plans.
+- **Cover.** Title is now "Balone", category Mobility and Physical Safety with a Social Connection overlap, and the subtitle says it accompanies people at home and outside on routes the family plans.
 - **Slide 1.** The three groups from your proposal are back, with their vignettes: older adults at home, people in recovery, children walking to school. The context is walks and the tools that put a screen in the way. The problem statement is your original one, extended to indoor walks: "How can we help people of any age walk new routes, at home and outdoors, on their own and with confidence, keep their family involved, and avoid adding cognitive load?" The side note says the robot accompanies and does not replace family.
 - **Slide 2.** Evidence is now about walking: the WHO 150 minutes and global inactivity, falls and fear of falling, isolation mortality as the connection angle, and the Aerial Guide Dog result that 16 people followed a balloon's pull within 8.8°.
 - **Slide 3.** Your research-gap table, with its original columns of target users, setting, guidance, family role and hardware, plus one added row for home companion robots. The gap text follows your proposal's wording.
@@ -4697,7 +4697,7 @@ I'll build two scenes in Blender around the Mk5 model: a hospital or mall corrid
 
 **Claude:**
 
-- `Write`: /Users/konstantinsmirnov/robotics/buoy/eng/blender/usage_scene.py
+- `Write`: /Users/konstantinsmirnov/robotics/balone/eng/blender/usage_scene.py
 
 
 **Claude:**
@@ -5198,7 +5198,7 @@ Understood. I'll build the deck as a local PowerPoint file with explicit geometr
 
 **Claude:**
 
-- `Write`: /Users/konstantinsmirnov/robotics/buoy/eng/slides/make_deck.py
+- `Write`: /Users/konstantinsmirnov/robotics/balone/eng/slides/make_deck.py
 
 
 **Claude:**
@@ -5270,7 +5270,7 @@ I'll take your CAT file as the base, keep its title slide exactly, swap in our p
 
 **Claude:**
 
-The deck is rebuilt directly on your CAT file and saved to `~/Downloads/Buoy_Phase1_deck.pptx` (also `eng/out/Buoy_Phase1_deck.pptx`), 5 MB, six slides.
+The deck is rebuilt directly on your CAT file and saved to `~/Downloads/Balone_Phase1_deck.pptx` (also `eng/out/Balone_Phase1_deck.pptx`), 5 MB, six slides.
 
 **How it was made.** The script `eng/slides/make_deck.py` opens `CAT_Whole_Body_Proposal_Selected.pptx`, drops every slide except the title slide, and re-uses that title slide as is: same picture frame, white band, title box, orange tag, rule, subtitle, authors line, caption box and footer, with only the texts replaced and our corridor render swapped into the picture's position behind the band. The five content slides are added on the file's blank layout with the same geometry conventions as its own slides: 31 pt navy title at the top left, orange rule, navy footer bar with section name and page number, grey source line.
 
@@ -5312,7 +5312,7 @@ The white band covers the upper third of a full-height picture, which is where t
 
 Fixed. The cover picture now sits entirely below the white title band instead of running the full slide height, and it is cropped to that strip so the robot and the walker's head and torso are fully visible, with nothing behind the title. The title block, tag, rule, subtitle, authors and caption are unchanged from your CAT layout.
 
-Updated file in both places: `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+Updated file in both places: `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 
 ---
@@ -5344,7 +5344,7 @@ The sheet on slide 6 comes straight from the MuJoCo renderer, which uses the coa
 
 **Claude:**
 
-- `Write`: /Users/konstantinsmirnov/robotics/buoy/eng/blender/flight_path.py
+- `Write`: /Users/konstantinsmirnov/robotics/balone/eng/blender/flight_path.py
 
 
 **Claude:**
@@ -5374,7 +5374,7 @@ The sheet on slide 6 comes straight from the MuJoCo renderer, which uses the coa
 
 **Claude:**
 
-Replaced. Slide 6 now shows a Blender render of the simulated flight test instead of the MuJoCo frame sheet, and the deck is rebuilt at `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+Replaced. Slide 6 now shows a Blender render of the simulated flight test instead of the MuJoCo frame sheet, and the deck is rebuilt at `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 **What the new picture is.** The flight scenario was re-run in MuJoCo and its logged trajectory exported. The Blender scene draws that trajectory as an orange path and places the clean Mk5 model at four moments: hover with the climb and descent above it, the end of the 2 m forward leg, the end of the 1 m sideways leg, and the final rise into the ceiling dock with motors off. The three earlier poses are ghosted at 45 % opacity so the order reads left to right, with the final docked pose solid and numbered 1 to 4. The caption on the slide explains the numbers. It is produced by `eng/blender/flight_path.py` and saved as `eng/out/03_flight_path_mk5.png`.
 
@@ -5400,7 +5400,7 @@ make the robot look toward the camera so we can see robot face
 
 **Claude:**
 
-Done. Every robot pose in the flight-path picture now turns to face the camera, so the LED face is visible on all four: the ghosted hover, forward and sideways poses, and the solid docked one. The deck is rebuilt with it at `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+Done. Every robot pose in the flight-path picture now turns to face the camera, so the LED face is visible on all four: the ghosted hover, forward and sideways poses, and the solid docked one. The deck is rebuilt with it at `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 One honest note on the picture: in the simulation the robot's heading follows the controller, so the faces turned toward the viewer are a presentation choice, not the logged yaw. The positions and the path are the real trajectory.
 
@@ -5419,7 +5419,7 @@ add affiliation: MBZUAI. team name: Falcons
 
 **Claude:**
 
-Done. The cover's author line now reads "Team Falcons • [Author 1] • [Author 2] • [Author 3] • MBZUAI • Category: Mobility and Physical Safety". The deck is rebuilt at `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+Done. The cover's author line now reads "Team Falcons • [Author 1] • [Author 2] • [Author 3] • MBZUAI • Category: Mobility and Physical Safety". The deck is rebuilt at `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 The three author names are still placeholders. Send them and I'll drop them in.
 
@@ -5445,7 +5445,7 @@ Done. The cover now reads "Team Falcons • MBZUAI • Category: Mobility and Ph
 - Subtitle, 23 pt, from 258 to 316 px.
 - Team line, 16 pt, from 330 to 368 px, clear of the band's edge at 395 px.
 
-Rebuilt at `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+Rebuilt at `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 
 ---
@@ -5467,7 +5467,7 @@ change text in slides - don't talk about only indoors. robot can be used outdoor
 
 **Claude:**
 
-Done. The word "indoor" no longer appears anywhere in the deck text, and the framing now leaves outdoor use open while keeping the concrete examples. Rebuilt at `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+Done. The word "indoor" no longer appears anywhere in the deck text, and the framing now leaves outdoor use open while keeping the concrete examples. Rebuilt at `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 What changed:
 
@@ -5513,17 +5513,17 @@ I'll render those two slides to images and look at them rather than guess.
 
 **Claude:**
 
-- `Write`: /Users/konstantinsmirnov/robotics/buoy/eng/slides/make_deck.py
+- `Write`: /Users/konstantinsmirnov/robotics/balone/eng/slides/make_deck.py
 
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/eng/slides/make_deck.py
+- `Read`: /Users/konstantinsmirnov/robotics/balone/eng/slides/make_deck.py
 
 
 **Claude:**
 
-- `Write`: /Users/konstantinsmirnov/robotics/buoy/eng/slides/make_deck.py
+- `Write`: /Users/konstantinsmirnov/robotics/balone/eng/slides/make_deck.py
 
 
 **Claude:**
@@ -5563,11 +5563,11 @@ Slides 4 and 5 are clean now. Slide 1's left column still runs together, so I'm 
 
 **Claude:**
 
-All six slides now check clean, with no overlapping text. The final deck is at `~/Downloads/Buoy_Phase1_deck.pptx` and `eng/out/Buoy_Phase1_deck.pptx`.
+All six slides now check clean, with no overlapping text. The final deck is at `~/Downloads/Balone_Phase1_deck.pptx` and `eng/out/Balone_Phase1_deck.pptx`.
 
 What changed in this pass:
 
-- **Team name** is now "Team Futurist • MBZUAI • Category: Mobility and Physical Safety" on the cover.
+- **Team name** is now "Team Balone • MBZUAI • Category: Mobility and Physical Safety" on the cover.
 - **Cover**: the second title line had lost its formatting when I split the title in two; both lines are now the same bold navy. Subtitle shortened to one line, and each line of the band sits in its own strip.
 - **Slide 1**: lead line shortened to one line, the three blocks trimmed to three lines each with clear gaps, and the problem statement box sits below them. "Who" now names older adults, people in recovery and children learning a route.
 - **Slide 2**: the design note says the guidance must work for a child, a tired patient or an older adult alike.
@@ -5622,16 +5622,16 @@ The curly-haired one is the funnier. Compositing him into the indoor docked scen
 
 **Claude:**
 
-- `Read`: /Users/konstantinsmirnov/robotics/buoy/out/renders/fun_indoor_with_human.png
+- `Read`: /Users/konstantinsmirnov/robotics/balone/out/renders/fun_indoor_with_human.png
 
 
 **Claude:**
 
 Saved as a separate file — nothing existing was overwritten:
 
-**`buoy/out/renders/fun_indoor_with_human.png`** (1600 × 1200)
+**`balone/out/renders/fun_indoor_with_human.png`** (1600 × 1200)
 
-Buoy docked under the ceiling, face lit, and a curly-haired fellow facing the camera at roughly real scale (1.7 m person vs the 0.78 m robot), with a soft floor shadow and a speech bubble. The figure is the CC0 ["Funny man" from Openclipart](https://openclipart.org/detail/308238/funny-man) (public domain, by Arousaland), so there's no likeness or licence issue with keeping it.
+Balone docked under the ceiling, face lit, and a curly-haired fellow facing the camera at roughly real scale (1.7 m person vs the 0.78 m robot), with a soft floor shadow and a speech bubble. The figure is the CC0 ["Funny man" from Openclipart](https://openclipart.org/detail/308238/funny-man) (public domain, by Arousaland), so there's no likeness or licence issue with keeping it.
 
 Sources: [Funny man – Openclipart](https://openclipart.org/detail/308238/funny-man), [Openclipart](https://openclipart.org/).
 
@@ -5692,29 +5692,29 @@ Login expired · Please run /login
 
 Here are title options, grouped by angle. My pick is the first.
 
-**Keep "Buoy" as the name, add a tagline**
+**Keep "Balone" as the name, add a tagline**
 
-- **Buoy: a floating guide for the places people stop going to** (the current cover; it states the problem, which is what Phase I rewards)
-- **Buoy: a floating companion that leads the way, at any age**
-- **Buoy: follow the balloon** (short, memorable, says how it works)
+- **Balone: a floating guide for the places people stop going to** (the current cover; it states the problem, which is what Phase I rewards)
+- **Balone: a floating companion that leads the way, at any age**
+- **Balone: follow the balloon** (short, memorable, says how it works)
 
 **Lean on the guide-dog lineage**
 
-- **Buoy: an aerial guide for everyday walks**
-- **Buoy: the balloon that walks with you**
+- **Balone: an aerial guide for everyday walks**
+- **Balone: the balloon that walks with you**
 
 **Lean on the category wording ("navigate an unfamiliar environment independently")**
 
-- **Buoy: independent navigation by following, not reading**
-- **Buoy: wayfinding you can follow with your eyes, not a screen**
+- **Balone: independent navigation by following, not reading**
+- **Balone: wayfinding you can follow with your eyes, not a screen**
 
-**If you want a new name instead of Buoy**
+**If you want a new name instead of Balone**
 
 - **Wisp**: light, floats, leads the way; reads as gentle rather than technical
 - **Lantern**: something you follow through a dark or unfamiliar place, and it glows
 - **Kite**: on a ribbon outdoors, free indoors; playful, fits the games angle
 
-If you want one line that covers all the uses you listed, older adults, recovery, children, surprise walks and games: **Buoy: a floating guide that leads anyone, anywhere, and makes the way part of the fun.**
+If you want one line that covers all the uses you listed, older adults, recovery, children, surprise walks and games: **Balone: a floating guide that leads anyone, anywhere, and makes the way part of the fun.**
 
 
 ---
@@ -5789,14 +5789,14 @@ All 13 answers fit their limits. Quick check that the new file is valid:
 
 **Claude:**
 
-The filled form is saved as `~/Downloads/Buoy_Submission_Form_2026-2027.odt`. Your original file is unchanged. The file is valid, and every answer is under its limit; the longest is 1487 of 1500 characters.
+The filled form is saved as `~/Downloads/Balone_Submission_Form_2026-2027.odt`. Your original file is unchanged. The file is valid, and every answer is under its limit; the longest is 1487 of 1500 characters.
 
 Your draft already had most of the content. I rewrote every answer to match what we settled on for the deck:
 
 - **Helium, stated plainly.** Your "not sure about helium" note is gone. The validation answer now says why: hot air would need 200 to 300 W of heating for about 50 g of lift, so it doesn't work at this size.
 - **Places, not "indoors only".** Hospitals, clinics, malls, care homes and homes come first, plus walks outside in calm weather.
 - **All ages.** Older adults with a fading sense of direction, people recovering from surgery, hospital and mall visitors, and children learning a route like the way to school.
-- **People stay involved.** Family, carers or staff pick the destination and can follow the walk. Sharing is always opt-in, and Buoy never replaces a caregiver.
+- **People stay involved.** Family, carers or staff pick the destination and can follow the walk. Sharing is always opt-in, and Balone never replaces a caregiver.
 - **Play.** Mystery walks to a surprise dinner and treasure hunts with grandchildren.
 - **More evidence and detail.** I added the facts we already have: the size (0.9 m), the LED face and spoken prompts, how the propellers were sized, the docking result from the simulation, competitor prices of US$1,600 to 4,000, and the earlier drone-guide research.
 - **Typos fixed.** For example "ormemorizedirections" and the missing space in "sensors.Gas".

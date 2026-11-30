@@ -11,7 +11,7 @@ from cadquery import Vector
 
 if "--size" in sys.argv:
     def net(R):
-        env = dict(os.environ, BUOY_R=str(R), MPLCONFIGDIR="/private/tmp/buoy-mpl")
+        env = dict(os.environ, BALONE_R=str(R), MPLCONFIGDIR="/private/tmp/balone-mpl")
         out = subprocess.run([sys.executable, "-c",
                               "import cad.mk5.model as V; b=V.build_v5(); import cad.mk4.model as V4;"
                               "m=sum(x.mass for x in b if x.name!='ballast');"
@@ -31,14 +31,14 @@ if "--size" in sys.argv:
     print(f"chosen R5 = {R}")
     sys.exit()
 
-import cad.mk5.params as buoy_v5_params        # noqa: E402,F401
+import cad.mk5.params as balone_v5_params        # noqa: E402,F401
 import cad.mk5.model as V          # noqa: E402
 from cad.mk4.model import Q        # noqa: E402
 
 bodies = V.build_v5("happy")
 L = []
 w = L.append
-w("=" * 78 + "\nFLOATY Mk5 (parts assembly) - model check\n" + "=" * 78)
+w("=" * 78 + "\nBALONE Mk5 (parts assembly) - model check\n" + "=" * 78)
 tot = sum(b.mass for b in bodies)
 ball = sum(b.mass for b in bodies if b.name == "ballast")
 dry = tot - ball

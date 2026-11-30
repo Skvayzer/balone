@@ -1,5 +1,5 @@
-# conda env create -f environment.yml   (the original development env was named "buoy")
-name: floaty
+# conda env create -f environment.yml   (the original development env was named "balone")
+name: balone
 channels:
   - conda-forge
 dependencies:

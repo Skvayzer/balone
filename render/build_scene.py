@@ -408,7 +408,7 @@ def export_glb():
     show_dock(False)
     for o in scene.objects:
         o.select_set(o.type == "MESH" and robot in o.users_collection)
-    path = os.path.join(OUT, PREFIX.replace("_blender", "") + "_buoy_home.glb")
+    path = os.path.join(OUT, PREFIX.replace("_blender", "") + "_balone.glb")
     bpy.ops.export_scene.gltf(filepath=path, use_selection=True, export_apply=True,
                               export_yup=True)
     print("wrote", path, f"{os.path.getsize(path)/1e6:.1f} MB")
@@ -426,5 +426,5 @@ if opt("--export", flag=True):
     export_glb()
 if opt("--save", flag=True):
     show_dock(True)
-    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, PREFIX.replace("_blender", "") + "_buoy_home.blend"))
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, PREFIX.replace("_blender", "") + "_balone.blend"))
     print("saved .blend")

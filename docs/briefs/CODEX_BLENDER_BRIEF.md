@@ -4,13 +4,13 @@ You are a senior hard-surface / product-viz artist with a Python toolchain. The 
 your job is presentation quality, not engineering changes.
 
 ## Context
-- Project: "Floaty", an indoor helium balloon companion robot (780 mm, 209 L two-lobe film
+- Project: "Balone", an indoor helium balloon companion robot (780 mm, 209 L two-lobe film
   envelope, 16x7 LED face behind a smoked visor, two film fins, waist ring with three tangential
   90 mm props + one vertical 100 mm prop under a small gondola, ceiling dock). Look reference:
-  `docs/briefs/buoy_reference.jpg` and `docs/briefs/preview.webp` (Snowball from Overwatch: soft, friendly,
+  `docs/briefs/balone_reference.jpg` and `docs/briefs/preview.webp` (Snowball from Overwatch: soft, friendly,
   pearl-white shell with cyan glow).
 - Source of truth is the CadQuery model `cad/mk4/model.py` + `cad/mk4/params.py` (run with
-  `mamba run -n buoy python <script>`; conda env `buoy` has cadquery 2.8). Do NOT change any value
+  `mamba run -n balone python <script>`; conda env `balone` has cadquery 2.8). Do NOT change any value
   in `cad/mk4/params.py` or any geometry in `cad/mk4/model.py`; do not touch Mk1-Mk3 files or `sim/`.
 - Existing renders from our own software renderer: `outputs/renders/v4_*.png` (these are what we want
   to beat). Material palette: `MATS` in `cad/mk1/model.py` (colour, roughness, metal, alpha, emissive).
@@ -21,7 +21,7 @@ your job is presentation quality, not engineering changes.
 - Installed: `/Applications/Blender.app/Contents/MacOS/Blender` (5.2 LTS, bundled Python 3.13).
   Always run headless: `blender -b --python <script> -- <args>`. STL import is
   `bpy.ops.wm.stl_import`, glTF export `bpy.ops.export_scene.gltf`.
-- Set `MPLCONFIGDIR=/private/tmp/buoy-mpl` and `XDG_CACHE_HOME=/private/tmp/buoy-cache` for the
+- Set `MPLCONFIGDIR=/private/tmp/balone-mpl` and `XDG_CACHE_HOME=/private/tmp/balone-cache` for the
   mamba runs (sandbox cache locks).
 
 ## Deliverables (all new files, nothing deleted)
@@ -40,7 +40,7 @@ your job is presentation quality, not engineering changes.
 3. Renders into `outputs/blender/`: `v4_blender_01_front.png` ... same order as `outputs/renders/v4_*`,
    1600x1200, Cycles with denoise if it finishes in a reasonable time on this Mac, otherwise
    EEVEE Next. Also a 6 s turntable `v4_blender_turntable.mp4` (720p is fine).
-4. `outputs/blender/buoy_home_mk4.glb` (whole robot, materials baked in) and `buoy_home_mk4.blend`.
+4. `outputs/blender/balone_mk4.glb` (whole robot, materials baked in) and `balone_mk4.blend`.
 5. `render/README.md`: how to run, what each script does, render times, and a short list of
    purely cosmetic suggestions you did NOT apply because they would change geometry (we decide).
 

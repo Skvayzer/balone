@@ -1,6 +1,6 @@
-# Floaty: research brief for a plausible indoor floating companion robot
+# Balone: research brief for a plausible indoor floating companion robot
 
-Status as of 2026-10-20. Repo: ~/robotics/buoy (CadQuery models, MuJoCo sim, Blender renders, reports).
+Status as of 2026-10-20. Repo: ~/robotics/balone (CadQuery models, MuJoCo sim, Blender renders, reports).
 
 ## 1. The task
 
@@ -130,7 +130,7 @@ Open engineering gates (bench work, not yet done):
 - Mk5 parts catalogue with masses and processes: docs/reports/09_mk5_parts.md; mass/buoyancy/trim
   check: outputs/checks/check_report_v5.txt; flight test: docs/reports/03_flight_log_mk5.md, video
   docs/reports/03_flight_test_mk5.mp4; renders: outputs/blender/v5_blender_*.png; full assembly STL:
-  outputs/stl/buoy_home_mk5_robot.stl; print STLs: outputs/stl/v5/; STEP: outputs/step/.
+  outputs/stl/balone_mk5_robot.stl; print STLs: outputs/stl/v5/; STEP: outputs/step/.
 - Physics and control derivations: docs/reports/01_physics_and_control.md; propeller sizing:
   docs/reports/02a_propeller_design.md, 02b_props.md, 02c_bench_test.md, analysis/bemt.py and analysis/props_airfoil.py; BOM and prices: docs/reports/04_bom.md; build and
   test plan: docs/reports/06_build_and_test_plan.md; external review: docs/reports/07_codex_review.md;

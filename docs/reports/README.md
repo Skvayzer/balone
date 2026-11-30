@@ -1,10 +1,10 @@
-# Floaty Mk4 - engineering pass
+# Balone Mk4 - engineering pass
 
 Everything here is generated from the Mk4 parametric model (`cad/mk4/`)
 and from first principles; re-run the scripts after any parameter change.
 
 ```bash
-mamba activate buoy
+mamba activate balone
 python analysis/phys.py        # 01 physics envelope + thruster-layout controllability
 python analysis/bemt.py        # 02a propeller sizing sweep (BEMT)
 python analysis/props.py       # 02b printable propeller candidates -> outputs/props/*.stl

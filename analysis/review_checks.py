@@ -1,6 +1,6 @@
 """Focused Mk4 review regressions and numerical evidence; no rendering or exports.
 
-Run with: mamba run -n buoy python analysis/review_checks.py
+Run with: mamba run -n balone python analysis/review_checks.py
 """
 from pathlib import Path
 import math

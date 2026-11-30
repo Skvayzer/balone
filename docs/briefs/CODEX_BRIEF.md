@@ -1,16 +1,16 @@
 # Review brief for Codex
 
-You are reviewing an indoor helium balloon robot ("Floaty") as a senior aerospace /
+You are reviewing an indoor helium balloon robot ("Balone") as a senior aerospace /
 mechatronics engineer. Be adversarial and specific; prefer numbers and citations to opinions.
 
 ## What is here
 - `docs/briefs/00_original_spec.md` - the original written proposal (Mk1 followed it literally).
-- `docs/briefs/buoy_reference.jpg`, `preview.webp` - the look the owner wants (a Snowball-like robot).
+- `docs/briefs/balone_reference.jpg`, `preview.webp` - the look the owner wants (a Snowball-like robot).
 - `cad/mk4/params.py`, `cad/mk4/model.py`, `cad/mk4/check.py` - the current design (Mk4): a two-lobe
   heat-sealed film envelope (head hemisphere + torso lobe, 196 L), 16x7 pixel face behind a smoked
   visor, two film fins, a waist ring carrying three tangential 90 mm props + one vertical 100 mm
   prop under the gondola, all bidirectional. CadQuery, parametric. Run with
-  `mamba run -n buoy python <script>` (env already exists; mujoco, numpy, scipy, matplotlib, ezdxf,
+  `mamba run -n balone python <script>` (env already exists; mujoco, numpy, scipy, matplotlib, ezdxf,
   cadquery 2.8 installed).
 - `docs/reports/00_engineering_report.md` - the assembled report: mass table with provenance tags,
   buoyancy, trim, propulsion, controllability, BOM, gores, wiring, build plan.

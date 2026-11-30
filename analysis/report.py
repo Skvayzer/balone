@@ -27,7 +27,7 @@ sections = [
   "`cad/mk5/check.py`, `cad/mk5/export.py`, `sim/make_mk5_xml.py`.\n\n```\n" + check5 + "```\n"),
  ("15. Mk5 flight test in MuJoCo", rd("03_flight_log_mk5.md").split("\n", 2)[2]),
 ]
-md = ["# Floaty Mk4 - engineering report\n",
+md = ["# Balone Mk4 - engineering report\n",
       "_Assembled by `analysis/report.py` from the generated sections; re-run after any parameter change. "
       "Drawings: `outputs/drawings/` (GA, parts, gore DXF/PDF, wiring). Renders: `outputs/renders/v4_*`. "
       "Video: `docs/reports/03_flight_test.mp4`._\n", "## Contents\n"]

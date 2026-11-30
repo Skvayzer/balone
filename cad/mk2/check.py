@@ -22,7 +22,7 @@ def report():
     L, w = [], None
     w = L.append
     w("=" * 74)
-    w("FLOATY Mk2 (styled variant) - model check")
+    w("BALONE Mk2 (styled variant) - model check")
     w("=" * 74)
 
     groups = {

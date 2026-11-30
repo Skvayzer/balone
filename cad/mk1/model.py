@@ -1,4 +1,4 @@
-"""Floaty - parametric 3D model (CadQuery).
+"""Balone - parametric 3D model (CadQuery).
 
 Every row of the spec's Geometry table is built as its own named body.
 Run `python cad/mk1/model.py` for a quick build check.

@@ -5,7 +5,7 @@ stays the single source of truth; nothing here changes geometry, masses or physi
 
 ## Pipeline
 
-1. `export_fine.py` (conda env `buoy`): builds Mk4 with the "happy" face plus the ceiling dock and
+1. `export_fine.py` (conda env `balone`): builds Mk4 with the "happy" face plus the ceiling dock and
    a ceiling slab, tessellates at 0.08 mm / 0.15 rad, writes one STL per material into
    `meshes/` (envelope, visor and each propeller on their own so they get their own treatment),
    and `meshes/manifest.json` (palette from `MATS`, object list, thruster origins and axes).
@@ -31,8 +31,8 @@ stays the single source of truth; nothing here changes geometry, masses or physi
 |---|---|
 | `v4_blender_01_front.png` … `06_docked.png`, `08_prop_closeup.png` | 1600x1200 Cycles stills, same cameras as the in-house renders |
 | `v4_blender_turntable.mp4` | 6 s, 24 fps, 720p EEVEE turntable with the props spinning (frames in `turntable/`, assembled by `make_turntable_mp4.py` because the Homebrew Blender build has no FFMPEG writer) |
-| `buoy_home_mk4.glb` | whole robot with materials, Y-up, metres (viewers, web, AR) |
-| `buoy_home_mk4.blend` | the scene, for manual work in the Blender UI |
+| `balone_mk4.glb` | whole robot with materials, Y-up, metres (viewers, web, AR) |
+| `balone_mk4.blend` | the scene, for manual work in the Blender UI |
 
 ## Material notes
 
@@ -55,17 +55,17 @@ stays the single source of truth; nothing here changes geometry, masses or physi
 
 Same pipeline with the model module switched:
 
-    BUOY_MODEL=cad.mk5.model BUOY_MESHES=meshes_v5 \
+    BALONE_MODEL=cad.mk5.model BALONE_MESHES=meshes_v5 \
         python -m render.export_fine
-    BUOY_MODEL=cad.mk5.model BUOY_MESHES=meshes_v5x BUOY_EXPLODE=1 \
+    BALONE_MODEL=cad.mk5.model BALONE_MESHES=meshes_v5x BALONE_EXPLODE=1 \
         python -m render.export_fine          # exploded assembly
     blender -b --python render/build_scene.py -- --meshes meshes_v5 --prefix v5_blender \
         --views all --samples 192 --size 1600x1200 --export --save
     blender -b --python render/build_scene.py -- --meshes meshes_v5x --prefix v5_blender --views exploded
 
-Outputs: `outputs/blender/v5_blender_*.png` (incl. `09_exploded`), `v5_buoy_home.glb`, `v5_buoy_home.blend`.
-A parts-kit layout exists (`BUOY_KIT=1` on the exporter, view `parts_kit`) but is not rendered by default:
+Outputs: `outputs/blender/v5_blender_*.png` (incl. `09_exploded`), `v5_balone.glb`, `v5_balone.blend`.
+A parts-kit layout exists (`BALONE_KIT=1` on the exporter, view `parts_kit`) but is not rendered by default:
 the print STLs in `outputs/stl/v5/` are the reference for each part.
 Printed-part STLs, the STEP assembly and the parts catalogue come from `cad/mk5/export.py`
-(`outputs/stl/v5/`, `outputs/step/buoy_home_mk5_assembly.step`, `docs/reports/09_mk5_parts.md`); the mass,
+(`outputs/stl/v5/`, `outputs/step/balone_mk5_assembly.step`, `docs/reports/09_mk5_parts.md`); the mass,
 buoyancy and trim check is `cad/mk5/check.py` (`outputs/checks/check_report_v5.txt`, `--size` re-sizes R).

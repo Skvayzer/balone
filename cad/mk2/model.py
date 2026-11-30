@@ -1,4 +1,4 @@
-"""Floaty Mk2 - parametric model of the styled variant.
+"""Balone Mk2 - parametric model of the styled variant.
 
 Same bill of materials as Mk1, restyled to the hard-surface reference:
 flat mushroom cap, wraparound notched visor with glowing bar eyes, swept ears,

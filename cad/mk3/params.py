@@ -1,4 +1,4 @@
-"""Floaty Mk3 - the upgraded prototype, proportioned on the reference model.
+"""Balone Mk3 - the upgraded prototype, proportioned on the reference model.
 
 Shape comes from the Snowball desk-toy STLs, measured and normalised to the
 head radius R:

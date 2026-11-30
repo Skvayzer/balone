@@ -35,7 +35,7 @@ def write_stl(bodies, path, tol=0.4, ang=0.25):
     n = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0])
     n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-12)
     with open(path, "wb") as f:
-        f.write(b"buoy home mk3".ljust(80, b"\0"))
+        f.write(b"balone mk3".ljust(80, b"\0"))
         f.write(struct.pack("<I", len(tri)))
         rec = np.zeros((len(tri), 50), dtype=np.uint8)
         rec[:, 0:12] = n.astype("<f4").view(np.uint8).reshape(-1, 12)
@@ -68,15 +68,15 @@ def main():
     os.makedirs(f"{OUT}/step", exist_ok=True)
     os.makedirs(f"{OUT}/stl", exist_ok=True)
     bodies = V.build_v3()
-    n = write_stl(bodies + V.build_dock3(), f"{OUT}/stl/buoy_home_mk3_robot.stl")
-    print(f"wrote buoy_home_mk3_robot.stl  ({n} triangles)")
+    n = write_stl(bodies + V.build_dock3(), f"{OUT}/stl/balone_mk3_robot.stl")
+    print(f"wrote balone_mk3_robot.stl  ({n} triangles)")
     for b in printables():
         exporters.export(b.shape, f"{OUT}/step/{b.name}.step")
         exporters.export(b.shape, f"{OUT}/stl/{b.name}.stl", tolerance=0.1, angularTolerance=0.1)
         bb = b.shape.BoundingBox()
         print(f"wrote {b.name:20s} STEP+STL  bbox {bb.xlen:6.1f} x {bb.ylen:6.1f} x {bb.zlen:6.1f} mm")
     open(f"{OUT}/stl/ATTRIBUTION.txt", "w").write(
-        "buoy_home_mk3_robot.stl contains shells derived from the Overwatch Snowball\n"
+        "balone_mk3_robot.stl contains shells derived from the Overwatch Snowball\n"
         "Desk Toy by BlackhartFilms (thingiverse.com/thing:3470540), licensed\n"
         "CC BY-NC-SA.  Derivatives inherit that licence: attribution, non-commercial,\n"
         "share-alike.  Snowball is Blizzard Entertainment's character.\n")

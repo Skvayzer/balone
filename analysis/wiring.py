@@ -73,7 +73,7 @@ def draw():
                     arrowprops=dict(arrowstyle="-", color=col, lw=1.3, shrinkA=36, shrinkB=36))
         ax.text((xa + xb) / 2, (ya + yb) / 2 + 0.12, lab, fontsize=7, color=col, ha="center",
                 bbox=dict(fc="white", ec="none", pad=0.5, alpha=0.85))
-    ax.text(0.2, 10.5, "Floaty Mk4 - wiring", fontsize=14, weight="bold")
+    ax.text(0.2, 10.5, "Balone Mk4 - wiring", fontsize=14, weight="bold")
     ax.text(0.2, 1.2, "red = battery rail (3.0-4.2 V)   blue = control   green = I2C   purple = I2S\n"
             "No regulators on the airframe except the XIAO's own 3V3 LDO: everything runs from "
             "the cell. Dock 5 V reaches only the TP4056; the robot enters a low-power dock state "

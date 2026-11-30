@@ -1,8 +1,8 @@
-"""Floaty Mk4 - parametric model of the flyable version.
+"""Balone Mk4 - parametric model of the flyable version.
 
 Same silhouette as Mk3, but the torso is part of the gas envelope instead of a
 printed shell, the flap linkage is gone, and every structural mass is derived
-from an area times an areal density.  Run `python buoy_v4.py` for a build check.
+from an area times an areal density.  Run `python balone_v4.py` for a build check.
 """
 from __future__ import annotations
 

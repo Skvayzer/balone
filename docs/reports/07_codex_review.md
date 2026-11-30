@@ -1,4 +1,4 @@
-# Floaty Mk4 — engineering review
+# Balone Mk4 — engineering review
 
 Reviewed 6 October 2026 against `docs/briefs/CODEX_BRIEF.md`. Read the assembled report, all requested Mk4/physics/propeller/simulation sources, original specification, both reference images, and the existing Mk4 side render. Also inspected the gore and wiring generators and build/BOM sections. No renderer or `record.py` was run. File/line references below identify the reviewed implementation; corrected files use their post-review locations. Existing exported meshes, drawings and assembled report remain pre-review artifacts until regenerated.
 
@@ -140,14 +140,14 @@ At 0.75R, CAD chord is approximately **8 mm**, thickness **0.8 mm (~10% chord)**
 
 **What toroidal evidence supports:**
 
-| Source | Actual evidence | Limit for Floaty |
+| Source | Actual evidence | Limit for Balone |
 |---|---|---|
 | MIT Lincoln Laboratory, 2022 technology highlight, Sebastian/Strem invention | Commercial-drone prototypes, acoustic spectra and comparable thrust at similar power | A two-page technology summary, not a documented 90 mm / 3–6 gf polar/acoustic dataset. It does not substantiate a universal “10 dB at equal thrust” credit. [MIT primary PDF](https://www.ll.mit.edu/sites/default/files/other/doc/2023-02/TVO_Technology_Highlight_41_Toroidal_Propeller.pdf) |
 | Sharrow manufacturer trials | Boat fuel economy, speed/slip and noise benefits for specified installations | Water, large propellers, different Reynolds/loading/cavitation regimes; cannot transfer fuel/slip improvements to static micro-air propulsion. Slip-based advance is not shaft efficiency `TV/P`. [Sharrow on-water comparison](https://www.sharrowmarine.com/on-water-experiences/2022/11/2/efav9gwj4vyfieolazvkx131nkl37z) |
-| Vijay et al., 2025 preprint | Six-inch printed props, 6k/12k rpm; at 6k rpm 0.63 N conventional versus 0.73 N toroidal; spectral comparisons | About **64–74 gf**, already >10× Floaty thrust, compared at common rpm rather than equal thrust. Preliminary evidence, not a 90 mm noise guarantee. [Paper and test details](https://arxiv.org/html/2504.12554v1) |
+| Vijay et al., 2025 preprint | Six-inch printed props, 6k/12k rpm; at 6k rpm 0.63 N conventional versus 0.73 N toroidal; spectral comparisons | About **64–74 gf**, already >10× Balone thrust, compared at common rpm rather than equal thrust. Preliminary evidence, not a 90 mm noise guarantee. [Paper and test details](https://arxiv.org/html/2504.12554v1) |
 | 2025 Journal of Aerospace Engineering study | A **254 mm** toroidal, reported FM around 0.45 | Larger scale; does not settle Re 6–12k, 3–6 gf performance. Abstract-level evidence only in this review. [Study abstract](https://ascelibrary.org/doi/abs/10.1061/JAEEEZ.ASENG-6423) |
 
-I found no source in this review that validates this CAD loop at Floaty's equal-thrust operating point. That is a limit of the reviewed evidence, not a claim that no small-scale work exists anywhere.
+I found no source in this review that validates this CAD loop at Balone's equal-thrust operating point. That is a limit of the reviewed evidence, not a claim that no small-scale work exists anywhere.
 
 **Specific geometry problem:** `section_wire` projects the nominal helical chord perpendicular to the loop path tangent. Consequently the final chord does not retain `atan(pitch/(2πr))`. With the current 90 mm loop, at path s=0.4 the nominal **7.87°** becomes about **37.75°**; at s=0.5, nominal **7.61°** becomes **81.82°**. The section's camber-up z component reverses sign on the returning branch. Moreover, `z_sep=7` is an endpoint drop: the paired-branch separation is `7|1−2s|`, **3.5 mm at s=.25/.75**, **1.4 mm at .4/.6**, and zero at the connecting tip. It is not two well-separated 7 mm elements with independent clean inflow. The loop also extends beyond the nominal 45 mm centerline radius through its chord.
 
@@ -242,7 +242,7 @@ WS2812B-2020 voltage/current and logic thresholds depend on the exact suffix/rev
 
 ### C1 · Preserve the reference through the face, ears and proportions
 
-**Locations:** `cad/mk4/params.py:52`, `:66`, `:79`; `cad/mk4/model.py:261`, `:334`; `docs/briefs/buoy_reference.jpg`, `preview.webp`; existing `outputs/renders/v4_02_side.png`; `docs/briefs/00_original_spec.md`.
+**Locations:** `cad/mk4/params.py:52`, `:66`, `:79`; `cad/mk4/model.py:261`, `:334`; `docs/briefs/balone_reference.jpg`, `preview.webp`; existing `outputs/renders/v4_02_side.png`; `docs/briefs/00_original_spec.md`.
 
 The blue/white head, visor notch, orange accents and two-lobe silhouette still read as the supplied Snowball-like reference. The inflated design is much taller and more bulbous, its triangular film fins replace broad rounded paddles, and the exposed tray/vertical prop weakens the compact lower-body look. The current overall span is **about 937 mm across fins**, not merely the advertised **764 mm head width**; vertical extent is about **924 mm**. That matters at doorways and around furniture. The original 640 mm goal and 85 L/63 g proposal have been superseded, not achieved at the new size.
 
@@ -276,16 +276,16 @@ Mk1–Mk3 sources were untouched. Design choices needing evidence—motor/ESC re
 Commands use the requested environment. The sandbox prevents mamba's default cache lock, so writable cache locations were set without changing the Python environment:
 
 ```sh
-export XDG_CACHE_HOME=/private/tmp/buoy-codex-cache
-export MPLCONFIGDIR=/private/tmp/buoy-codex-mpl
-mamba run -n buoy python cad/mk4/check.py
-mamba run -n buoy python analysis/phys.py
-mamba run -n buoy python analysis/review_checks.py
+export XDG_CACHE_HOME=/private/tmp/balone-codex-cache
+export MPLCONFIGDIR=/private/tmp/balone-codex-mpl
+mamba run -n balone python cad/mk4/check.py
+mamba run -n balone python analysis/phys.py
+mamba run -n balone python analysis/review_checks.py
 ```
 
 Both required scripts complete successfully; the CAD check passes the mass-ledger and all four ≥20 mm skin-distance checks. Focused regressions pass for all five connected props, all four guard sweeps, quadratic-drag response against independent ODE integration, BEMT annulus convergence/target thrust, randomized asymmetric allocation and matching cap circumferences. A separate import-and-`fly.run()` invocation completed headlessly, without calling its report renderer. Its **0.698 m gust error is a failed flight-performance gate**, despite successful script execution. The existing generated flight report/video have not been presented as new validation.
 
-Re-run these after reviewing the unresolved build decisions, using `mamba run -n buoy python ...`:
+Re-run these after reviewing the unresolved build decisions, using `mamba run -n balone python ...`:
 
 1. `analysis/props.py` for new candidate STLs/mass descriptions; `analysis/bemt.py` for updated tables/plot; `analysis/gores.py` for corrected DXF/PDF. These old fabrication artifacts are stale now.
 2. `cad/mk4/export.py`, `analysis/drawings.py`, `sim/export_meshes.py` for Mk4 geometry. Exporting meshes alone does **not** update XML inertia or fluid proxies.

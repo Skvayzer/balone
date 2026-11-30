@@ -69,7 +69,7 @@ def frame_cb(t, phase, p_ref, yaw_ref, u, wind):
     img = Image.fromarray(renderer.render())
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle((0, 0, W, 34), fill=(0, 0, 0, 140))
-    d.text((12, 8), f"Floaty {fly.CFG['name']} in MuJoCo   t = {t:5.1f} s  ({SPEEDUP:.0f}x)    {phase}", font=FONT, fill="white")
+    d.text((12, 8), f"Balone {fly.CFG['name']} in MuJoCo   t = {t:5.1f} s  ({SPEEDUP:.0f}x)    {phase}", font=FONT, fill="white")
     # thrust bars
     x0, y0 = 14, H - 92
     d.rectangle((x0 - 6, y0 - 22, x0 + 300, H - 8), fill=(0, 0, 0, 140))

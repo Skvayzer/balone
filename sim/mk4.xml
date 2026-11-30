@@ -1,4 +1,4 @@
-<!-- Floaty Mk4 in MuJoCo.
+<!-- Balone Mk4 in MuJoCo.
      Physics: approximate overlapping head sphere + torso ellipsoid for drag
      and contacts; invisible (group 3). This dry-mass demo omits enclosed gas
      inertia and acceleration added mass. fluidcoef cannot tune added mass.
@@ -10,7 +10,7 @@
      vertical prop that is DOWN - climbing is free, descending is not.  Reverse
      thrust is derated to 65 % in fly.py.  The propeller meshes sit on free hinges that record.py spins
      in proportion to each motor's command. -->
-<mujoco model="buoy_mk4">
+<mujoco model="balone_mk4">
   <compiler meshdir="."/>
   <option timestep="0.002" gravity="0 0 -9.81" density="1.204" viscosity="1.8e-5"
           wind="0 0 0" integrator="implicitfast"/>

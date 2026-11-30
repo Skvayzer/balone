@@ -1,4 +1,4 @@
-"""Floaty Mk4 - the version built to actually fly.
+"""Balone Mk4 - the version built to actually fly.
 
 Mk3 got the look right by reusing the reference model's shells, but those are
 desk-toy parts: a printed torso, a piston-and-wheel flap linkage, solid
@@ -27,7 +27,7 @@ Coordinates: origin at the centre of the head lobe, +X forward, +Y left, +Z up.
 
 R = 390.0        # head lobe radius; sized so it still flies on 0.90 g/L helium
 import os as _os                                   # noqa: E402
-R = float(_os.environ.get("BUOY_R", R))          # Mk5 overrides this without touching Mk4
+R = float(_os.environ.get("BALONE_R", R))          # Mk5 overrides this without touching Mk4
 
 # Envelope meridian, (r, z) normalised by R: hemisphere head, tucked shoulder,
 # then the torso lobe - one continuous gas volume.

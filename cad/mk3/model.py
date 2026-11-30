@@ -1,4 +1,4 @@
-"""Floaty Mk3 - the upgraded robot, proportioned on the reference model.
+"""Balone Mk3 - the upgraded robot, proportioned on the reference model.
 
 Shape is taken from the Snowball desk-toy STLs (see cad/mk3/params.py for the
 measured ratios): hemispherical head, oval top cap, a torso that starts at the

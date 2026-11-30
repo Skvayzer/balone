@@ -1,5 +1,5 @@
 """Assemble outputs/blender/turntable/f_*.png into v4_blender_turntable.mp4 (Blender's Homebrew
-build ships without the FFMPEG writer). Run in the buoy env: imageio + imageio-ffmpeg."""
+build ships without the FFMPEG writer). Run in the balone env: imageio + imageio-ffmpeg."""
 import glob
 import os
 

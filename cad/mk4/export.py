@@ -41,21 +41,21 @@ def main():
     os.makedirs(f"{OUT}/step", exist_ok=True)
     os.makedirs(f"{OUT}/stl", exist_ok=True)
     bodies = V.build_v4() + VIEWS.dock()
-    asm = cq.Assembly(name="buoy_home_mk4")
+    asm = cq.Assembly(name="balone_mk4")
     for b in bodies:
         m = MATS[b.mat]
         asm.add(b.shape, name=b.name, color=cq.Color(*m.color, m.alpha))
-    asm.save(f"{OUT}/step/buoy_home_mk4_assembly.step")
-    print("wrote buoy_home_mk4_assembly.step")
+    asm.save(f"{OUT}/step/balone_mk4_assembly.step")
+    print("wrote balone_mk4_assembly.step")
     try:
-        asm.save(f"{OUT}/buoy_home_mk4.glb")
-        print("wrote buoy_home_mk4.glb")
+        asm.save(f"{OUT}/balone_mk4.glb")
+        print("wrote balone_mk4.glb")
     except Exception as e:
         print("glb export skipped:", e)
     comp = cq.Compound.makeCompound([b.shape for b in V.build_v4()])
-    exporters.export(comp, f"{OUT}/stl/buoy_home_mk4_robot.stl",
+    exporters.export(comp, f"{OUT}/stl/balone_mk4_robot.stl",
                      tolerance=0.25, angularTolerance=0.2)
-    print("wrote buoy_home_mk4_robot.stl")
+    print("wrote balone_mk4_robot.stl")
     for b in printables():
         exporters.export(b.shape, f"{OUT}/step/{b.name}.step")
         exporters.export(b.shape, f"{OUT}/stl/{b.name}.stl", tolerance=0.1, angularTolerance=0.1)

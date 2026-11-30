@@ -1,10 +1,10 @@
-"""Floaty Mk5: the Mk4 design rebuilt as an assembly of real parts.
+"""Balone Mk5: the Mk4 design rebuilt as an assembly of real parts.
 
-Envelope, fins, internals, masses and physics come from buoy_v4 unchanged.  What is
+Envelope, fins, internals, masses and physics come from balone_v4 unchanged.  What is
 new: the Mk3-like silhouette (hemisphere head + shallow dish, bay at the dish pole, pods on
 the bay), one coherent face module (lens + frame + flush LED panel), printed cup-shaped
 ducted pods with airfoil props, bay sockets, fin root pods, bay slot light and clasp ribs,
-a glowing vertical nozzle like the reference.  Envelope re-sized (R5 in buoy_v5_params).
+a glowing vertical nozzle like the reference.  Envelope re-sized (R5 in balone_v5_params).
 Every part carries (process, qty) so a parts catalogue can be generated."""
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import math
 import cadquery as cq
 from cadquery import Vector
 
-import cad.mk5.params as buoy_v5_params                       # noqa: F401  sets BUOY_R before buoy_v4 loads
+import cad.mk5.params as balone_v5_params                       # noqa: F401  sets BALONE_R before balone_v4 loads
 import cad.mk4.model as V4
 from cad.mk1.model import MATS, Body, Mat, place
 from cad.mk4.model import (A, C, D2R, PARTS, Q, conformal, frame, prop, prop_mass, rounded_rect_pts,

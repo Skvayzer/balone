@@ -1,10 +1,10 @@
-# Floaty: project context for people and LLM agents
+# Balone: project context for people and LLM agents
 
 Read this file first. It explains what the project is, where it stands, why the design looks the way it
 does, where every file lives, how to regenerate everything, and how the owner likes work done.
 The full working session that produced this repo is in `docs/conversation/` (see the end).
 
-Status as of 2026-11-30. Team Futurist (MBZUAI): Konstantin Smirnov (lead), Malak Mansour, Muhra Almahri,
+Status as of 2026-11-30. Team Balone (MBZUAI): Konstantin Smirnov (lead), Malak Mansour, Muhra Almahri,
 Noora Al Hajeri, Asma Alharthi.
 
 ---
@@ -27,33 +27,32 @@ and a smiling face). It **replaces helium**:
   "zone", waits at turns and rests, holds on "Wait for me", returns on "Back to the entrance".
 - Storyboard **done**: "Hanna's Walk", 10 slides, `submission/storyboard/Balone_Hannas_Walk_storyboard.pdf`
   (compressed copy; the 43 MB original lives outside the repo).
-- The submission form answers were rewritten for Balone in the team's Word copy of the form (outside the repo).
-  `submission/form/fill_form.py` and the `.odt` still hold the older Floaty/helium answers.
+- The submission form answers were rewritten for the pressurised-air design in the team's Word copy of the form
+  (outside the repo). `submission/form/fill_form.py` and the `.odt` still hold the older helium (Mk5) answers.
+- Concept diagram: `docs/brand/balone_concept_diagram.{png,pdf,svg}` (built by `docs/brand/make_diagram.py`).
 
-Everything below (sections 1–9) describes the earlier helium concept **Floaty Mk5**, kept as reference; the
+Everything below (sections 1–9) describes the earlier helium version **Balone Mk5**, kept as reference; the
 CAD, MuJoCo and Blender pipelines are meant to be reused for Balone. The hot-air study (`08_hot_air_comparison.md`)
 already found that propellers alone beat a hot-air + propeller hybrid at this size, which is consistent with
 the move to fan lift.
 
 ---
 
-## 1. What Floaty is
+## 1. What Balone is
 
-**Floaty: a floating companion that guides the way.** The project was called "Buoy" (and "Buoy Home") until
-2026-11-26; older files, the conversation log and the original sources still use that name. The Python modules
-(`cad/mk5/model.py` etc.), the conda env `buoy` and the `BUOY_*` environment variables keep the old prefix on purpose
-so nothing breaks.
+**Balone Mk5: a floating companion that guides the way.** All files, the conda env `balone` and the `BALONE_*`
+environment variables use the Balone name.
 
-Floaty is a floating guide robot entered in the **Stanford Center on Longevity Design Challenge 2026–27,
+Balone is a floating guide robot entered in the **Stanford Center on Longevity Design Challenge 2026–27,
 "Human-Centered Robotics for Longevity"**, category **Mobility and Physical Safety** ("helping someone
 navigate an unfamiliar environment independently").
 
 - **Form**: a soft, sealed helium film envelope about 0.9 m across (Snowball-like look: hemisphere head,
   dark visor with a 16x7 LED pixel face, two ear flaps), with a small hexagonal bay underneath holding the
   battery, electronics and four small guarded, ducted propellers.
-- **Behaviour**: someone (family, carer, staff, friend) chooses a destination; Floaty floats 1–2 m ahead of the
+- **Behaviour**: someone (family, carer, staff, friend) chooses a destination; Balone floats 1–2 m ahead of the
   walker at eye level, turns at junctions, slows or waits, gives short spoken prompts. "Its position is the
-  instruction: follow Floaty." Nothing in the walker's hands, no screen, no route to remember.
+  instruction: follow Balone." Nothing in the walker's hands, no screen, no route to remember.
 - **Lift**: helium carries the robot with motors off; propellers only steer (a few gram-force). Quiet, soft,
   hours of float. Parks in a ceiling dock to recharge.
 - **Where**: hospitals, clinics, malls, care homes, homes, and calm-weather walks outside.
@@ -66,14 +65,14 @@ navigate an unfamiliar environment independently").
   treasure hunt with grandchildren.
 
 The concept evolved: it started as an indoor companion balloon (original spec), then an outdoor
-phone-steered balloon walking guide ("Floaty - Design proposal.pptx"), and settled on the floating guide above.
+phone-steered balloon walking guide ("Balone - Design proposal.pptx"), and settled on the floating guide above.
 
 ## 2. Where things stand
 
 | Deliverable | State | File |
 |---|---|---|
-| Phase I slide deck (problem framing, 6 slides) | done, owner-approved layout | `submission/Floaty_Phase1_deck.pptx` (built by `submission/deck/make_deck.py`) |
-| Submission form answers (13 fields, within char limits) | drafted | `submission/Floaty_Submission_Form_2026-2027.odt` (built by `submission/form/fill_form.py`) |
+| Phase I slide deck (problem framing, 6 slides) | done, owner-approved layout | `submission/Balone_Phase1_deck.pptx` (built by `submission/deck/make_deck.py`) |
+| Submission form answers (13 fields, within char limits) | drafted | `submission/Balone_Submission_Form_2026-2027.odt` (built by `submission/form/fill_form.py`) |
 | Storyboard (form requires 6–10 slides: moment of need, 2–3 frames of use, human connection, before/after) | done ("Hanna's Walk", Balone) | `submission/storyboard/Balone_Hannas_Walk_storyboard.pdf` |
 | Form fields only the team can answer: roles, emails/university/year for members 3–5, "how did you hear", funding, other competitions | **open** | — |
 | Mk5 CAD, renders, STL/STEP, parts catalogue, physics check, MuJoCo flight test + video | done | see section 4 |
@@ -125,7 +124,7 @@ sim/                 MuJoCo: mk4.xml, make_mk5_xml.py -> mk5.xml/mk5.json, fly.p
 render/              Blender 5.2: export_fine.py (CAD -> STLs, run with Python), build_scene.py (studio renders),
                      usage_scene.py (corridor / park scenes with a person), flight_path.py (trajectory figure),
                      make_turntable_mp4.py, assets/ (CC0 HDRIs), meshes*/ (git-ignored, regenerated)
-submission/          Floaty_Phase1_deck.pptx, Floaty_Submission_Form_2026-2027.odt,
+submission/          Balone_Phase1_deck.pptx, Balone_Submission_Form_2026-2027.odt,
                      deck/ (make_deck.py, template_title.pptx, img/), form/ (fill_form.py, blank form)
 docs/                reports/ (00_engineering_report.md and sections 01–09, flight videos/plots, Codex review logs),
                      briefs/ (original spec, research brief, Codex briefs, Mk5 plan, reference images),
@@ -140,7 +139,7 @@ Most useful single files: `CONTEXT.md` (this), `docs/reports/00_engineering_repo
 
 ## 5. How to run
 
-Environment: `conda env create -f environment.yml` (env `floaty`; the original development env was called `buoy`).
+Environment: `conda env create -f environment.yml` (env `balone`).
 Blender 5.2 LTS (`brew install --cask blender`), run headless. **Run every command from the repository root**;
 Python scripts are modules (`python -m package.module`). Set `MPLCONFIGDIR=/tmp/mpl` if matplotlib complains about its cache.
 
@@ -150,21 +149,21 @@ python -m cad.mk5.check             # mass/buoyancy/trim -> outputs/checks/check
 python -m cad.mk5.export            # print STLs, full STL, STEP, parts catalogue
 
 # Blender meshes + renders (meshes are git-ignored; regenerate them first)
-BUOY_MODEL=cad.mk5.model BUOY_MESHES=meshes_v5 python -m render.export_fine
-BUOY_MODEL=cad.mk5.model BUOY_MESHES=meshes_v5x BUOY_EXPLODE=1 python -m render.export_fine
+BALONE_MODEL=cad.mk5.model BALONE_MESHES=meshes_v5 python -m render.export_fine
+BALONE_MODEL=cad.mk5.model BALONE_MESHES=meshes_v5x BALONE_EXPLODE=1 python -m render.export_fine
 blender -b --python render/build_scene.py -- --meshes meshes_v5 --prefix v5_blender --views all --export --save
 blender -b --python render/usage_scene.py -- --scenes indoor,outdoor                       # clay figure (default)
 blender -b --python render/usage_scene.py -- --scenes indoor --person avatar --suffix _fun  # needs avatar glbs, see 7
 
 # MuJoCo (needs a coarser mesh set: MuJoCo rejects very large STLs)
-BUOY_MODEL=cad.mk5.model BUOY_MESHES=meshes_v5_sim BUOY_TOL=0.3 BUOY_ATOL=0.2 python -m render.export_fine
+BALONE_MODEL=cad.mk5.model BALONE_MESHES=meshes_v5_sim BALONE_TOL=0.3 BALONE_ATOL=0.2 python -m render.export_fine
 python -m sim.make_mk5_xml
-BUOY_SIM=mk5 python -m sim.record      # flight test + video -> docs/reports/03_*_mk5.*
-BUOY_SIM=mk5 python -m sim.dump_traj   # trajectory for flight_path.py
+BALONE_SIM=mk5 python -m sim.record      # flight test + video -> docs/reports/03_*_mk5.*
+BALONE_SIM=mk5 python -m sim.dump_traj   # trajectory for flight_path.py
 blender -b --python render/flight_path.py
 
-python -m submission.deck.make_deck    # -> submission/Floaty_Phase1_deck.pptx
-python -m submission.form.fill_form    # -> submission/Floaty_Submission_Form_2026-2027.odt
+python -m submission.deck.make_deck    # -> submission/Balone_Phase1_deck.pptx
+python -m submission.form.fill_form    # -> submission/Balone_Submission_Form_2026-2027.odt
 python -m analysis.report              # reassemble docs/reports/00_engineering_report.md
 ```
 
@@ -181,12 +180,12 @@ python -m analysis.report              # reassemble docs/reports/00_engineering_
   Homebrew build has no FFmpeg writer (render PNG frames, assemble with imageio), glTF armatures import in
   quaternion rotation mode.
 - python-pptx: no slide-delete API (drop the relationship), table styles right-align by default (set alignment).
-- `cad/mk5/params.py` sets `BUOY_R` before `cad/mk4/params.py` is imported; Mk4 stays at R = 390.
+- `cad/mk5/params.py` sets `BALONE_R` before `cad/mk4/params.py` is imported; Mk4 stays at R = 390.
 
 ## 7. Assets and licences
 
 - Snowball reference (`Overwatch Snowball Desk Toy`, CC BY-NC-SA) was used only for Mk3 and is not in the repo
-  (attribution: `outputs/stl/ATTRIBUTION.txt`). To rebuild Mk3, unzip it and point `BUOY_REF_DIR` at its `STLs` folder
+  (attribution: `outputs/stl/ATTRIBUTION.txt`). To rebuild Mk3, unzip it and point `BALONE_REF_DIR` at its `STLs` folder
   (default `render/assets/snowball/STLs`, git-ignored). Mk5 uses only our own geometry.
 - HDRIs in `render/assets/` are Poly Haven CC0.
 - The "funny human" in `outputs/blender/v5_usage_indoor_fun.png` is three.js example `readyplayer.me.glb` posed with

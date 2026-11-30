@@ -12,7 +12,7 @@ from cad.mk1.model import MATS
 OUT = "outputs"
 
 
-def assembly(bodies, name="buoy") -> cq.Assembly:
+def assembly(bodies, name="balone") -> cq.Assembly:
     asm = cq.Assembly(name=name)
     for b in bodies:
         m = MATS[b.mat]
@@ -27,18 +27,18 @@ def main():
     robot = M.build_robot()
     dock = M.build_dock()
 
-    asm = assembly(robot + dock, "buoy_home")
-    asm.save(f"{OUT}/step/buoy_home_assembly.step")
-    print("wrote buoy_home_assembly.step")
+    asm = assembly(robot + dock, "balone")
+    asm.save(f"{OUT}/step/balone_assembly.step")
+    print("wrote balone_assembly.step")
     try:
-        asm.save(f"{OUT}/buoy_home.glb")
-        print("wrote buoy_home.glb")
+        asm.save(f"{OUT}/balone.glb")
+        print("wrote balone.glb")
     except Exception as e:
         print("glb export skipped:", e)
 
     comp = cq.Compound.makeCompound([b.shape for b in robot])
-    exporters.export(comp, f"{OUT}/stl/buoy_home_robot.stl", tolerance=0.25, angularTolerance=0.2)
-    print("wrote buoy_home_robot.stl")
+    exporters.export(comp, f"{OUT}/stl/balone_robot.stl", tolerance=0.25, angularTolerance=0.2)
+    print("wrote balone_robot.stl")
 
     for b in M.build_printables():
         exporters.export(b.shape, f"{OUT}/step/{b.name}.step")

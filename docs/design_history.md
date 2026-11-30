@@ -1,10 +1,10 @@
 > **Historical notes** from Mk1–Mk4 (formerly the top-level README). File names and commands below refer to the
-> old flat layout (`buoy_v4.py` is now `cad/mk4/model.py`, and so on). For the current layout see the
+> old flat layout (`balone_v4.py` is now `cad/mk4/model.py`, and so on). For the current layout see the
 > [README](../README.md) and [CONTEXT.md](../CONTEXT.md).
 
-> **New here, or an LLM agent?** Start with [`CONTEXT.md`](CONTEXT.md): what Floaty is now, the current Mk5 design, where every file lives, how to regenerate it all, and the full working conversation in `docs/conversation/`.
+> **New here, or an LLM agent?** Start with [`CONTEXT.md`](CONTEXT.md): what Balone is now, the current Mk5 design, where every file lives, how to regenerate it all, and the full working conversation in `docs/conversation/`.
 
-# Floaty - 3D models
+# Balone - 3D models
 
 Parametric models of the indoor helium balloon robot, built with CadQuery and
 rendered with a small software renderer in this repo. Every dimension is a named
@@ -84,7 +84,7 @@ to a bench test before anything is chosen.
 ## Running it
 
 ```bash
-mamba activate buoy          # python 3.11 + cadquery 2.8 + numpy + pillow
+mamba activate balone          # python 3.11 + cadquery 2.8 + numpy + pillow
 
 python -m cad.mk4.model            # build check
 python cad/mk4/check.py      # mass derivation / buoyancy / trim / propulsion / clearances
@@ -92,8 +92,8 @@ python cad/mk4/views.py      # six renders + the expression sheet
 python cad/mk4/export.py     # STEP + STL + GLB, and the four printable parts
 ```
 
-Mk1-Mk3 use the same four commands with `buoy_model`/`buoy_v2`/`buoy_v3`.
-Mk3 needs the reference STLs; set `BUOY_REF_DIR` if they are not in the default
+Mk1-Mk3 use the same four commands with `balone_model`/`balone_v2`/`balone_v3`.
+Mk3 needs the reference STLs; set `BALONE_REF_DIR` if they are not in the default
 scratch path.
 
 ## Shape provenance (Mk3 only)
@@ -118,8 +118,8 @@ three thrusters at 120 degrees tilted ~45 degrees, two flaps per side at
 | `cad/mk4/params.py`, `cad/mk4/model.py` | **Mk4**: parameters, bodies, areal densities, part masses (engineering baseline) |
 | `cad/mk5/params.py`, `cad/mk5/model.py`, `cad/mk5/check.py`, `cad/mk5/export.py` | **Mk5**: Mk4 rebuilt as an assembly of real parts (face module, printed thruster pods, fin pods, grille), Mk3-style silhouette: hemisphere head + shallow dish underneath (two film panels sealed at the equator, 894 mm wide, 626 mm tall, 246 L), faceted bay at the dish pole with three cup-shaped ducted pods on carbon arms plus the vertical pod, NACA airfoil props (`analysis/props_airfoil.py`), head radius 447 mm; parts catalogue and print STLs |
 | `cad/renderer.py` | deferred-shading software renderer: z-buffer, two-sided shading, alpha pass, emissive bloom. No GPU, no Blender |
-| `buoy_*_check.py` | mass, buoyancy, centre of mass and buoyancy, righting lever, propulsion, clearances |
-| `buoy_*_export.py`, `buoy_*_views.py` | exports and render sets |
+| `balone_*_check.py` | mass, buoyancy, centre of mass and buoyancy, righting lever, propulsion, clearances |
+| `balone_*_export.py`, `balone_*_views.py` | exports and render sets |
 | `render/` | Blender 5.2 pipeline for Mk4: fine STL export, headless scene, Cycles renders, turntable, GLB (see `render/README.md`) |
 
 Output lands in `out/`: `renders/*.png`, `step/`, `stl/`, `*.glb`, the four

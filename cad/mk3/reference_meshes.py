@@ -23,9 +23,9 @@ import numpy as np
 from cadquery import Vector as _V   # same vector type the solids use
 
 # The Overwatch Snowball desk-toy STLs (CC BY-NC-SA, not redistributed): unzip the download from
-# Printables/Thingiverse ("Overwatch Snowball Desk Toy - 3470540") and point BUOY_REF_DIR at its STLs folder.
+# Printables/Thingiverse ("Overwatch Snowball Desk Toy - 3470540") and point BALONE_REF_DIR at its STLs folder.
 REF_DIR = os.environ.get(
-    "BUOY_REF_DIR",
+    "BALONE_REF_DIR",
     os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
                  "render", "assets", "snowball", "STLs"))
 REF_HEAD_R = 44.9          # measured head radius of the printed model

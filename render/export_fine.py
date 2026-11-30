@@ -15,19 +15,19 @@ from cadquery import exporters
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import importlib                          # noqa: E402
-V4 = importlib.import_module(os.environ.get("BUOY_MODEL", "cad.mk4.model"))   # noqa: E402
+V4 = importlib.import_module(os.environ.get("BALONE_MODEL", "cad.mk4.model"))   # noqa: E402
 import cad.mk4.views as VW                # noqa: E402
 from cad.mk1.model import MATS               # noqa: E402
 from cad.mk4.params import V4 as Q, R  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MESH = os.path.join(HERE, os.environ.get("BUOY_MESHES", "meshes"))
+MESH = os.path.join(HERE, os.environ.get("BALONE_MESHES", "meshes"))
 os.makedirs(MESH, exist_ok=True)
-TOL = float(os.environ.get("BUOY_TOL", 0.05))
-ATOL = float(os.environ.get("BUOY_ATOL", 0.03))   # tight by default: the face shells sit 0.5 mm off a 450 mm sphere
+TOL = float(os.environ.get("BALONE_TOL", 0.05))
+ATOL = float(os.environ.get("BALONE_ATOL", 0.03))   # tight by default: the face shells sit 0.5 mm off a 450 mm sphere
 
 t0 = time.time()
-if os.environ.get("BUOY_KIT"):
+if os.environ.get("BALONE_KIT"):
     bodies = V4.kit_bodies()
     json.dump([dict(name=b.name, c=list(b.shape.Center().toTuple()), mass=b.mass, note=b.note)
                for b in bodies], open(os.path.join(MESH, "kit.json"), "w"), indent=1)
@@ -36,7 +36,7 @@ else:
 
 
 def explode_offset(name: str):
-    """Assembly offsets for the exploded view (BUOY_EXPLODE=1)."""
+    """Assembly offsets for the exploded view (BALONE_EXPLODE=1)."""
     import math as _m
     if name.startswith(("led_panel", "visor_", "px_", "camera_")):
         return (260, 0, 40)
@@ -55,7 +55,7 @@ def explode_offset(name: str):
     return None
 
 
-if os.environ.get("BUOY_EXPLODE"):
+if os.environ.get("BALONE_EXPLODE"):
     for b in bodies:
         off = explode_offset(b.name)
         if off:
@@ -63,7 +63,7 @@ if os.environ.get("BUOY_EXPLODE"):
 groups: dict[str, list] = {}
 singles: dict[str, tuple] = {}
 for b in bodies:
-    if os.environ.get("BUOY_KIT") or b.name.startswith("prop_") or b.name in ("envelope", "visor_film"):
+    if os.environ.get("BALONE_KIT") or b.name.startswith("prop_") or b.name in ("envelope", "visor_film"):
         singles[b.name] = (b.shape, b.mat)
         continue
     key = b.mat
