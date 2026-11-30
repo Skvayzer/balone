@@ -30,12 +30,12 @@ Balone is a soft envelope with a small drone mounted **inside the top**, under a
   - **3 drone motors** with propellers: move the air that keeps Balone up, and move and turn it.
   - **1 vent motor**: switches the direction of the vent flaps so the outflow is angled left or right,
     which steers Balone sideways.
-- **Safe to be near.** All propellers sit inside the envelope, so nothing sharp is exposed. No helium is needed.
+- **Safe to be near.** All propellers sit inside the envelope, so nothing sharp is exposed.
 - **At the walker's pace.** Balone leads by going first and stays inside the walker's zone: at a turn it
   faces the way and waits, when they rest it waits at the edge, "Wait for me" makes it hold by a door, and
   "Back to the entrance" brings them back. Afterwards it returns to its charging dock.
 
-The current concept has not yet been sized, simulated or built. The first step is a bench prototype to
+Balone has not yet been sized, simulated or built. The first step is a bench prototype to
 measure envelope pressure, lift from the vents, sideways control from the vent motor, flight time and noise.
 The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) and
 [SVG](docs/brand/balone_concept_diagram.svg); the original whiteboard sketch is
@@ -58,61 +58,38 @@ Team Balone, MBZUAI:
 - Noora Al Hajeri
 - Asma Alharthi
 
-## Earlier design: Balone Mk5 (helium)
+## Current design
 
-Most of this repository holds our earlier version, **Balone Mk5**: a sealed helium envelope
-that floated without power and used four small external propellers only to steer. We carried it through
-CAD, physics checks, a MuJoCo flight model and Blender renders. Its lift margin was very thin (228–240 g
-of helium lift for 213 g of dry mass) and it would need helium refills; Balone replaces the helium with an
-enclosed drone and a pressurised envelope. The Mk5 work stays here as reference, and its CAD, simulation
-and render pipeline will be reused for Balone.
-
-| Balone Mk5 (previous) | |
+| | |
 |---|---|
-| Envelope | 253 L helium, 12 µm metallized PET, 902 mm wide |
-| Mass / lift | 213 g dry, 228–240 g gross lift (0.90–0.95 g/L helium) |
-| Propulsion | 3 tangential 90 mm props + 1 vertical 100 mm prop (x, y, z, yaw), ~3 gf each |
-| Electronics | XIAO ESP32-S3 Sense, 1S 2000 mAh LiPo, IMU, ToF, speaker, 16×7 LED face |
-| Simulated flight | 0.5 m/s, 90° turn in 5 s, holds position in a 0.4 m/s draft, docks to the ceiling |
-| Component cost | ~US$250–440 per robot |
+| Envelope | soft shell kept full and taut by internal air pressure; air intake at the top, vents with steerable flaps at the bottom |
+| Lift | downward air jet from the bottom vents, driven by the enclosed drone |
+| Motors | 3 drone motors with propellers (airflow, moving and turning) + 1 vent motor (left/right steering) |
+| Controller | XIAO ESP32-S3 Sense (Wi-Fi/Bluetooth, onboard microphone for voice requests, OV2640 camera) |
+| Sensing | ICM-42688 IMU (orientation), VL53L1X time-of-flight sensor (height above the floor) |
+| Voice | MAX98357A amplifier + 30 mm speaker for spoken replies and prompts |
+| Face | 16×7 LED pixel face (WS2812B-2020) |
+| Power | rechargeable LiPo, topped up at a charging dock |
 
-All Mk5 masses come from CAD bodies with sourced part weights; flight figures are from a MuJoCo model.
-Nothing here is measured on hardware yet.
-
-![Balone Mk5 leading a walker along a corridor](outputs/blender/v5_usage_indoor.png)
+Motors, propellers, battery capacity and envelope size are still to be chosen; the fans run for the whole
+flight, so battery life and noise are the first things we will measure on a bench prototype.
 
 ## Repository layout
 
 | Folder | Contents |
 |---|---|
-| [`cad/`](cad) | CadQuery models, one package per design iteration (`mk1` … `mk5`, helium versions), each with `params`, `model`, `check`, `export` |
-| [`analysis/`](analysis) | engineering calculations: buoyancy and control, propeller sizing (BEMT), printable props, envelope gores, wiring, drawings, hot-air study, report assembly |
+| [`cad/`](cad) | CadQuery models, one package per design iteration, each with `params`, `model`, `check`, `export` |
+| [`analysis/`](analysis) | engineering calculations: control layout, propeller sizing (BEMT), printable props, envelope gores, wiring, drawings |
 | [`sim/`](sim) | MuJoCo flight model, controller and test scenario |
 | [`render/`](render) | Blender pipeline: studio renders, usage scenes, flight-path figure |
-| [`submission/`](submission) | challenge deliverables: Balone storyboard, Phase I slide deck, submission form, and the scripts that build them |
-| [`docs/`](docs) | Balone logo and concept sketch, engineering reports, briefs, source documents, design history, full working conversation |
+| [`submission/`](submission) | challenge deliverables: storyboard, slide deck, submission form, and the scripts that build them |
+| [`docs/`](docs) | logo, concept diagram and sketch, engineering reports, briefs, source documents, working conversation |
 | [`outputs/`](outputs) | generated artefacts: renders, STL/STEP/GLB, drawings, check reports |
-
-Key documents: [`CONTEXT.md`](CONTEXT.md) (project context and status),
-[`docs/reports/00_engineering_report.md`](docs/reports/00_engineering_report.md) (Mk5 engineering report),
-[`docs/reports/09_mk5_parts.md`](docs/reports/09_mk5_parts.md) (Mk5 parts catalogue),
-[`submission/Balone_Phase1_deck.pptx`](submission/Balone_Phase1_deck.pptx) (Phase I deck, helium version).
 
 > **New to the project, or an LLM agent?** Read [`CONTEXT.md`](CONTEXT.md) first.
 
-## Getting started
-
-```bash
-conda env create -f environment.yml && conda activate balone   # Python 3.11, CadQuery, MuJoCo, …
-brew install --cask blender                                    # Blender 5.2 LTS, for renders only
-
-# run everything from the repository root
-python -m cad.mk5.check      # mass, buoyancy and trim  -> outputs/checks/check_report_v5.txt
-python -m cad.mk5.export     # STL, STEP, parts catalogue
-python -m analysis.report    # reassemble the engineering report
-```
-
-The full set of commands (renders, simulation, deck, form) is in [`CONTEXT.md`](CONTEXT.md#5-how-to-run).
+Tools: `conda env create -f environment.yml && conda activate balone` (Python 3.11, CadQuery, MuJoCo) and
+Blender 5.2 LTS for renders. Commands for each part of the pipeline are in [`CONTEXT.md`](CONTEXT.md#5-how-to-run).
 
 ## Licence and third-party assets
 
