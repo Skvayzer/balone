@@ -1,6 +1,0 @@
-Created [eng/out/07_codex_review.md](/Users/konstantinsmirnov/robotics/balone/eng/out/07_codex_review.md) and applied the clearly correct geometry, physics, BEMT and simulation fixes.
-
-Both required scripts and targeted regressions pass. Corrected dry mass is **165.78 g**. The headless simulation fails the gust-position gate: **0.698 m versus 0.30 m**.
-
-The review documents unresolved film, wiring, charging, propulsion and docking issues, plus recommendations and revised budgets. Mk1–Mk3 remain untouched. No renderers or `record.py` were run; required regeneration scripts are listed.
-codex exit=0

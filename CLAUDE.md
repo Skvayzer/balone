@@ -1,4 +1,3 @@
 # Agent instructions
 
-Read `CONTEXT.md` first: project summary, current state, design numbers, repo map, how to run everything, known pitfalls, and the owner's working preferences.
-The full working session is in `docs/conversation/` (start with `user_requests.md`).
+Read `CONTEXT.md` first: project summary, current state, repo map, open questions, and how the team wants work done.

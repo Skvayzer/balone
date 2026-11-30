@@ -76,23 +76,13 @@ flight, so battery life and noise are the first things we will measure on a benc
 
 ## Repository layout
 
-| Folder | Contents |
+| Path | Contents |
 |---|---|
-| [`cad/`](cad) | CadQuery models, one package per design iteration, each with `params`, `model`, `check`, `export` |
-| [`analysis/`](analysis) | engineering calculations: control layout, propeller sizing (BEMT), printable props, envelope gores, wiring, drawings |
-| [`sim/`](sim) | MuJoCo flight model, controller and test scenario |
-| [`render/`](render) | Blender pipeline: studio renders, usage scenes, flight-path figure |
-| [`submission/`](submission) | challenge deliverables: storyboard, slide deck, submission form, and the scripts that build them |
-| [`docs/`](docs) | logo, concept diagram and sketch, engineering reports, briefs, source documents, working conversation |
-| [`outputs/`](outputs) | generated artefacts: renders, STL/STEP/GLB, drawings, check reports |
+| [`docs/brand/`](docs/brand) | logo, storyboard cover, concept diagram (PNG, PDF, SVG) and the script that draws it |
+| [`docs/sources/`](docs/sources) | original whiteboard sketch |
+| [`submission/storyboard/`](submission/storyboard) | *Hanna's Walk* storyboard |
+| [`CONTEXT.md`](CONTEXT.md) | project context, status, selected parts and open questions (read this first) |
 
-> **New to the project, or an LLM agent?** Read [`CONTEXT.md`](CONTEXT.md) first.
+## Licence
 
-Tools: `conda env create -f environment.yml && conda activate balone` (Python 3.11, CadQuery, MuJoCo) and
-Blender 5.2 LTS for renders. Commands for each part of the pipeline are in [`CONTEXT.md`](CONTEXT.md#5-how-to-run).
-
-## Licence and third-party assets
-
-Code and design files are © Team Balone (MBZUAI), all rights reserved until a licence is chosen.
-Lighting HDRIs in `render/assets/` are CC0 (Poly Haven). Third-party models used for reference or fun
-renders are not redistributed; see [`CONTEXT.md`](CONTEXT.md#7-assets-and-licences).
+Code, design files and images are © Team Balone (MBZUAI), all rights reserved until a licence is chosen.

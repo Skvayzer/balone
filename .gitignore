@@ -3,22 +3,5 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# Regenerable mesh exports (render/export_fine.py and sim/export_meshes.py rebuild these)
-render/meshes/
-render/meshes_v5/
-render/meshes_v5x/
-render/meshes_v5_sim/
-
-# Rendered frame sequences (the .mp4 files built from them are committed)
-outputs/blender/turntable/
-outputs/blender/*_turntable/
-
-# Blender autosave backups
-*.blend1
-
-# Third-party assets with restrictive licences are downloaded, not committed (see CONTEXT.md)
-render/assets/*.glb
-render/assets/snowball/
-render/assets/hbm/
-render/assets/sponza/
-render/assets/classroom/
+# Local copy of the submission form (contains team contact details)
+submission/*.docx
