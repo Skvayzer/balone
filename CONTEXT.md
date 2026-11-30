@@ -4,7 +4,36 @@ Read this file first. It explains what the project is, where it stands, why the 
 does, where every file lives, how to regenerate everything, and how the owner likes work done.
 The full working session that produced this repo is in `docs/conversation/` (see the end).
 
-Status as of 2026-11-26. Team Futurist (MBZUAI): Konstantin Smirnov (lead), Malak Mansour.
+Status as of 2026-11-30. Team Futurist (MBZUAI): Konstantin Smirnov (lead), Malak Mansour, Muhra Almahri,
+Noora Al Hajeri, Asma Alharthi.
+
+---
+
+## 0. Current concept: Balone (pressurised-air, from 2026-11-30)
+
+The entry is now called **Balone** (logo: `docs/brand/balone_logo.png`, the round character with a blue band
+and a smiling face). It **replaces helium**:
+
+- A small drone sits **inside the top** of a soft envelope, under an opening; there are **vents at the bottom**
+  (whiteboard sketch: `docs/sources/balone_concept_sketch.jpeg`).
+- The drone draws room air in through the top and pushes it into the envelope, keeping the inside at **higher
+  pressure** than the room. The pressure keeps the shell taut; the air leaves through the bottom vents as a
+  downward jet, and that jet is what holds Balone up (it is powered lift, not buoyancy).
+- **4 motors**: 3 drone motors with propellers (airflow/lift, moving and turning), plus 1 motor that switches
+  the vent direction to steer left/right.
+- All propellers are enclosed; no helium refills. New risks: continuous power draw, flight time, fan noise,
+  slow/soft descent on failure. Nothing is sized, simulated or built yet.
+- Interaction (from the storyboard): the walker speaks the destination; Balone leads inside the walker's
+  "zone", waits at turns and rests, holds on "Wait for me", returns on "Back to the entrance".
+- Storyboard **done**: "Hanna's Walk", 10 slides, `submission/storyboard/Balone_Hannas_Walk_storyboard.pdf`
+  (compressed copy; the 43 MB original lives outside the repo).
+- The submission form answers were rewritten for Balone in the team's Word copy of the form (outside the repo).
+  `submission/form/fill_form.py` and the `.odt` still hold the older Floaty/helium answers.
+
+Everything below (sections 1–9) describes the earlier helium concept **Floaty Mk5**, kept as reference; the
+CAD, MuJoCo and Blender pipelines are meant to be reused for Balone. The hot-air study (`08_hot_air_comparison.md`)
+already found that propellers alone beat a hot-air + propeller hybrid at this size, which is consistent with
+the move to fan lift.
 
 ---
 
@@ -45,8 +74,8 @@ phone-steered balloon walking guide ("Floaty - Design proposal.pptx"), and settl
 |---|---|---|
 | Phase I slide deck (problem framing, 6 slides) | done, owner-approved layout | `submission/Floaty_Phase1_deck.pptx` (built by `submission/deck/make_deck.py`) |
 | Submission form answers (13 fields, within char limits) | drafted | `submission/Floaty_Submission_Form_2026-2027.odt` (built by `submission/form/fill_form.py`) |
-| Storyboard (form requires 6–10 slides: moment of need, 2–3 frames of use, human connection, before/after) | **not done** | — |
-| Form fields only the team can answer: roles, "how did you hear", funding, other competitions | **open** | — |
+| Storyboard (form requires 6–10 slides: moment of need, 2–3 frames of use, human connection, before/after) | done ("Hanna's Walk", Balone) | `submission/storyboard/Balone_Hannas_Walk_storyboard.pdf` |
+| Form fields only the team can answer: roles, emails/university/year for members 3–5, "how did you hear", funding, other competitions | **open** | — |
 | Mk5 CAD, renders, STL/STEP, parts catalogue, physics check, MuJoCo flight test + video | done | see section 4 |
 | Hardware prototype, bench tests (noise, lift on real film, leakage, dock capture) | not started | `docs/reports/06_build_and_test_plan.md` |
 
