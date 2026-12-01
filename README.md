@@ -77,6 +77,8 @@ great-grandchild. "Balone doesn't replace people. It brings them together."
 | Cloud services: speech recognition, voice assistant, app backend for setting and sharing trips | | prototyping (estimate) | $50–100 |
 | **Total** | | | **about $306–356** |
 
+*This is a representative list of the components. The actual choice will address the weight budget.*
+
 About **US$121** of this is the flying guide itself (drone kit + voice module); the rest is shared
 development and test equipment and cloud services. The lantern shell, LED face and charging station are still to be added.
 

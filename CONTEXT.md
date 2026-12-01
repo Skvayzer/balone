@@ -66,6 +66,8 @@ Parts ordered from Seeed Studio for the first prototype (prices paid, single uni
 | Cloud services: speech recognition, voice assistant, app backend for setting and sharing trips | | prototyping (estimate) | $50–100 |
 | **Total** | | | **about $306–356** |
 
+*This is a representative list of the components. The actual choice will address the weight budget.*
+
 Per guide, the flying hardware (drone kit + voice module) is about **US$121** at single-unit prices. Still to
 add per guide: the lantern shell and propeller guard, LED face and a charging station. Per site: indoor route
 beacons, mapping and route configuration, installation, integration and staff training. Costs should fall
