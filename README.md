@@ -43,6 +43,17 @@ The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) an
 [SVG](docs/brand/balone_concept_diagram.svg); the original whiteboard sketch is
 [`docs/sources/balone_concept_sketch.jpeg`](docs/sources/balone_concept_sketch.jpeg).
 
+## What Balone can do that ground robots can't
+
+- **It moves in 3D, so it can go between floors.** Because it flies, Balone can lead a person up or down
+  stairs and escalators, staying just ahead of them all the way. Wheeled guide robots stop at the first step,
+  and a humanoid guide could trip or lose its balance on an escalator; Balone never touches the floor or the
+  steps.
+- **A guide string for people with low vision.** A visually impaired person can hold a soft string attached
+  to Balone. They feel the direction through the gentle pull and follow it, without needing to see Balone or
+  hear every instruction. As it leads, Balone avoids obstacles along a path wide enough for the person
+  walking behind it, not just for itself, so they don't bump into or trip over anything on the way.
+
 ## Storyboard
 
 [`submission/storyboard/Balone_Hannas_Walk_storyboard.pdf`](submission/storyboard/Balone_Hannas_Walk_storyboard.pdf):

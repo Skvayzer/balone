@@ -40,6 +40,11 @@ environment independently").
   **Do not frame it as only for older people.**
 - **Personality**: Balone introduces itself as *"I am gentle and agile. I can move gracefully."* Its movement
   and voice should feel calm, soft and graceful, never sudden.
+- **Moves in 3D**: because it flies, it can lead people up and down stairs and escalators and between floors.
+  Wheeled robots stop at steps; a humanoid guide could trip on an escalator.
+- **Guide string for low vision**: a visually impaired person can hold a soft string attached to Balone and
+  follow its gentle pull. Balone avoids obstacles along a path wide enough for the person behind it, so they
+  don't trip or bump into anything.
 - **Human connection**: it accompanies people and keeps family/staff involved; it never replaces a caregiver.
   Storyboard message: "Balone doesn't replace people. It brings them together."
 
@@ -92,6 +97,10 @@ staff training) and a monthly service fee per guide; visitors use Balone for fre
 - **Noise**: fan noise near people (target to be set; quiet enough for hospital corridors).
 - **Failure**: on motor or battery failure Balone must come down slowly and softly.
 - **Drafts and wind** near doors, air-conditioning and outdoors.
+- **Stairs and escalators**: holding position just ahead of someone on a moving escalator or stairs, and
+  keeping the right height above the steps.
+- **Guide string**: obstacle avoidance must clear the person's whole path, not just Balone's; the string needs
+  a gentle, steady pull and a breakaway clip so it can never yank or trip the person.
 - **Sensing and control**: indoor localisation, staying 1–2 m ahead of a moving walker, understanding spoken
   requests in a noisy building, avoiding people and hanging objects, safe behaviour if tracking fails.
 
