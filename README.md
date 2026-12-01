@@ -64,7 +64,7 @@ great-grandchild. "Balone doesn't replace people. It brings them together."
 
 ## First prototype
 
-This is our first prototype: the micro-drone is mounted inside a soft envelope, held in place by strings.
+This is our first prototype: the micro-drone is mounted inside a soft envelope.
 
 <table>
   <tr>
