@@ -37,8 +37,9 @@ Balone is a soft envelope with a small drone mounted **inside the top**, under a
   faces the way and waits, when they rest it waits at the edge, "Wait for me" makes it hold by a door, and
   "Back to the entrance" brings them back. Afterwards it returns to its charging dock.
 
-Balone has not yet been sized, simulated or built. The first step is a bench prototype to
-measure envelope pressure, lift from the vents, sideways control from the vent motor, flight time and noise.
+Balone has not yet been sized or simulated, and only a first rough prototype has been built (see below). The
+next step is a bench prototype to measure envelope pressure, lift from the vents, sideways control from the
+vent motor, flight time and noise.
 The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) and
 [SVG](docs/brand/balone_concept_diagram.svg); the original whiteboard sketch is
 [`docs/sources/balone_concept_sketch.jpeg`](docs/sources/balone_concept_sketch.jpeg).
@@ -60,6 +61,25 @@ The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) an
 *Hanna's Walk*, ten slides. Hanna gets lost in a busy hospital, meets Balone, is led at her own pace, and
 weeks later leads her friends to the café, takes her grandson for ice cream and visits her
 great-grandchild. "Balone doesn't replace people. It brings them together."
+
+## First prototype
+
+This is our first prototype: the micro-drone is mounted inside a soft envelope, held in place by strings.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/prototype/balone_prototype_inside.jpg" alt="Inside the Balone prototype: the micro-drone hanging on strings inside the silver envelope" width="100%">
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/prototype/balone_prototype_outside.jpg" alt="Outside the Balone prototype: the silver envelope with the drone inside" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><i>Inside: the drone hanging in the envelope</i></td>
+    <td align="center"><i>Outside: the envelope with the drone inside</i></td>
+  </tr>
+</table>
 
 ## Prototype parts and cost
 
@@ -114,6 +134,7 @@ flight, so battery life and noise are the first things we will measure on a benc
 |---|---|
 | [`docs/brand/`](docs/brand) | logo, storyboard cover, concept diagram (PNG, PDF, SVG) and the script that draws it |
 | [`docs/sources/`](docs/sources) | original whiteboard sketch |
+| [`docs/prototype/`](docs/prototype) | photos of the first prototype |
 | [`submission/storyboard/`](submission/storyboard) | *Hanna's Walk* storyboard |
 | [`CONTEXT.md`](CONTEXT.md) | project context, status, selected parts and open questions (read this first) |
 

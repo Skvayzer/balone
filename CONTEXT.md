@@ -112,6 +112,7 @@ staff training) and a monthly service fee per guide; visitors use Balone for fre
 README.md, CONTEXT.md (this), AGENTS.md, CLAUDE.md
 docs/brand/          balone_logo.png, hannas_walk_cover.jpg, balone_concept_diagram.{png,pdf,svg}, make_diagram.py
 docs/sources/        balone_concept_sketch.jpeg (original whiteboard sketch)
+docs/prototype/      balone_prototype_{inside,outside}.jpg (first prototype photos: drone inside the envelope)
 submission/storyboard/  Balone_Hannas_Walk_storyboard.pdf
 ```
 
