@@ -41,22 +41,26 @@ environment independently").
 - **Human connection**: it accompanies people and keeps family/staff involved; it never replaces a caregiver.
   Storyboard message: "Balone doesn't replace people. It brings them together."
 
-## 2. Selected electronics
+## 2. Prototype parts and cost
 
-Sourced parts; prices are October 2026 single-unit online listings.
+Parts ordered from Seeed Studio for the first prototype (prices paid, single units):
 
-| Function | Part | Price |
-|---|---|---|
-| Controller | Seeed XIAO ESP32-S3 Sense (OV2640 camera + PDM microphone for voice requests) | $14 |
-| Orientation | ICM-42688-P IMU breakout | $3–5 |
-| Height above floor | VL53L1X time-of-flight sensor, pointing down | $4–6 |
-| Voice | MAX98357A I2S amplifier + 30 mm 8 Ω speaker | $3–6 |
-| Face | 16×7 LED pixel face, WS2812B-2020 (buy ~150) | $9–14 |
-| Charging | TP4056 module | $0.5 |
-| Wiring | silicone wire + JST connectors | ~$8 |
+| Item | Qty | Use | Price |
+|---|---|---|---|
+| ESP-FLY DIY micro-drone kit (XIAO ESP32-S3 flight controller, motors, propellers, frame, 250 mAh battery) | 1 | flying guide | $59.99 |
+| reSpeaker Flex XVF3800 Circular-4 mic array with XIAO ESP32-S3 | 1 | flying guide: hearing the user in noisy halls | $60.90 |
+| XIAOML Kit (XIAO ESP32-S3 Sense with camera, microphone, IMU) | 2 | development: vision and voice models | $44.00 |
+| Micro SD Card Tool Kit | 2 | development: data logging | $33.80 |
+| Grove Beginner Kit for Arduino | 1 | development: quick sensor tests | $23.90 |
+| Grove Base Shield V2.0 | 1 | development: quick sensor tests | $3.50 |
+| Cytron MD13S 13 A DC motor driver | 1 | development: motor tests | $19.90 |
+| Cytron MAKER MDD3A dual 3 A DC motor driver | 1 | development: motor tests | $9.90 |
+| **Total** (Seeed Studio order, before shipping and taxes) | | | **$255.89** |
 
-Electronics subtotal about **US$40–55**. **Not chosen yet**: drone motors, propellers and speed controllers,
-vent motor, battery (capacity driven by continuous fan power), envelope material and size, charging dock.
+Per guide, the flying hardware (drone kit + voice module) is about **US$121** at single-unit prices. Still to
+add per guide: the lantern shell and propeller guard, LED face and a charging station. Per site: indoor route
+beacons, mapping and route configuration, installation, integration and staff training. Costs should fall
+with volume.
 
 ## 3. Where things stand
 
@@ -71,7 +75,8 @@ vent motor, battery (capacity driven by continuous fan power), envelope material
 
 Judging: Impact 40 %, Feasibility 30 %, Originality 20 %, Affordability 10 %, theme alignment as multiplier.
 
-Proposed prices (to test with buyers): ~US$899 household kit (one Balone + dock), ~US$1,099 per institutional kit.
+Pricing model (from the submission form): sites pay a one-time setup fee (mapping, beacons, charging stations,
+staff training) and a monthly service fee per guide; visitors use Balone for free.
 
 ## 4. Open engineering questions
 

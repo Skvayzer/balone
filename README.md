@@ -48,6 +48,23 @@ The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) an
 weeks later leads her friends to the café, takes her grandson for ice cream and visits her
 great-grandchild. "Balone doesn't replace people. It brings them together."
 
+## Prototype parts and cost
+
+| Item | Qty | Use | Price |
+|---|---|---|---|
+| ESP-FLY DIY micro-drone kit (XIAO ESP32-S3 flight controller, motors, propellers, frame, 250 mAh battery) | 1 | flying guide | $59.99 |
+| reSpeaker Flex XVF3800 Circular-4 mic array with XIAO ESP32-S3 | 1 | flying guide: hearing the user in noisy halls | $60.90 |
+| XIAOML Kit (XIAO ESP32-S3 Sense with camera, microphone, IMU) | 2 | development: vision and voice models | $44.00 |
+| Micro SD Card Tool Kit | 2 | development: data logging | $33.80 |
+| Grove Beginner Kit for Arduino | 1 | development: quick sensor tests | $23.90 |
+| Grove Base Shield V2.0 | 1 | development: quick sensor tests | $3.50 |
+| Cytron MD13S 13 A DC motor driver | 1 | development: motor tests | $19.90 |
+| Cytron MAKER MDD3A dual 3 A DC motor driver | 1 | development: motor tests | $9.90 |
+| **Total** (Seeed Studio order, before shipping and taxes) | | | **$255.89** |
+
+About **US$121** of this is the flying guide itself (drone kit + voice module); the rest is shared
+development and test equipment. The lantern shell, LED face and charging station are still to be added.
+
 ## Team
 
 Team Balone, MBZUAI:
