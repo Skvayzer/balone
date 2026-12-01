@@ -60,10 +60,12 @@ great-grandchild. "Balone doesn't replace people. It brings them together."
 | Grove Base Shield V2.0 | 1 | development: quick sensor tests | $3.50 |
 | Cytron MD13S 13 A DC motor driver | 1 | development: motor tests | $19.90 |
 | Cytron MAKER MDD3A dual 3 A DC motor driver | 1 | development: motor tests | $9.90 |
-| **Total** (Seeed Studio order, before shipping and taxes) | | | **$255.89** |
+| **Parts subtotal** (Seeed Studio order, before shipping and taxes) | | | **$255.89** |
+| Cloud services: speech recognition, voice assistant, app backend for setting and sharing trips | | prototyping (estimate) | $50–100 |
+| **Total** | | | **about $306–356** |
 
 About **US$121** of this is the flying guide itself (drone kit + voice module); the rest is shared
-development and test equipment. The lantern shell, LED face and charging station are still to be added.
+development and test equipment and cloud services. The lantern shell, LED face and charging station are still to be added.
 
 ## Team
 

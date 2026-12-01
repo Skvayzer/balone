@@ -55,7 +55,9 @@ Parts ordered from Seeed Studio for the first prototype (prices paid, single uni
 | Grove Base Shield V2.0 | 1 | development: quick sensor tests | $3.50 |
 | Cytron MD13S 13 A DC motor driver | 1 | development: motor tests | $19.90 |
 | Cytron MAKER MDD3A dual 3 A DC motor driver | 1 | development: motor tests | $9.90 |
-| **Total** (Seeed Studio order, before shipping and taxes) | | | **$255.89** |
+| **Parts subtotal** (Seeed Studio order, before shipping and taxes) | | | **$255.89** |
+| Cloud services: speech recognition, voice assistant, app backend for setting and sharing trips | | prototyping (estimate) | $50–100 |
+| **Total** | | | **about $306–356** |
 
 Per guide, the flying hardware (drone kit + voice module) is about **US$121** at single-unit prices. Still to
 add per guide: the lantern shell and propeller guard, LED face and a charging station. Per site: indoor route
