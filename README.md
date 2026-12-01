@@ -6,6 +6,8 @@
 
 <p align="center"><b>A soft floating guide that leads you through unfamiliar places, at your own pace.</b></p>
 
+<p align="center"><i>"I am gentle and agile. I can move gracefully."</i><br>— Balone</p>
+
 Balone is a round, friendly floating robot that goes ahead of a walker at eye level and leads them
 through hospitals, clinics, malls, care homes and other unfamiliar places. The walker just says where they
 want to go ("Balone, Radiology, room 109"), and Balone leads the way. Family or staff can also set a trip

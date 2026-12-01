@@ -38,6 +38,8 @@ environment independently").
 - **Who**: people of any age who avoid unfamiliar routes: older adults with a fading sense of direction,
   people recovering from surgery or illness, visitors to large buildings, children learning a route.
   **Do not frame it as only for older people.**
+- **Personality**: Balone introduces itself as *"I am gentle and agile. I can move gracefully."* Its movement
+  and voice should feel calm, soft and graceful, never sudden.
 - **Human connection**: it accompanies people and keeps family/staff involved; it never replaces a caregiver.
   Storyboard message: "Balone doesn't replace people. It brings them together."
 
