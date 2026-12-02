@@ -57,10 +57,12 @@ The diagram is also available as [PDF](docs/brand/balone_concept_diagram.pdf) an
 
 ## Storyboard
 
-[`submission/storyboard/Balone_Hannas_Walk_storyboard.pdf`](submission/storyboard/Balone_Hannas_Walk_storyboard.pdf):
-*Hanna's Walk*, ten slides. Hanna gets lost in a busy hospital, meets Balone, is led at her own pace, and
-weeks later leads her friends to the café, takes her grandson for ice cream and visits her
-great-grandchild. "Balone doesn't replace people. It brings them together."
+[`submission/storyboard/Balone_Storyboard.pdf`](submission/storyboard/Balone_Storyboard.pdf):
+*Hanna's Walk*, ten slides. Hanna gets lost in a busy hospital and turns back, then meets Balone, which leads
+her at her own pace and stays inside her zone, in 3D: it rides the escalator with her, waits higher up on the
+stairs when she rests, floats above heads in the lift and rises above the crowd. It waits by the door and takes
+her back to the entrance. Weeks later she leads her friends to the café, takes her grandson for ice cream and
+visits her new great-grandchild. "Balone doesn't replace people. It brings them together."
 
 ## First prototype
 

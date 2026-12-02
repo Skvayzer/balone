@@ -77,7 +77,7 @@ with volume.
 
 | Deliverable | State | File |
 |---|---|---|
-| Storyboard ("Hanna's Walk", 10 slides) | done | `submission/storyboard/Balone_Hannas_Walk_storyboard.pdf` (compressed copy; 43 MB original kept outside the repo) |
+| Storyboard ("Hanna's Walk", 10 slides) | done | `submission/storyboard/Balone_Storyboard.pdf` (images compressed to 3.9 MB; 46 MB original kept outside the repo) |
 | Concept diagram | done | `docs/brand/balone_concept_diagram.{png,pdf,svg}`, built by `python docs/brand/make_diagram.py` (needs `pip install pymupdf`) |
 | Submission form answers (13 fields, within character limits) | drafted | Word copy kept outside git (`submission/*.docx` is ignored: it contains team emails). Paste answers into longevity.awardsplatform.com |
 | Form fields only the team can answer: roles, emails/university/year for members 3–5, "how did you hear", funding, other competitions | **open** | — |
@@ -112,8 +112,8 @@ staff training) and a monthly service fee per guide; visitors use Balone for fre
 README.md, CONTEXT.md (this), AGENTS.md, CLAUDE.md
 docs/brand/          balone_logo.png, hannas_walk_cover.jpg, balone_concept_diagram.{png,pdf,svg}, make_diagram.py
 docs/sources/        balone_concept_sketch.jpeg (original whiteboard sketch)
-docs/prototype/      balone_prototype_{inside,outside}.jpg (first prototype photos: drone inside the envelope)
-submission/storyboard/  Balone_Hannas_Walk_storyboard.pdf
+docs/prototype/      Balone_prototype_{inside,outside}.png (first prototype photos: drone inside the envelope)
+submission/storyboard/  Balone_Storyboard.pdf
 ```
 
 ## 6. How the team wants work done
