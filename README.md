@@ -20,7 +20,7 @@ It is our entry to the **Stanford Center on Longevity Design Challenge 2026–27
 
 ## How it works
 
-![Balone concept diagram: cross-section showing the top opening, the drone, the pressurised envelope and the steerable bottom vents](docs/brand/balone_concept_diagram.png)
+![How Balone flies: cross-section showing the top opening, the drone, the pressurised envelope, the steerable bottom vents, the speaker, mic and processor, and the guide string](docs/brand/balone_concept_diagram.png)
 
 Balone is a soft envelope with a small drone mounted **inside the top**, under an opening, and
 **vents around the bottom**.
@@ -32,6 +32,9 @@ Balone is a soft envelope with a small drone mounted **inside the top**, under a
   - **3 drone motors** with propellers: move the air that keeps Balone up, and move and turn it.
   - **1 vent motor**: switches the direction of the vent flaps so the outflow is angled left or right,
     which steers Balone sideways.
+- **Speaker, mic + tiny processor.** Balone listens, thinks and talks with its users: they tell it where
+  to go, and it answers and gives short spoken directions.
+- **Guide string.** A soft cord hangs from the bottom for visually impaired users to hold and follow.
 - **Safe to be near.** All propellers sit inside the envelope, so nothing sharp is exposed.
 - **At the walker's pace.** Balone leads by going first and stays inside the walker's zone: at a turn it
   faces the way and waits, when they rest it waits at the edge, "Wait for me" makes it hold by a door, and
@@ -121,10 +124,11 @@ Team Balone, MBZUAI:
 | Envelope | soft shell kept full and taut by internal air pressure; air intake at the top, vents with steerable flaps at the bottom |
 | Lift | downward air jet from the bottom vents, driven by the enclosed drone |
 | Motors | 3 drone motors with propellers (airflow, moving and turning) + 1 vent motor (left/right steering) |
-| Controller | XIAO ESP32-S3 Sense (Wi-Fi/Bluetooth, onboard microphone for voice requests, OV2640 camera) |
+| Processor | tiny XIAO ESP32-S3 boards (flight control on the drone; Wi-Fi/Bluetooth, camera for vision models) |
 | Sensing | ICM-42688 IMU (orientation), VL53L1X time-of-flight sensor (height above the floor) |
-| Voice | MAX98357A amplifier + 30 mm speaker for spoken replies and prompts |
+| Speaker + mic | reSpeaker XVF3800 four-microphone array for hearing the user in noisy halls; speaker for spoken replies and directions |
 | Face | 16×7 LED pixel face (WS2812B-2020) |
+| Guide string | soft cord to hold and follow, for visually impaired users |
 | Power | rechargeable LiPo, topped up at a charging dock |
 
 Motors, propellers, battery capacity and envelope size are still to be chosen; the fans run for the whole

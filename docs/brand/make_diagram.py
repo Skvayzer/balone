@@ -56,11 +56,11 @@ def badge(x, y, n, r=17):
 
 
 # background
-add(f'<rect x="0" y="0" width="{W}" height="{H}" fill="#FFFFFF"/>')
+add(f'<rect x="0" y="0" width="{W}" height="{H}" fill="#FBF7F0"/>')
 
 # title
-text(70, 70, "Balone: how it flies", 44, NAVY, "bold")
-text(70, 108, "Cross-section of the concept. A drone inside the top keeps the envelope pressurised; the air leaves through steerable vents at the bottom.", 20, MUTED)
+add(f'<text x="70" y="72" font-family="Georgia, \'Times New Roman\', serif" font-size="48" fill="{NAVY}" font-weight="bold">How Balone flies</text>')
+text(70, 108, "Cross-section of the concept (not to scale)", 20, MUTED)
 add(f'<rect x="70" y="124" width="120" height="5" fill="{ORANGE}"/>')
 
 # ---------------- main diagram (centre x = 450) ----------------
@@ -125,6 +125,20 @@ for (x1, y1, x2, y2) in [(190, pc_y - 120, 160, pc_y - 120), (190, pc_y + 60, 16
                          (300, neck_y - 120, 280, neck_y - 95), (600, neck_y - 120, 620, neck_y - 95)]:
     arrow(x1, y1, x2, y2, NAVY, 3, 11)
 
+# speaker (left) + tiny processor (right) + microphones
+spy = deck_y + 135
+add(f'<path d="M222,{spy-14} L236,{spy-14} L256,{spy-32} L256,{spy+32} L236,{spy+14} L222,{spy+14} Z" fill="{NAVY}"/>')
+for r_ in (18, 32):
+    add(f'<path d="M{262+r_*0.3:.0f},{spy-r_} Q{262+r_*1.1:.0f},{spy} {262+r_*0.3:.0f},{spy+r_}" fill="none" stroke="{ORANGE}" stroke-width="4" stroke-linecap="round"/>')
+add(f'<rect x="590" y="{spy-34}" width="64" height="64" rx="8" fill="{NAVY}"/>')
+for k in range(4):
+    for (x1, y1, x2, y2) in [(598 + k*16, spy-34, 598 + k*16, spy-44), (598 + k*16, spy+30, 598 + k*16, spy+40),
+                             (590, spy-26 + k*16, 580, spy-26 + k*16), (654, spy-26 + k*16, 664, spy-26 + k*16)]:
+        add(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{NAVY}" stroke-width="3"/>')
+text(622, spy + 6, "CPU", 18, "#FFFFFF", "bold", "middle")
+for mx in (405, 495):
+    add(f'<circle cx="{mx}" cy="{neck_y-105}" r="7" fill="{NAVY}"/>')
+
 # bottom vents: louvre flaps in the neck
 vy1, vy2 = neck_y + 8, neck_y + 62
 for i, fx in enumerate((392, 430, 468, 506)):
@@ -135,8 +149,11 @@ add(f'<line x1="{nk_r}" y1="{neck_y}" x2="{nk_r}" y2="{neck_y+18}" stroke="{NAVY
 add(f'<line x1="392" y1="{vy1}" x2="575" y2="{vy1}" stroke="{ORANGE}" stroke-width="4"/>')
 add(f'<rect x="575" y="{vy1-22}" width="52" height="44" rx="8" fill="{ORANGE}"/>')
 text(601, vy1 + 8, "M4", 20, "#FFFFFF", "bold", "middle")
-carrow(570, vy1 + 46, 601, vy1 + 66, 632, vy1 + 46, ORANGE, 3, 11)
-carrow(632, vy1 + 46, 601, vy1 + 66, 570, vy1 + 46, ORANGE, 3, 11)
+# guide string (8) with a handle: hold & follow
+hy = vy2 + 120
+add(f'<path d="M601,{vy1+22} C596,{vy1+80} 650,{vy1+110} 655,{hy-22}" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+add(f'<ellipse cx="660" cy="{hy}" rx="20" ry="24" fill="{INK}"/>')
+text(695, hy + 8, "hold &amp; follow", 22, INK, "bold")
 
 # outflow jet
 for fx in (384, 422, 460, 498):
@@ -153,49 +170,30 @@ add(f'<text x="58" y="{pc_y+30}" font-family="{F}" font-size="22" font-weight="b
 badge(625, top - 70, 1)
 badge(610, deck_y - 48, 2)
 badge(212, deck_y + 30, 3)
-badge(575, pc_y - 95, 4)
+badge(290, pc_y + 15, 4)
 badge(340, vy1 + 20, 5)
 badge(650, vy1 - 20, 6)
+badge(255, spy + 60, 7)
+badge(630, vy1 + 80, 8)
 
 # ---------------- legend ----------------
 LX = 900
 items = [
-    (1, "Top opening", ["Room air is drawn in through a hole", "at the top of the envelope."]),
-    (2, "Drone, 3 motors + propellers", ["Push the air down into the envelope;", "also move and turn Balone."]),
-    (3, "Sealed deck", ["Holds the drone; air can only pass", "through the propellers."]),
-    (4, "Pressurised envelope", ["Inside pressure is higher than the room,", "so the soft shell stays full and taut."]),
-    (5, "Bottom vents", ["Air leaves as a downward jet,", "which holds Balone up."]),
-    (6, "Vent motor (4th motor)", ["Switches the flap direction to", "steer Balone left or right."]),
+    (1, "Top opening", "Room air is drawn in at the top."),
+    (2, "Drone, 3 motors + propellers", "Pushes air down; also moves and turns Balone."),
+    (3, "Sealed deck", "Holds the drone; air only passes the propellers."),
+    (4, "Pressurised envelope", "Higher pressure keeps the soft shell full and taut."),
+    (5, "Bottom vents", "Air leaves as a downward jet that holds Balone up."),
+    (6, "Vent motor (4th motor)", "Turns the vents to steer left or right."),
+    (7, "Speaker, mic + tiny processor", "Listens, thinks and talks with its users."),
+    (8, "Guide string", "A soft cord to hold, for visually impaired users."),
 ]
-y = 200
-for n, title, lines in items:
-    badge(LX + 17, y - 7, n)
-    text(LX + 48, y, title, 24, NAVY, "bold")
-    for i, ln in enumerate(lines):
-        text(LX + 48, y + 30 + i * 26, ln, 20, INK)
+y = 205
+for n, title, line in items:
+    badge(LX + 17, y - 8, n)
+    text(LX + 48, y, title, 26, NAVY, "bold")
+    text(LX + 48, y + 31, line, 20, INK)
     y += 108
-
-# ---------------- steering inset ----------------
-iy = 860
-add(f'<line x1="{LX}" y1="{iy-30}" x2="1540" y2="{iy-30}" stroke="#E4DED4" stroke-width="2"/>')
-text(LX, iy + 6, "Steering with the vents", 24, NAVY, "bold")
-
-
-def mini(ox, oy, d, label):
-    # small neck + flaps angled by d (+1 = jet to the left, -1 = jet to the right)
-    add(f'<path d="M{ox-110},{oy-50} C{ox-90},{oy-10} {ox-60},{oy} {ox-40},{oy} L{ox+40},{oy} '
-        f'C{ox+60},{oy} {ox+90},{oy-10} {ox+110},{oy-50}" fill="{BLUE_L}" stroke="{NAVY}" stroke-width="4"/>')
-    for fx in (ox - 27, ox, ox + 27):
-        add(f'<line x1="{fx}" y1="{oy+4}" x2="{fx - d*14}" y2="{oy+36}" stroke="{NAVY}" stroke-width="5" stroke-linecap="round"/>')
-    for fx in (ox - 27, ox, ox + 27):
-        arrow(fx - d * 16, oy + 44, fx - d * 52, oy + 100, BLUE, 4, 13)
-    # resulting motion
-    arrow(ox + d * 20, oy - 78, ox + d * 95, oy - 78, ORANGE, 6, 20)
-    text(ox, oy + 140, label, 19, INK, "normal", "middle")
-
-
-mini(1060, iy + 125, +1, "jet to the left, Balone moves right")
-mini(1380, iy + 125, -1, "jet to the right, Balone moves left")
 
 text(70, H - 28, "Concept sketch, not to scale. Team Balone (MBZUAI), Stanford Center on Longevity Design Challenge 2026–27.", 17, MUTED)
 
