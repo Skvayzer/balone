@@ -69,10 +69,10 @@ This is our first prototype: the micro-drone is mounted inside a soft envelope.
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/prototype/balone_prototype_inside.jpg" alt="Inside the Balone prototype: the micro-drone hanging on strings inside the silver envelope" width="100%">
+      <img src="docs/prototype/Balone_prototype_inside.jpg" alt="Inside the Balone prototype: the micro-drone hanging on strings inside the silver envelope" width="100%">
     </td>
     <td align="center" width="50%">
-      <img src="docs/prototype/balone_prototype_outside.jpg" alt="Outside the Balone prototype: the silver envelope with the drone inside" width="100%">
+      <img src="docs/prototype/Balone_prototype_outside.jpg" alt="Outside the Balone prototype: the silver envelope with the drone inside" width="100%">
     </td>
   </tr>
   <tr>
